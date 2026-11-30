@@ -1,6 +1,16 @@
 {
- "updated": "2026-11-27T21:25",
+ "updated": "2026-11-30T17:48",
  "episodes": [
+  {
+   "id": "ssab-2026-11-30",
+   "date": "2026-11-30",
+   "title": "Drumcember Eve: Create First, Then Publish",
+   "titleZh": "打鼓前夜：先创作，再发布",
+   "description": "On the eve of Drumcember, Steven looks back on his creative challenges and his years behind the drum kit, and lays out a new plan to check in on drumming with an iPad, a real kit, and AI. He also covers grading midterm essays, an upcoming class observation, and why he's moving his AI tools and backups from OpenAI to Google.",
+   "duration": 472,
+   "chars": 1367,
+   "hasAudio": true
+  },
   {
    "id": "ssab-2026-11-27",
    "date": "2026-11-27",
