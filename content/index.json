@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-01T19:51",
+ "updated": "2026-12-02T20:56",
  "episodes": [
+  {
+   "id": "ssab-2026-12-02",
+   "date": "2026-12-02",
+   "title": "AI Taking Jobs? The Real Threat Is Policy",
+   "titleZh": "AI抢饭碗？真正威胁是政策",
+   "description": "Steven covers a surprise hot-water bill, his second classroom inspection of the term, and whether AI will replace English teachers in China. He argues that government policy such as the \"double reduction\" rules may be the bigger threat, then shares his December drumming project and pays tribute to Warren Buffett and Michael Caine.",
+   "duration": 472,
+   "chars": 1453,
+   "hasAudio": true
+  },
   {
    "id": "ssab-2026-12-01",
    "date": "2026-12-01",
