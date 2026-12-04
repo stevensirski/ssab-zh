@@ -1,0 +1,2049 @@
+{
+ "id": "ssab-2026-12-04",
+ "date": "2026-12-04",
+ "title": "Kettlebells, Stakeholders and China's A-Shares",
+ "titleZh": "壶铃、利益相关者与A股",
+ "description": "Steven explains why he took a break from the gym and went back to kettlebells, jump rope and creatine at home, and shares a classroom lesson on stakeholders as the semester winds down. He also gives an update on the December Drumming project and covers what he's learning about China's A-share market, including T+1 settlement and the 10% daily price limits.",
+ "duration": 481,
+ "audio": {
+  "src": "audio/ssab-2026-12-04.m4a"
+ },
+ "paragraphs": [
+  {
+   "id": "p1",
+   "type": "heading",
+   "sentences": [
+    {
+     "id": "s001",
+     "zh": "内容速览",
+     "en": "Quick Overview",
+     "segments": [
+      {"zh": "内容", "py": "nèiróng", "gl": "content"},
+      {"zh": "速览", "py": "sùlǎn", "gl": "quick overview"}
+     ],
+     "start": 16.5,
+     "end": 17.83
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s002",
+     "zh": "今天的节目里，史蒂文聊了几件事：重新练壶铃后双腿酸痛；为什么暂时离开健身房；课堂上的“利益相关者”一课，以及班级微信群里冒出的一张意外图片。",
+     "en": "In today's episode, Steven talks about a few things: his sore legs after getting back into kettlebells; why he's taking a break from the gym; a class lesson on \"stakeholders\"; and an unexpected picture that popped up in the class WeChat group.",
+     "segments": [
+      {"zh": "今天", "py": "jīntiān", "gl": "today"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "节目", "py": "jiémù", "gl": "show; episode"},
+      {"zh": "里", "py": "li", "gl": "in"},
+      {"zh": "，"},
+      {"zh": "史蒂文", "py": "Shǐdìwén", "gl": "Steven"},
+      {"zh": "聊", "py": "liáo", "gl": "chat about"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "几", "py": "jǐ", "gl": "a few"},
+      {"zh": "件", "py": "jiàn", "gl": "(measure word)"},
+      {"zh": "事", "py": "shì", "gl": "things; matters"},
+      {"zh": "："},
+      {"zh": "重新", "py": "chóngxīn", "gl": "again; anew"},
+      {"zh": "练", "py": "liàn", "gl": "practice; train"},
+      {"zh": "壶铃", "py": "húlíng", "gl": "kettlebell"},
+      {"zh": "后", "py": "hòu", "gl": "after"},
+      {"zh": "双腿", "py": "shuāngtuǐ", "gl": "both legs"},
+      {"zh": "酸痛", "py": "suāntòng", "gl": "sore; aching"},
+      {"zh": "；"},
+      {"zh": "为什么", "py": "wèishénme", "gl": "why"},
+      {"zh": "暂时", "py": "zànshí", "gl": "temporarily"},
+      {"zh": "离开", "py": "líkāi", "gl": "leave"},
+      {"zh": "健身房", "py": "jiànshēnfáng", "gl": "gym"},
+      {"zh": "；"},
+      {"zh": "课堂", "py": "kètáng", "gl": "classroom"},
+      {"zh": "上", "py": "shang", "gl": "in; on"},
+      {"zh": "的", "py": "de", "gl": "(attributive)"},
+      {"zh": "“"},
+      {"zh": "利益", "py": "lìyì", "gl": "interest; benefit"},
+      {"zh": "相关者", "py": "xiāngguānzhě", "gl": "related party"},
+      {"zh": "”"},
+      {"zh": "一", "py": "yí", "gl": "one"},
+      {"zh": "课", "py": "kè", "gl": "lesson"},
+      {"zh": "，"},
+      {"zh": "以及", "py": "yǐjí", "gl": "as well as"},
+      {"zh": "班级", "py": "bānjí", "gl": "class"},
+      {"zh": "微信群", "py": "Wēixìnqún", "gl": "WeChat group"},
+      {"zh": "里", "py": "li", "gl": "in"},
+      {"zh": "冒出", "py": "màochū", "gl": "pop up"},
+      {"zh": "的", "py": "de", "gl": "(attributive)"},
+      {"zh": "一", "py": "yì", "gl": "one"},
+      {"zh": "张", "py": "zhāng", "gl": "(measure word)"},
+      {"zh": "意外", "py": "yìwài", "gl": "unexpected"},
+      {"zh": "图片", "py": "túpiàn", "gl": "picture"},
+      {"zh": "。"}
+     ],
+     "start": 18.06,
+     "end": 34.45
+    },
+    {
+     "id": "s003",
+     "zh": "他还更正了咖啡店的故事，汇报了“十二月鼓点”的进展，最后去图书馆研究中国A股。",
+     "en": "He also corrects the coffee shop story, gives an update on \"December Drumbeat,\" and finally goes to the library to research China's A-shares.",
+     "segments": [
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "还", "py": "hái", "gl": "also"},
+      {"zh": "更正", "py": "gēngzhèng", "gl": "correct"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "咖啡店", "py": "kāfēidiàn", "gl": "coffee shop"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "故事", "py": "gùshi", "gl": "story"},
+      {"zh": "，"},
+      {"zh": "汇报", "py": "huìbào", "gl": "report"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "“"},
+      {"zh": "十二月", "py": "shí'èryuè", "gl": "December"},
+      {"zh": "鼓点", "py": "gǔdiǎn", "gl": "drumbeat"},
+      {"zh": "”"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "进展", "py": "jìnzhǎn", "gl": "progress"},
+      {"zh": "，"},
+      {"zh": "最后", "py": "zuìhòu", "gl": "finally"},
+      {"zh": "去", "py": "qù", "gl": "go to"},
+      {"zh": "图书馆", "py": "túshūguǎn", "gl": "library"},
+      {"zh": "研究", "py": "yánjiū", "gl": "research"},
+      {"zh": "中国", "py": "Zhōngguó", "gl": "China"},
+      {"zh": "A"},
+      {"zh": "股", "py": "gǔ", "gl": "shares (A-shares)"},
+      {"zh": "。"}
+     ],
+     "start": 34.66,
+     "end": 42.6
+    },
+    {
+     "id": "s004",
+     "zh": "女朋友听完这一大堆阅读计划，只回了一句：“我就想发财。”",
+     "en": "After hearing this whole pile of reading plans, his girlfriend replied with just one line: \"I just want to get rich.\"",
+     "segments": [
+      {"zh": "女朋友", "py": "nǚpéngyou", "gl": "girlfriend"},
+      {"zh": "听完", "py": "tīngwán", "gl": "finish hearing"},
+      {"zh": "这", "py": "zhè", "gl": "this"},
+      {"zh": "一大堆", "py": "yídàduī", "gl": "a big pile"},
+      {"zh": "阅读", "py": "yuèdú", "gl": "reading"},
+      {"zh": "计划", "py": "jìhuà", "gl": "plans"},
+      {"zh": "，"},
+      {"zh": "只", "py": "zhǐ", "gl": "only"},
+      {"zh": "回", "py": "huí", "gl": "reply"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "一", "py": "yí", "gl": "one"},
+      {"zh": "句", "py": "jù", "gl": "(measure word) sentence"},
+      {"zh": "："},
+      {"zh": "“"},
+      {"zh": "我", "py": "wǒ", "gl": "I"},
+      {"zh": "就", "py": "jiù", "gl": "just; simply"},
+      {"zh": "想", "py": "xiǎng", "gl": "want"},
+      {"zh": "发财", "py": "fācái", "gl": "get rich"},
+      {"zh": "。"},
+      {"zh": "”"}
+     ],
+     "start": 42.6,
+     "end": 48.67
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "type": "heading",
+   "sentences": [
+    {
+     "id": "s005",
+     "zh": "暂别健身房，开始吃肌酸",
+     "en": "Taking a break from the gym and starting creatine",
+     "segments": [
+      {"zh": "暂别", "py": "zànbié", "gl": "take a break from"},
+      {"zh": "健身房", "py": "jiànshēnfáng", "gl": "gym"},
+      {"zh": "，"},
+      {"zh": "开始", "py": "kāishǐ", "gl": "start"},
+      {"zh": "吃", "py": "chī", "gl": "take (supplement)"},
+      {"zh": "肌酸", "py": "jīsuān", "gl": "creatine"}
+     ],
+     "start": 49.04,
+     "end": 51.81
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s006",
+     "zh": "九月中旬回到北京后，史蒂文办了健身房月卡：30天内15次入场，约300元人民币。",
+     "en": "After returning to Beijing in mid-September, Steven got a monthly gym pass: 15 visits within 30 days, for about 300 yuan.",
+     "segments": [
+      {"zh": "九月", "py": "jiǔyuè", "gl": "September"},
+      {"zh": "中旬", "py": "zhōngxún", "gl": "middle of the month"},
+      {"zh": "回到", "py": "huídào", "gl": "return to"},
+      {"zh": "北京", "py": "Běijīng", "gl": "Beijing"},
+      {"zh": "后", "py": "hòu", "gl": "after"},
+      {"zh": "，"},
+      {"zh": "史蒂文", "py": "Shǐdìwén", "gl": "Steven"},
+      {"zh": "办", "py": "bàn", "gl": "get; sign up for"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "健身房", "py": "jiànshēnfáng", "gl": "gym"},
+      {"zh": "月卡", "py": "yuèkǎ", "gl": "monthly pass"},
+      {"zh": "："},
+      {"zh": "30"},
+      {"zh": "天", "py": "tiān", "gl": "days"},
+      {"zh": "内", "py": "nèi", "gl": "within"},
+      {"zh": "15"},
+      {"zh": "次", "py": "cì", "gl": "times; visits"},
+      {"zh": "入场", "py": "rùchǎng", "gl": "entry"},
+      {"zh": "，"},
+      {"zh": "约", "py": "yuē", "gl": "about"},
+      {"zh": "300"},
+      {"zh": "元", "py": "yuán", "gl": "yuan"},
+      {"zh": "人民币", "py": "rénmínbì", "gl": "RMB"},
+      {"zh": "。"}
+     ],
+     "start": 53.02,
+     "end": 61.29
+    },
+    {
+     "id": "s007",
+     "zh": "学期过半，实在太忙，他就彻底停了。",
+     "en": "By the middle of the semester he was just too busy, so he stopped going altogether.",
+     "segments": [
+      {"zh": "学期", "py": "xuéqī", "gl": "semester"},
+      {"zh": "过半", "py": "guòbàn", "gl": "past halfway"},
+      {"zh": "，"},
+      {"zh": "实在", "py": "shízài", "gl": "really"},
+      {"zh": "太", "py": "tài", "gl": "too"},
+      {"zh": "忙", "py": "máng", "gl": "busy"},
+      {"zh": "，"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "就", "py": "jiù", "gl": "then; so"},
+      {"zh": "彻底", "py": "chèdǐ", "gl": "completely"},
+      {"zh": "停", "py": "tíng", "gl": "stop"},
+      {"zh": "了", "py": "le", "gl": "(change of state)"},
+      {"zh": "。"}
+     ],
+     "start": 61.78,
+     "end": 65.65
+    },
+    {
+     "id": "s008",
+     "zh": "最近两三周只在家骑车、拉伸，这是他很久以来第一次完整的休息。",
+     "en": "For the past two or three weeks he has only cycled and stretched at home. It's his first complete break in a long time.",
+     "segments": [
+      {"zh": "最近", "py": "zuìjìn", "gl": "recently"},
+      {"zh": "两三", "py": "liǎngsān", "gl": "two or three"},
+      {"zh": "周", "py": "zhōu", "gl": "weeks"},
+      {"zh": "只", "py": "zhǐ", "gl": "only"},
+      {"zh": "在家", "py": "zàijiā", "gl": "at home"},
+      {"zh": "骑车", "py": "qíchē", "gl": "ride a bike"},
+      {"zh": "、"},
+      {"zh": "拉伸", "py": "lāshēn", "gl": "stretch"},
+      {"zh": "，"},
+      {"zh": "这", "py": "zhè", "gl": "this"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "他", "py": "tā", "gl": "his"},
+      {"zh": "很久", "py": "hěnjiǔ", "gl": "a long time"},
+      {"zh": "以来", "py": "yǐlái", "gl": "since"},
+      {"zh": "第一次", "py": "dìyīcì", "gl": "first time"},
+      {"zh": "完整", "py": "wánzhěng", "gl": "complete"},
+      {"zh": "的", "py": "de", "gl": "(modifier marker)"},
+      {"zh": "休息", "py": "xiūxi", "gl": "rest; break"},
+      {"zh": "。"}
+     ],
+     "start": 66.0,
+     "end": 73.27
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s009",
+     "zh": "他还开始吃肌酸。",
+     "en": "He has also started taking creatine.",
+     "segments": [
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "还", "py": "hái", "gl": "also"},
+      {"zh": "开始", "py": "kāishǐ", "gl": "start"},
+      {"zh": "吃", "py": "chī", "gl": "take (supplement)"},
+      {"zh": "肌酸", "py": "jīsuān", "gl": "creatine"},
+      {"zh": "。"}
+     ],
+     "start": 73.74,
+     "end": 75.48
+    },
+    {
+     "id": "s010",
+     "zh": "以前总担心它让人“水肿”，一直没碰。",
+     "en": "He had always worried it would make you \"bloated,\" so he never touched it.",
+     "segments": [
+      {"zh": "以前", "py": "yǐqián", "gl": "before"},
+      {"zh": "总", "py": "zǒng", "gl": "always"},
+      {"zh": "担心", "py": "dānxīn", "gl": "worry"},
+      {"zh": "它", "py": "tā", "gl": "it"},
+      {"zh": "让", "py": "ràng", "gl": "make; cause"},
+      {"zh": "人", "py": "rén", "gl": "people"},
+      {"zh": "“"},
+      {"zh": "水肿", "py": "shuǐzhǒng", "gl": "bloated; puffy"},
+      {"zh": "”"},
+      {"zh": "，"},
+      {"zh": "一直", "py": "yìzhí", "gl": "all along"},
+      {"zh": "没", "py": "méi", "gl": "not"},
+      {"zh": "碰", "py": "pèng", "gl": "touch"},
+      {"zh": "。"}
+     ],
+     "start": 75.48,
+     "end": 79.61
+    },
+    {
+     "id": "s011",
+     "zh": "但人到四十五岁上下，保住肌肉更要紧。",
+     "en": "But once you're around forty-five, holding on to muscle matters more.",
+     "segments": [
+      {"zh": "但", "py": "dàn", "gl": "but"},
+      {"zh": "人", "py": "rén", "gl": "a person"},
+      {"zh": "到", "py": "dào", "gl": "reach"},
+      {"zh": "四十五", "py": "sìshíwǔ", "gl": "forty-five"},
+      {"zh": "岁", "py": "suì", "gl": "years old"},
+      {"zh": "上下", "py": "shàngxià", "gl": "around"},
+      {"zh": "，"},
+      {"zh": "保住", "py": "bǎozhù", "gl": "preserve"},
+      {"zh": "肌肉", "py": "jīròu", "gl": "muscle"},
+      {"zh": "更", "py": "gèng", "gl": "more"},
+      {"zh": "要紧", "py": "yàojǐn", "gl": "important"},
+      {"zh": "。"}
+     ],
+     "start": 79.88,
+     "end": 83.8
+    },
+    {
+     "id": "s012",
+     "zh": "说到长寿，关键是“朋友、有事可做和运动，而运动是重中之重”。",
+     "en": "When it comes to longevity, the key is \"friends, having something to do, and exercise, and exercise is the most important of all.\"",
+     "segments": [
+      {"zh": "说到", "py": "shuōdào", "gl": "speaking of"},
+      {"zh": "长寿", "py": "chángshòu", "gl": "longevity"},
+      {"zh": "，"},
+      {"zh": "关键", "py": "guānjiàn", "gl": "the key"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "“"},
+      {"zh": "朋友", "py": "péngyou", "gl": "friends"},
+      {"zh": "、"},
+      {"zh": "有事可做", "py": "yǒushìkězuò", "gl": "something to do"},
+      {"zh": "和", "py": "hé", "gl": "and"},
+      {"zh": "运动", "py": "yùndòng", "gl": "exercise"},
+      {"zh": "，"},
+      {"zh": "而", "py": "ér", "gl": "and; while"},
+      {"zh": "运动", "py": "yùndòng", "gl": "exercise"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "重中之重", "py": "zhòngzhōngzhīzhòng", "gl": "top priority"},
+      {"zh": "”"},
+      {"zh": "。"}
+     ],
+     "start": 83.8,
+     "end": 91.67
+    },
+    {
+     "id": "s013",
+     "zh": "他的哥哥参加大力士比赛，曾撕裂过肱二头肌。",
+     "en": "His older brother competes in strongman competitions and once tore his biceps.",
+     "segments": [
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "哥哥", "py": "gēge", "gl": "older brother"},
+      {"zh": "参加", "py": "cānjiā", "gl": "take part in"},
+      {"zh": "大力士", "py": "dàlìshì", "gl": "strongman"},
+      {"zh": "比赛", "py": "bǐsài", "gl": "competition"},
+      {"zh": "，"},
+      {"zh": "曾", "py": "céng", "gl": "once"},
+      {"zh": "撕裂", "py": "sīliè", "gl": "tear"},
+      {"zh": "过", "py": "guo", "gl": "(past experience)"},
+      {"zh": "肱二头肌", "py": "gōng'èrtóujī", "gl": "biceps"},
+      {"zh": "。"}
+     ],
+     "start": 92.38,
+     "end": 96.41
+    }
+   ]
+  },
+  {
+   "id": "p6",
+   "type": "heading",
+   "sentences": [
+    {
+     "id": "s014",
+     "zh": "通勤与健身房“跑路”骗局",
+     "en": "Commuting and the gym \"run-off\" scam",
+     "segments": [
+      {"zh": "通勤", "py": "tōngqín", "gl": "commuting"},
+      {"zh": "与", "py": "yǔ", "gl": "and"},
+      {"zh": "健身房", "py": "jiànshēnfáng", "gl": "gym"},
+      {"zh": "“"},
+      {"zh": "跑路", "py": "pǎolù", "gl": "skipping town"},
+      {"zh": "”"},
+      {"zh": "骗局", "py": "piànjú", "gl": "scam"}
+     ],
+     "start": 97.34,
+     "end": 100.73
+    }
+   ]
+  },
+  {
+   "id": "p7",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s015",
+     "zh": "去健身房骑车只要15到20分钟，可北京早高峰，大半时间都耗在红灯前。",
+     "en": "Biking to the gym only takes 15 to 20 minutes, but during Beijing's morning rush hour, most of that time is spent waiting at red lights.",
+     "segments": [
+      {"zh": "去", "py": "qù", "gl": "go to"},
+      {"zh": "健身房", "py": "jiànshēnfáng", "gl": "gym"},
+      {"zh": "骑车", "py": "qíchē", "gl": "ride a bike"},
+      {"zh": "只要", "py": "zhǐyào", "gl": "only takes"},
+      {"zh": "15"},
+      {"zh": "到", "py": "dào", "gl": "to"},
+      {"zh": "20"},
+      {"zh": "分钟", "py": "fēnzhōng", "gl": "minutes"},
+      {"zh": "，"},
+      {"zh": "可", "py": "kě", "gl": "but"},
+      {"zh": "北京", "py": "Běijīng", "gl": "Beijing"},
+      {"zh": "早高峰", "py": "zǎogāofēng", "gl": "morning rush hour"},
+      {"zh": "，"},
+      {"zh": "大半", "py": "dàbàn", "gl": "most"},
+      {"zh": "时间", "py": "shíjiān", "gl": "time"},
+      {"zh": "都", "py": "dōu", "gl": "all"},
+      {"zh": "耗", "py": "hào", "gl": "be wasted"},
+      {"zh": "在", "py": "zài", "gl": "at"},
+      {"zh": "红灯", "py": "hóngdēng", "gl": "red light"},
+      {"zh": "前", "py": "qián", "gl": "in front of"},
+      {"zh": "。"}
+     ],
+     "start": 101.34,
+     "end": 110.75
+    },
+    {
+     "id": "s016",
+     "zh": "再加上天冷、要找能用的共享单车，还有亲眼看到保洁阿姨擦器械的方法（“难怪器械得擦两遍”），麻烦一点点堆了起来。",
+     "en": "Add to that the cold weather, having to find a shared bike that works, and seeing with his own eyes how the cleaning lady wipes down the equipment (\"No wonder you have to wipe the machines twice\"), and the hassles slowly piled up.",
+     "segments": [
+      {"zh": "再加上", "py": "zàijiāshàng", "gl": "add to that"},
+      {"zh": "天", "py": "tiān", "gl": "weather"},
+      {"zh": "冷", "py": "lěng", "gl": "cold"},
+      {"zh": "、"},
+      {"zh": "要", "py": "yào", "gl": "need to"},
+      {"zh": "找", "py": "zhǎo", "gl": "find"},
+      {"zh": "能", "py": "néng", "gl": "can"},
+      {"zh": "用", "py": "yòng", "gl": "use"},
+      {"zh": "的", "py": "de", "gl": "(modifier particle)"},
+      {"zh": "共享单车", "py": "gòngxiǎng dānchē", "gl": "shared bike"},
+      {"zh": "，"},
+      {"zh": "还有", "py": "háiyǒu", "gl": "and also"},
+      {"zh": "亲眼", "py": "qīnyǎn", "gl": "with own eyes"},
+      {"zh": "看到", "py": "kàndào", "gl": "see"},
+      {"zh": "保洁", "py": "bǎojié", "gl": "cleaning"},
+      {"zh": "阿姨", "py": "āyí", "gl": "lady"},
+      {"zh": "擦", "py": "cā", "gl": "wipe"},
+      {"zh": "器械", "py": "qìxiè", "gl": "equipment"},
+      {"zh": "的", "py": "de", "gl": "(possessive particle)"},
+      {"zh": "方法", "py": "fāngfǎ", "gl": "way"},
+      {"zh": "（"},
+      {"zh": "“"},
+      {"zh": "难怪", "py": "nánguài", "gl": "no wonder"},
+      {"zh": "器械", "py": "qìxiè", "gl": "equipment"},
+      {"zh": "得", "py": "děi", "gl": "have to"},
+      {"zh": "擦", "py": "cā", "gl": "wipe"},
+      {"zh": "两", "py": "liǎng", "gl": "two"},
+      {"zh": "遍", "py": "biàn", "gl": "times"},
+      {"zh": "”"},
+      {"zh": "）"},
+      {"zh": "，"},
+      {"zh": "麻烦", "py": "máfan", "gl": "hassles"},
+      {"zh": "一点点", "py": "yìdiǎndiǎn", "gl": "little by little"},
+      {"zh": "堆", "py": "duī", "gl": "pile"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "起来", "py": "qǐlai", "gl": "up"},
+      {"zh": "。"}
+     ],
+     "start": 111.06,
+     "end": 125.79
+    }
+   ]
+  },
+  {
+   "id": "p8",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s017",
+     "zh": "小区里的健身房今年夏天因租金太高关门了，对面新开了一家。",
+     "en": "The gym in his residential complex closed this summer because the rent was too high, and a new one opened across the street.",
+     "segments": [
+      {"zh": "小区", "py": "xiǎoqū", "gl": "residential complex"},
+      {"zh": "里", "py": "li", "gl": "in"},
+      {"zh": "的", "py": "de", "gl": "(modifier particle)"},
+      {"zh": "健身房", "py": "jiànshēnfáng", "gl": "gym"},
+      {"zh": "今年", "py": "jīnnián", "gl": "this year"},
+      {"zh": "夏天", "py": "xiàtiān", "gl": "summer"},
+      {"zh": "因", "py": "yīn", "gl": "because of"},
+      {"zh": "租金", "py": "zūjīn", "gl": "rent"},
+      {"zh": "太", "py": "tài", "gl": "too"},
+      {"zh": "高", "py": "gāo", "gl": "high"},
+      {"zh": "关门", "py": "guānmén", "gl": "close down"},
+      {"zh": "了", "py": "le", "gl": "(change of state)"},
+      {"zh": "，"},
+      {"zh": "对面", "py": "duìmiàn", "gl": "across the street"},
+      {"zh": "新", "py": "xīn", "gl": "newly"},
+      {"zh": "开", "py": "kāi", "gl": "open"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "一", "py": "yì", "gl": "one"},
+      {"zh": "家", "py": "jiā", "gl": "(measure word for businesses)"},
+      {"zh": "。"}
+     ],
+     "start": 126.38,
+     "end": 133.15
+    },
+    {
+     "id": "s018",
+     "zh": "不过得当心：有个出名的骗局，健身房先卖会员卡，开三到六个月就关门，一分钱不退。",
+     "en": "But you have to be careful: there's a well-known scam where a gym sells memberships first, then closes after three to six months without refunding a cent.",
+     "segments": [
+      {"zh": "不过", "py": "búguò", "gl": "but"},
+      {"zh": "得", "py": "děi", "gl": "have to"},
+      {"zh": "当心", "py": "dāngxīn", "gl": "be careful"},
+      {"zh": "："},
+      {"zh": "有", "py": "yǒu", "gl": "there is"},
+      {"zh": "个", "py": "ge", "gl": "(measure word)"},
+      {"zh": "出名", "py": "chūmíng", "gl": "well-known"},
+      {"zh": "的", "py": "de", "gl": "(modifier particle)"},
+      {"zh": "骗局", "py": "piànjú", "gl": "scam"},
+      {"zh": "，"},
+      {"zh": "健身房", "py": "jiànshēnfáng", "gl": "gym"},
+      {"zh": "先", "py": "xiān", "gl": "first"},
+      {"zh": "卖", "py": "mài", "gl": "sell"},
+      {"zh": "会员卡", "py": "huìyuánkǎ", "gl": "membership card"},
+      {"zh": "，"},
+      {"zh": "开", "py": "kāi", "gl": "operate"},
+      {"zh": "三", "py": "sān", "gl": "three"},
+      {"zh": "到", "py": "dào", "gl": "to"},
+      {"zh": "六", "py": "liù", "gl": "six"},
+      {"zh": "个", "py": "ge", "gl": "(measure word)"},
+      {"zh": "月", "py": "yuè", "gl": "months"},
+      {"zh": "就", "py": "jiù", "gl": "then"},
+      {"zh": "关门", "py": "guānmén", "gl": "close down"},
+      {"zh": "，"},
+      {"zh": "一分钱", "py": "yìfēnqián", "gl": "a single cent"},
+      {"zh": "不", "py": "bú", "gl": "not"},
+      {"zh": "退", "py": "tuì", "gl": "refund"},
+      {"zh": "。"}
+     ],
+     "start": 133.38,
+     "end": 143.51
+    },
+    {
+     "id": "s019",
+     "zh": "他还要求能24小时进出。",
+     "en": "He also wants 24-hour access.",
+     "segments": [
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "还", "py": "hái", "gl": "also"},
+      {"zh": "要求", "py": "yāoqiú", "gl": "require"},
+      {"zh": "能", "py": "néng", "gl": "be able to"},
+      {"zh": "24"},
+      {"zh": "小时", "py": "xiǎoshí", "gl": "hours"},
+      {"zh": "进出", "py": "jìnchū", "gl": "come and go"},
+      {"zh": "。"}
+     ],
+     "start": 143.84,
+     "end": 146.93
+    },
+    {
+     "id": "s020",
+     "zh": "上午十点开到晚上九点的健身房，是给“富太太”准备的，“可不是我。这家伙还得去教室”。",
+     "en": "A gym that's open from 10 a.m. to 9 p.m. is meant for \"rich housewives\" — \"Not me. This guy has to go to the classroom.\"",
+     "segments": [
+      {"zh": "上午", "py": "shàngwǔ", "gl": "morning"},
+      {"zh": "十", "py": "shí", "gl": "ten"},
+      {"zh": "点", "py": "diǎn", "gl": "o'clock"},
+      {"zh": "开", "py": "kāi", "gl": "open"},
+      {"zh": "到", "py": "dào", "gl": "until"},
+      {"zh": "晚上", "py": "wǎnshang", "gl": "evening"},
+      {"zh": "九", "py": "jiǔ", "gl": "nine"},
+      {"zh": "点", "py": "diǎn", "gl": "o'clock"},
+      {"zh": "的", "py": "de", "gl": "(modifier particle)"},
+      {"zh": "健身房", "py": "jiànshēnfáng", "gl": "gym"},
+      {"zh": "，"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "给", "py": "gěi", "gl": "for"},
+      {"zh": "“"},
+      {"zh": "富太太", "py": "fùtàitai", "gl": "rich housewives"},
+      {"zh": "”"},
+      {"zh": "准备", "py": "zhǔnbèi", "gl": "prepared"},
+      {"zh": "的", "py": "de", "gl": "(emphasis particle)"},
+      {"zh": "，"},
+      {"zh": "“"},
+      {"zh": "可", "py": "kě", "gl": "(emphasis)"},
+      {"zh": "不是", "py": "búshì", "gl": "is not"},
+      {"zh": "我", "py": "wǒ", "gl": "me"},
+      {"zh": "。"},
+      {"zh": "这", "py": "zhè", "gl": "this"},
+      {"zh": "家伙", "py": "jiāhuo", "gl": "guy"},
+      {"zh": "还", "py": "hái", "gl": "still"},
+      {"zh": "得", "py": "děi", "gl": "have to"},
+      {"zh": "去", "py": "qù", "gl": "go to"},
+      {"zh": "教室", "py": "jiàoshì", "gl": "classroom"},
+      {"zh": "”"},
+      {"zh": "。"}
+     ],
+     "start": 147.62,
+     "end": 156.79
+    }
+   ]
+  },
+  {
+   "id": "p9",
+   "type": "heading",
+   "sentences": [
+    {
+     "id": "s021",
+     "zh": "壶铃、跳绳和单腿深蹲",
+     "en": "Kettlebells, jump rope and single-leg squats",
+     "segments": [
+      {"zh": "壶铃", "py": "húlíng", "gl": "kettlebells"},
+      {"zh": "、"},
+      {"zh": "跳绳", "py": "tiàoshéng", "gl": "jump rope"},
+      {"zh": "和", "py": "hé", "gl": "and"},
+      {"zh": "单腿", "py": "dāntuǐ", "gl": "single-leg"},
+      {"zh": "深蹲", "py": "shēndūn", "gl": "squats"}
+     ],
+     "start": 158.24,
+     "end": 161.19
+    }
+   ]
+  },
+  {
+   "id": "p10",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s022",
+     "zh": "昨天早上六点半，史蒂文在家练壶铃，最重的是28公斤。",
+     "en": "Yesterday at 6:30 a.m., Steven trained with kettlebells at home. The heaviest was 28 kilograms.",
+     "segments": [
+      {"zh": "昨天", "py": "zuótiān", "gl": "yesterday"},
+      {"zh": "早上", "py": "zǎoshang", "gl": "morning"},
+      {"zh": "六点", "py": "liù diǎn", "gl": "six o'clock"},
+      {"zh": "半", "py": "bàn", "gl": "half past"},
+      {"zh": "，"},
+      {"zh": "史蒂文", "py": "Shǐdìwén", "gl": "Steven"},
+      {"zh": "在家", "py": "zàijiā", "gl": "at home"},
+      {"zh": "练", "py": "liàn", "gl": "train with"},
+      {"zh": "壶铃", "py": "húlíng", "gl": "kettlebells"},
+      {"zh": "，"},
+      {"zh": "最", "py": "zuì", "gl": "most"},
+      {"zh": "重", "py": "zhòng", "gl": "heavy"},
+      {"zh": "的", "py": "de", "gl": "(nominalizer) one"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "28"},
+      {"zh": "公斤", "py": "gōngjīn", "gl": "kilograms"},
+      {"zh": "。"}
+     ],
+     "start": 162.1,
+     "end": 168.93
+    },
+    {
+     "id": "s023",
+     "zh": "得益于今年练了更重的器械，28公斤比以前轻松了。",
+     "en": "Thanks to training with heavier weights this year, 28 kilograms feels easier than before.",
+     "segments": [
+      {"zh": "得益于", "py": "déyìyú", "gl": "thanks to"},
+      {"zh": "今年", "py": "jīnnián", "gl": "this year"},
+      {"zh": "练", "py": "liàn", "gl": "train"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "更", "py": "gèng", "gl": "even more"},
+      {"zh": "重", "py": "zhòng", "gl": "heavy"},
+      {"zh": "的", "py": "de", "gl": "(attributive)"},
+      {"zh": "器械", "py": "qìxiè", "gl": "equipment, weights"},
+      {"zh": "，"},
+      {"zh": "28"},
+      {"zh": "公斤", "py": "gōngjīn", "gl": "kilograms"},
+      {"zh": "比", "py": "bǐ", "gl": "compared to"},
+      {"zh": "以前", "py": "yǐqián", "gl": "before"},
+      {"zh": "轻松", "py": "qīngsōng", "gl": "easy"},
+      {"zh": "了", "py": "le", "gl": "(change of state)"},
+      {"zh": "。"}
+     ],
+     "start": 169.46,
+     "end": 175.37
+    },
+    {
+     "id": "s024",
+     "zh": "说实话，“举铁比跑步容易”。",
+     "en": "To be honest, \"lifting weights is easier than running.\"",
+     "segments": [
+      {"zh": "说实话", "py": "shuō shíhuà", "gl": "to be honest"},
+      {"zh": "，"},
+      {"zh": "“"},
+      {"zh": "举铁", "py": "jǔtiě", "gl": "lifting weights"},
+      {"zh": "比", "py": "bǐ", "gl": "than"},
+      {"zh": "跑步", "py": "pǎobù", "gl": "running"},
+      {"zh": "容易", "py": "róngyì", "gl": "easy"},
+      {"zh": "”"},
+      {"zh": "。"}
+     ],
+     "start": 175.72,
+     "end": 179.15
+    },
+    {
+     "id": "s025",
+     "zh": "冬天跑步意味着寒冷、疲惫，还有一堆要洗的衣服。",
+     "en": "Running in winter means cold, exhaustion, and a pile of laundry to wash.",
+     "segments": [
+      {"zh": "冬天", "py": "dōngtiān", "gl": "winter"},
+      {"zh": "跑步", "py": "pǎobù", "gl": "running"},
+      {"zh": "意味着", "py": "yìwèizhe", "gl": "means"},
+      {"zh": "寒冷", "py": "hánlěng", "gl": "cold"},
+      {"zh": "、"},
+      {"zh": "疲惫", "py": "píbèi", "gl": "exhaustion"},
+      {"zh": "，"},
+      {"zh": "还有", "py": "háiyǒu", "gl": "and also"},
+      {"zh": "一堆", "py": "yìduī", "gl": "a pile"},
+      {"zh": "要", "py": "yào", "gl": "need to"},
+      {"zh": "洗", "py": "xǐ", "gl": "wash"},
+      {"zh": "的", "py": "de", "gl": "(attributive)"},
+      {"zh": "衣服", "py": "yīfu", "gl": "clothes"},
+      {"zh": "。"}
+     ],
+     "start": 179.62,
+     "end": 185.85
+    }
+   ]
+  },
+  {
+   "id": "p11",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s026",
+     "zh": "昨天他也跑了步，还带上了跳绳：",
+     "en": "Yesterday he went for a run too, and brought a jump rope along:",
+     "segments": [
+      {"zh": "昨天", "py": "zuótiān", "gl": "yesterday"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "也", "py": "yě", "gl": "also"},
+      {"zh": "跑", "py": "pǎo", "gl": "run"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "步", "py": "bù", "gl": "(run) step"},
+      {"zh": "，"},
+      {"zh": "还", "py": "hái", "gl": "also"},
+      {"zh": "带上", "py": "dàishang", "gl": "bring along"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "跳绳", "py": "tiàoshéng", "gl": "jump rope"},
+      {"zh": "："}
+     ],
+     "start": 186.46,
+     "end": 190.07
+    }
+   ]
+  },
+  {
+   "id": "p12",
+   "type": "item",
+   "sentences": [
+    {
+     "id": "s027",
+     "zh": "重新练回双摇跳绳，下一个目标是三摇。",
+     "en": "He's back to doing double-unders with the jump rope; the next goal is triple-unders.",
+     "segments": [
+      {"zh": "重新", "py": "chóngxīn", "gl": "again"},
+      {"zh": "练", "py": "liàn", "gl": "practice"},
+      {"zh": "回", "py": "huí", "gl": "back"},
+      {"zh": "双摇", "py": "shuāngyáo", "gl": "double-unders"},
+      {"zh": "跳绳", "py": "tiàoshéng", "gl": "jump rope"},
+      {"zh": "，"},
+      {"zh": "下一个", "py": "xià yí ge", "gl": "next"},
+      {"zh": "目标", "py": "mùbiāo", "gl": "goal"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "三摇", "py": "sānyáo", "gl": "triple-unders"},
+      {"zh": "。"}
+     ],
+     "start": 190.4,
+     "end": 195.01
+    },
+    {
+     "id": "s028",
+     "zh": "不过他对CrossFit和马拉松毫无兴趣，跑步是为了健康和缓解焦虑。",
+     "en": "But he has zero interest in CrossFit or marathons; he runs for his health and to ease anxiety.",
+     "segments": [
+      {"zh": "不过", "py": "búguò", "gl": "but"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "对", "py": "duì", "gl": "toward"},
+      {"zh": "CrossFit"},
+      {"zh": "和", "py": "hé", "gl": "and"},
+      {"zh": "马拉松", "py": "mǎlāsōng", "gl": "marathons"},
+      {"zh": "毫无", "py": "háowú", "gl": "not at all"},
+      {"zh": "兴趣", "py": "xìngqù", "gl": "interest"},
+      {"zh": "，"},
+      {"zh": "跑步", "py": "pǎobù", "gl": "running"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "为了", "py": "wèile", "gl": "for the sake of"},
+      {"zh": "健康", "py": "jiànkāng", "gl": "health"},
+      {"zh": "和", "py": "hé", "gl": "and"},
+      {"zh": "缓解", "py": "huǎnjiě", "gl": "relieve"},
+      {"zh": "焦虑", "py": "jiāolǜ", "gl": "anxiety"},
+      {"zh": "。"}
+     ],
+     "start": 195.7,
+     "end": 203.69
+    }
+   ]
+  },
+  {
+   "id": "p13",
+   "type": "item",
+   "sentences": [
+    {
+     "id": "s029",
+     "zh": "借助门框和吊环做辅助单腿深蹲，“活脱脱一个老头在费劲地蹲下”。",
+     "en": "He does assisted single-leg squats using a door frame and gymnastic rings: \"just like an old man struggling to squat down.\"",
+     "segments": [
+      {"zh": "借助", "py": "jièzhù", "gl": "with the help of"},
+      {"zh": "门框", "py": "ménkuàng", "gl": "door frame"},
+      {"zh": "和", "py": "hé", "gl": "and"},
+      {"zh": "吊环", "py": "diàohuán", "gl": "gymnastic rings"},
+      {"zh": "做", "py": "zuò", "gl": "do"},
+      {"zh": "辅助", "py": "fǔzhù", "gl": "assisted"},
+      {"zh": "单腿", "py": "dāntuǐ", "gl": "single-leg"},
+      {"zh": "深蹲", "py": "shēndūn", "gl": "squats"},
+      {"zh": "，"},
+      {"zh": "“"},
+      {"zh": "活脱脱", "py": "huótuōtuō", "gl": "exactly like"},
+      {"zh": "一个", "py": "yí ge", "gl": "a"},
+      {"zh": "老头", "py": "lǎotóu", "gl": "old man"},
+      {"zh": "在", "py": "zài", "gl": "(ongoing action)"},
+      {"zh": "费劲", "py": "fèijìn", "gl": "with effort"},
+      {"zh": "地", "py": "de", "gl": "(adverbial)"},
+      {"zh": "蹲下", "py": "dūnxia", "gl": "squat down"},
+      {"zh": "”"},
+      {"zh": "。"}
+     ],
+     "start": 204.36,
+     "end": 212.43
+    }
+   ]
+  },
+  {
+   "id": "p14",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s030",
+     "zh": "在家他只用28公斤，再重的一旦脱手，修地板的钱就把省下的健身费抵消了。",
+     "en": "At home he only uses 28 kilograms. If anything heavier slipped out of his hands, the cost of fixing the floor would cancel out what he saves on gym fees.",
+     "segments": [
+      {"zh": "在家", "py": "zàijiā", "gl": "at home"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "只", "py": "zhǐ", "gl": "only"},
+      {"zh": "用", "py": "yòng", "gl": "uses"},
+      {"zh": "28"},
+      {"zh": "公斤", "py": "gōngjīn", "gl": "kilograms"},
+      {"zh": "，"},
+      {"zh": "再", "py": "zài", "gl": "any more"},
+      {"zh": "重", "py": "zhòng", "gl": "heavy"},
+      {"zh": "的", "py": "de", "gl": "(nominalizer) one"},
+      {"zh": "一旦", "py": "yídàn", "gl": "once, if"},
+      {"zh": "脱手", "py": "tuōshǒu", "gl": "slip from hands"},
+      {"zh": "，"},
+      {"zh": "修", "py": "xiū", "gl": "repair"},
+      {"zh": "地板", "py": "dìbǎn", "gl": "floor"},
+      {"zh": "的", "py": "de", "gl": "(attributive)"},
+      {"zh": "钱", "py": "qián", "gl": "money"},
+      {"zh": "就", "py": "jiù", "gl": "then"},
+      {"zh": "把", "py": "bǎ", "gl": "(object marker)"},
+      {"zh": "省下", "py": "shěngxia", "gl": "save"},
+      {"zh": "的", "py": "de", "gl": "(attributive)"},
+      {"zh": "健身费", "py": "jiànshēnfèi", "gl": "gym fees"},
+      {"zh": "抵消", "py": "dǐxiāo", "gl": "cancel out"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "。"}
+     ],
+     "start": 213.0,
+     "end": 221.94
+    }
+   ]
+  },
+  {
+   "id": "p15",
+   "type": "heading",
+   "sentences": [
+    {
+     "id": "s031",
+     "zh": "备课与第六次小测",
+     "en": "Lesson prep and the sixth quiz",
+     "segments": [
+      {"zh": "备课", "py": "bèikè", "gl": "lesson preparation"},
+      {"zh": "与", "py": "yǔ", "gl": "and"},
+      {"zh": "第", "py": "dì", "gl": "(ordinal prefix)"},
+      {"zh": "六", "py": "liù", "gl": "six"},
+      {"zh": "次", "py": "cì", "gl": "(occurrence)"},
+      {"zh": "小测", "py": "xiǎocè", "gl": "quiz"}
+     ],
+     "start": 221.94,
+     "end": 224.45
+    }
+   ]
+  },
+  {
+   "id": "p16",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s032",
+     "zh": "现在是第13周，距离第15周的口语考试只剩两次课。",
+     "en": "It's now week 13, and there are only two classes left before the speaking exam in week 15.",
+     "segments": [
+      {"zh": "现在", "py": "xiànzài", "gl": "now"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "第", "py": "dì", "gl": "(ordinal prefix)"},
+      {"zh": "13"},
+      {"zh": "周", "py": "zhōu", "gl": "week"},
+      {"zh": "，"},
+      {"zh": "距离", "py": "jùlí", "gl": "until; distance from"},
+      {"zh": "第", "py": "dì", "gl": "(ordinal prefix)"},
+      {"zh": "15"},
+      {"zh": "周", "py": "zhōu", "gl": "week"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "口语", "py": "kǒuyǔ", "gl": "spoken language"},
+      {"zh": "考试", "py": "kǎoshì", "gl": "exam"},
+      {"zh": "只", "py": "zhǐ", "gl": "only"},
+      {"zh": "剩", "py": "shèng", "gl": "remain"},
+      {"zh": "两", "py": "liǎng", "gl": "two"},
+      {"zh": "次", "py": "cì", "gl": "(occurrence)"},
+      {"zh": "课", "py": "kè", "gl": "class"},
+      {"zh": "。"}
+     ],
+     "start": 225.34,
+     "end": 230.69
+    },
+    {
+     "id": "s033",
+     "zh": "每次课大约要备两个小时，时间很紧。",
+     "en": "Each class takes about two hours to prepare, so time is tight.",
+     "segments": [
+      {"zh": "每", "py": "měi", "gl": "each"},
+      {"zh": "次", "py": "cì", "gl": "(occurrence)"},
+      {"zh": "课", "py": "kè", "gl": "class"},
+      {"zh": "大约", "py": "dàyuē", "gl": "about"},
+      {"zh": "要", "py": "yào", "gl": "need"},
+      {"zh": "备", "py": "bèi", "gl": "prepare"},
+      {"zh": "两", "py": "liǎng", "gl": "two"},
+      {"zh": "个", "py": "ge", "gl": "(measure word)"},
+      {"zh": "小时", "py": "xiǎoshí", "gl": "hours"},
+      {"zh": "，"},
+      {"zh": "时间", "py": "shíjiān", "gl": "time"},
+      {"zh": "很", "py": "hěn", "gl": "very"},
+      {"zh": "紧", "py": "jǐn", "gl": "tight"},
+      {"zh": "。"}
+     ],
+     "start": 231.12,
+     "end": 235.01
+    },
+    {
+     "id": "s034",
+     "zh": "他对学生说印不出小测卷子，其实是还没写完，学生们似乎并不介意。",
+     "en": "He told the students he couldn't print the quiz papers, but actually he hadn't finished writing them yet; the students didn't seem to mind.",
+     "segments": [
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "对", "py": "duì", "gl": "to"},
+      {"zh": "学生", "py": "xuésheng", "gl": "students"},
+      {"zh": "说", "py": "shuō", "gl": "said"},
+      {"zh": "印不出", "py": "yìnbuchū", "gl": "couldn't print"},
+      {"zh": "小测", "py": "xiǎocè", "gl": "quiz"},
+      {"zh": "卷子", "py": "juànzi", "gl": "test papers"},
+      {"zh": "，"},
+      {"zh": "其实", "py": "qíshí", "gl": "actually"},
+      {"zh": "是", "py": "shì", "gl": "it was"},
+      {"zh": "还", "py": "hái", "gl": "still"},
+      {"zh": "没", "py": "méi", "gl": "not (yet)"},
+      {"zh": "写完", "py": "xiěwán", "gl": "finish writing"},
+      {"zh": "，"},
+      {"zh": "学生们", "py": "xuéshengmen", "gl": "the students"},
+      {"zh": "似乎", "py": "sìhū", "gl": "seem"},
+      {"zh": "并", "py": "bìng", "gl": "(emphatic) at all"},
+      {"zh": "不", "py": "bú", "gl": "not"},
+      {"zh": "介意", "py": "jièyì", "gl": "mind"},
+      {"zh": "。"}
+     ],
+     "start": 235.3,
+     "end": 242.47
+    }
+   ]
+  },
+  {
+   "id": "p17",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s035",
+     "zh": "第六次，也是最后一次小测就在下周。",
+     "en": "The sixth and final quiz is next week.",
+     "segments": [
+      {"zh": "第", "py": "dì", "gl": "(ordinal prefix)"},
+      {"zh": "六", "py": "liù", "gl": "six"},
+      {"zh": "次", "py": "cì", "gl": "(occurrence)"},
+      {"zh": "，"},
+      {"zh": "也", "py": "yě", "gl": "also"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "最后", "py": "zuìhòu", "gl": "last"},
+      {"zh": "一", "py": "yí", "gl": "one"},
+      {"zh": "次", "py": "cì", "gl": "(occurrence)"},
+      {"zh": "小测", "py": "xiǎocè", "gl": "quiz"},
+      {"zh": "就", "py": "jiù", "gl": "(emphasis) just"},
+      {"zh": "在", "py": "zài", "gl": "is at"},
+      {"zh": "下周", "py": "xiàzhōu", "gl": "next week"},
+      {"zh": "。"}
+     ],
+     "start": 242.94,
+     "end": 246.79
+    },
+    {
+     "id": "s036",
+     "zh": "阅读对学生不难，听力更吃力。",
+     "en": "Reading isn't hard for the students; listening is more of a struggle.",
+     "segments": [
+      {"zh": "阅读", "py": "yuèdú", "gl": "reading"},
+      {"zh": "对", "py": "duì", "gl": "for"},
+      {"zh": "学生", "py": "xuésheng", "gl": "students"},
+      {"zh": "不", "py": "bù", "gl": "not"},
+      {"zh": "难", "py": "nán", "gl": "difficult"},
+      {"zh": "，"},
+      {"zh": "听力", "py": "tīnglì", "gl": "listening"},
+      {"zh": "更", "py": "gèng", "gl": "more"},
+      {"zh": "吃力", "py": "chīlì", "gl": "strenuous"},
+      {"zh": "。"}
+     ],
+     "start": 247.12,
+     "end": 250.47
+    },
+    {
+     "id": "s037",
+     "zh": "第五次小测里，Claude出的题不只考事实，还考“怎么说”，比如“let me add to that”。",
+     "en": "In the fifth quiz, the questions Claude wrote tested not just facts but also \"how to say it,\" such as \"let me add to that.\"",
+     "segments": [
+      {"zh": "第", "py": "dì", "gl": "(ordinal prefix)"},
+      {"zh": "五", "py": "wǔ", "gl": "five"},
+      {"zh": "次", "py": "cì", "gl": "(occurrence)"},
+      {"zh": "小测", "py": "xiǎocè", "gl": "quiz"},
+      {"zh": "里", "py": "lǐ", "gl": "in"},
+      {"zh": "，"},
+      {"zh": "Claude"},
+      {"zh": "出", "py": "chū", "gl": "set (questions)"},
+      {"zh": "的", "py": "de", "gl": "(attributive)"},
+      {"zh": "题", "py": "tí", "gl": "questions"},
+      {"zh": "不只", "py": "bùzhǐ", "gl": "not only"},
+      {"zh": "考", "py": "kǎo", "gl": "test"},
+      {"zh": "事实", "py": "shìshí", "gl": "facts"},
+      {"zh": "，"},
+      {"zh": "还", "py": "hái", "gl": "also"},
+      {"zh": "考", "py": "kǎo", "gl": "test"},
+      {"zh": "“"},
+      {"zh": "怎么", "py": "zěnme", "gl": "how"},
+      {"zh": "说", "py": "shuō", "gl": "say"},
+      {"zh": "”"},
+      {"zh": "，"},
+      {"zh": "比如", "py": "bǐrú", "gl": "for example"},
+      {"zh": "“"},
+      {"zh": "let me add to that"},
+      {"zh": "”"},
+      {"zh": "。"}
+     ],
+     "start": 250.98,
+     "end": 258.89
+    },
+    {
+     "id": "s038",
+     "zh": "培养批判性思维，正是老师证明自己不会被AI取代的办法。",
+     "en": "Developing critical thinking is exactly how a teacher proves they won't be replaced by AI.",
+     "segments": [
+      {"zh": "培养", "py": "péiyǎng", "gl": "cultivate"},
+      {"zh": "批判性", "py": "pīpànxìng", "gl": "critical"},
+      {"zh": "思维", "py": "sīwéi", "gl": "thinking"},
+      {"zh": "，"},
+      {"zh": "正是", "py": "zhèngshì", "gl": "is precisely"},
+      {"zh": "老师", "py": "lǎoshī", "gl": "teacher"},
+      {"zh": "证明", "py": "zhèngmíng", "gl": "prove"},
+      {"zh": "自己", "py": "zìjǐ", "gl": "oneself"},
+      {"zh": "不会", "py": "búhuì", "gl": "will not"},
+      {"zh": "被", "py": "bèi", "gl": "(passive marker)"},
+      {"zh": "AI"},
+      {"zh": "取代", "py": "qǔdài", "gl": "replace"},
+      {"zh": "的", "py": "de", "gl": "(attributive)"},
+      {"zh": "办法", "py": "bànfǎ", "gl": "way; method"},
+      {"zh": "。"}
+     ],
+     "start": 259.32,
+     "end": 264.89
+    }
+   ]
+  },
+  {
+   "id": "p18",
+   "type": "heading",
+   "sentences": [
+    {
+     "id": "s039",
+     "zh": "利益相关者一课",
+     "en": "A lesson on stakeholders",
+     "segments": [
+      {"zh": "利益相关者", "py": "lìyìxiāngguānzhě", "gl": "stakeholder"},
+      {"zh": "一", "py": "yí", "gl": "one"},
+      {"zh": "课", "py": "kè", "gl": "lesson"}
+     ],
+     "start": 265.16,
+     "end": 267.13
+    }
+   ]
+  },
+  {
+   "id": "p19",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s040",
+     "zh": "先说拼写：steak holder 是餐馆里的员工，stakeholder 才是持有餐馆股份的人。",
+     "en": "First, spelling: a \"steak holder\" is a restaurant employee; a \"stakeholder\" is someone who owns shares in the restaurant.",
+     "segments": [
+      {"zh": "先", "py": "xiān", "gl": "first"},
+      {"zh": "说", "py": "shuō", "gl": "talk about"},
+      {"zh": "拼写", "py": "pīnxiě", "gl": "spelling"},
+      {"zh": "："},
+      {"zh": "steak holder"},
+      {"zh": " "},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "餐馆", "py": "cānguǎn", "gl": "restaurant"},
+      {"zh": "里", "py": "lǐ", "gl": "in"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "员工", "py": "yuángōng", "gl": "employee"},
+      {"zh": "，"},
+      {"zh": "stakeholder"},
+      {"zh": " "},
+      {"zh": "才", "py": "cái", "gl": "actually, only"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "持有", "py": "chíyǒu", "gl": "hold, own"},
+      {"zh": "餐馆", "py": "cānguǎn", "gl": "restaurant"},
+      {"zh": "股份", "py": "gǔfèn", "gl": "shares"},
+      {"zh": "的", "py": "de", "gl": "(modifier marker)"},
+      {"zh": "人", "py": "rén", "gl": "person"},
+      {"zh": "。"}
+     ],
+     "start": 267.88,
+     "end": 276.25
+    },
+    {
+     "id": "s041",
+     "zh": "问学生谁能影响大学，他们说出了黄仁勋、雷军和国家领导人。",
+     "en": "When asked who can influence the university, the students named Jensen Huang, Lei Jun and the country's leaders.",
+     "segments": [
+      {"zh": "问", "py": "wèn", "gl": "ask"},
+      {"zh": "学生", "py": "xuésheng", "gl": "students"},
+      {"zh": "谁", "py": "shéi", "gl": "who"},
+      {"zh": "能", "py": "néng", "gl": "can"},
+      {"zh": "影响", "py": "yǐngxiǎng", "gl": "influence"},
+      {"zh": "大学", "py": "dàxué", "gl": "university"},
+      {"zh": "，"},
+      {"zh": "他们", "py": "tāmen", "gl": "they"},
+      {"zh": "说出", "py": "shuōchū", "gl": "name, say out"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "黄仁勋", "py": "Huáng Rénxūn", "gl": "Jensen Huang"},
+      {"zh": "、"},
+      {"zh": "雷军", "py": "Léi Jūn", "gl": "Lei Jun"},
+      {"zh": "和", "py": "hé", "gl": "and"},
+      {"zh": "国家", "py": "guójiā", "gl": "country"},
+      {"zh": "领导人", "py": "lǐngdǎorén", "gl": "leaders"},
+      {"zh": "。"}
+     ],
+     "start": 276.92,
+     "end": 284.19
+    },
+    {
+     "id": "s042",
+     "zh": "其实想近一点：“黄仁勋可不会给你打电话……你妈妈才会。”",
+     "en": "Actually, think closer to home: \"Jensen Huang isn't going to call you... your mom is.\"",
+     "segments": [
+      {"zh": "其实", "py": "qíshí", "gl": "actually"},
+      {"zh": "想", "py": "xiǎng", "gl": "think"},
+      {"zh": "近", "py": "jìn", "gl": "close"},
+      {"zh": "一点", "py": "yìdiǎn", "gl": "a bit"},
+      {"zh": "："},
+      {"zh": "“"},
+      {"zh": "黄仁勋", "py": "Huáng Rénxūn", "gl": "Jensen Huang"},
+      {"zh": "可", "py": "kě", "gl": "(emphasis)"},
+      {"zh": "不会", "py": "búhuì", "gl": "won't"},
+      {"zh": "给", "py": "gěi", "gl": "to"},
+      {"zh": "你", "py": "nǐ", "gl": "you"},
+      {"zh": "打电话", "py": "dǎ diànhuà", "gl": "make a phone call"},
+      {"zh": "……"},
+      {"zh": "你", "py": "nǐ", "gl": "your"},
+      {"zh": "妈妈", "py": "māma", "gl": "mom"},
+      {"zh": "才", "py": "cái", "gl": "(contrast: she is)"},
+      {"zh": "会", "py": "huì", "gl": "will"},
+      {"zh": "。"},
+      {"zh": "”"}
+     ],
+     "start": 284.46,
+     "end": 290.47
+    }
+   ]
+  },
+  {
+   "id": "p20",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s043",
+     "zh": "课上讲了家长、老师、学校，还有作为“顾客”的学生。",
+     "en": "The class covered parents, teachers, the school, and also students as \"customers.\"",
+     "segments": [
+      {"zh": "课上", "py": "kèshang", "gl": "in class"},
+      {"zh": "讲", "py": "jiǎng", "gl": "talk about"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "家长", "py": "jiāzhǎng", "gl": "parents"},
+      {"zh": "、"},
+      {"zh": "老师", "py": "lǎoshī", "gl": "teachers"},
+      {"zh": "、"},
+      {"zh": "学校", "py": "xuéxiào", "gl": "school"},
+      {"zh": "，"},
+      {"zh": "还有", "py": "háiyǒu", "gl": "and also"},
+      {"zh": "作为", "py": "zuòwéi", "gl": "as"},
+      {"zh": "“"},
+      {"zh": "顾客", "py": "gùkè", "gl": "customer"},
+      {"zh": "”"},
+      {"zh": "的", "py": "de", "gl": "(modifier marker)"},
+      {"zh": "学生", "py": "xuésheng", "gl": "students"},
+      {"zh": "。"}
+     ],
+     "start": 291.42,
+     "end": 297.21
+    },
+    {
+     "id": "s044",
+     "zh": "如果新疆吐鲁番提供免费奖学金，学生愿意放弃花钱读北京吗？",
+     "en": "If Turpan in Xinjiang offered a free scholarship, would students give up paying to study in Beijing?",
+     "segments": [
+      {"zh": "如果", "py": "rúguǒ", "gl": "if"},
+      {"zh": "新疆", "py": "Xīnjiāng", "gl": "Xinjiang"},
+      {"zh": "吐鲁番", "py": "Tǔlǔfān", "gl": "Turpan"},
+      {"zh": "提供", "py": "tígōng", "gl": "offer"},
+      {"zh": "免费", "py": "miǎnfèi", "gl": "free"},
+      {"zh": "奖学金", "py": "jiǎngxuéjīn", "gl": "scholarship"},
+      {"zh": "，"},
+      {"zh": "学生", "py": "xuésheng", "gl": "students"},
+      {"zh": "愿意", "py": "yuànyì", "gl": "be willing"},
+      {"zh": "放弃", "py": "fàngqì", "gl": "give up"},
+      {"zh": "花钱", "py": "huāqián", "gl": "spend money"},
+      {"zh": "读", "py": "dú", "gl": "study (at)"},
+      {"zh": "北京", "py": "Běijīng", "gl": "Beijing"},
+      {"zh": "吗", "py": "ma", "gl": "(question particle)"},
+      {"zh": "？"}
+     ],
+     "start": 297.76,
+     "end": 303.99
+    },
+    {
+     "id": "s045",
+     "zh": "当然不。",
+     "en": "Of course not.",
+     "segments": [
+      {"zh": "当然", "py": "dāngrán", "gl": "of course"},
+      {"zh": "不", "py": "bù", "gl": "not"},
+      {"zh": "。"}
+     ],
+     "start": 304.3,
+     "end": 305.35
+    },
+    {
+     "id": "s046",
+     "zh": "可要是广州免费，天气还更好呢？",
+     "en": "But what if Guangzhou were free, and had better weather too?",
+     "segments": [
+      {"zh": "可", "py": "kě", "gl": "but"},
+      {"zh": "要是", "py": "yàoshi", "gl": "if"},
+      {"zh": "广州", "py": "Guǎngzhōu", "gl": "Guangzhou"},
+      {"zh": "免费", "py": "miǎnfèi", "gl": "free"},
+      {"zh": "，"},
+      {"zh": "天气", "py": "tiānqì", "gl": "weather"},
+      {"zh": "还", "py": "hái", "gl": "also"},
+      {"zh": "更", "py": "gèng", "gl": "even more"},
+      {"zh": "好", "py": "hǎo", "gl": "good"},
+      {"zh": "呢", "py": "ne", "gl": "(what about)"},
+      {"zh": "？"}
+     ],
+     "start": 305.66,
+     "end": 309.37
+    },
+    {
+     "id": "s047",
+     "zh": "不少人会动心。",
+     "en": "Quite a few would be tempted.",
+     "segments": [
+      {"zh": "不少", "py": "bùshǎo", "gl": "quite a few"},
+      {"zh": "人", "py": "rén", "gl": "people"},
+      {"zh": "会", "py": "huì", "gl": "would"},
+      {"zh": "动心", "py": "dòngxīn", "gl": "be tempted"},
+      {"zh": "。"}
+     ],
+     "start": 309.6,
+     "end": 311.02
+    },
+    {
+     "id": "s048",
+     "zh": "这就是城市之间争夺学生的原因。",
+     "en": "That's why cities compete with each other for students.",
+     "segments": [
+      {"zh": "这", "py": "zhè", "gl": "this"},
+      {"zh": "就是", "py": "jiùshì", "gl": "is precisely"},
+      {"zh": "城市", "py": "chéngshì", "gl": "cities"},
+      {"zh": "之间", "py": "zhījiān", "gl": "between"},
+      {"zh": "争夺", "py": "zhēngduó", "gl": "compete for"},
+      {"zh": "学生", "py": "xuésheng", "gl": "students"},
+      {"zh": "的", "py": "de", "gl": "(modifier marker)"},
+      {"zh": "原因", "py": "yuányīn", "gl": "reason"},
+      {"zh": "。"}
+     ],
+     "start": 311.02,
+     "end": 314.83
+    }
+   ]
+  },
+  {
+   "id": "p21",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s049",
+     "zh": "物联网专业的班级没提习近平的名字，只在微信群里发了他的照片。",
+     "en": "The Internet of Things class didn't mention Xi Jinping's name; they just posted his photo in the WeChat group.",
+     "segments": [
+      {"zh": "物联网", "py": "wùliánwǎng", "gl": "Internet of Things"},
+      {"zh": "专业", "py": "zhuānyè", "gl": "major"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "班级", "py": "bānjí", "gl": "class"},
+      {"zh": "没", "py": "méi", "gl": "didn't"},
+      {"zh": "提", "py": "tí", "gl": "mention"},
+      {"zh": "习近平", "py": "Xí Jìnpíng", "gl": "Xi Jinping"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "名字", "py": "míngzi", "gl": "name"},
+      {"zh": "，"},
+      {"zh": "只", "py": "zhǐ", "gl": "only"},
+      {"zh": "在", "py": "zài", "gl": "in"},
+      {"zh": "微信群", "py": "Wēixìnqún", "gl": "WeChat group"},
+      {"zh": "里", "py": "lǐ", "gl": "inside"},
+      {"zh": "发", "py": "fā", "gl": "post"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "他", "py": "tā", "gl": "his"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "照片", "py": "zhàopiàn", "gl": "photo"},
+      {"zh": "。"}
+     ],
+     "start": 315.72,
+     "end": 321.59
+    },
+    {
+     "id": "s050",
+     "zh": "“还有比这更快被标记的吗？”",
+     "en": "\"Is there anything that would get flagged faster than this?\"",
+     "segments": [
+      {"zh": "“"},
+      {"zh": "还有", "py": "háiyǒu", "gl": "is there still"},
+      {"zh": "比", "py": "bǐ", "gl": "than"},
+      {"zh": "这", "py": "zhè", "gl": "this"},
+      {"zh": "更", "py": "gèng", "gl": "more"},
+      {"zh": "快", "py": "kuài", "gl": "quickly"},
+      {"zh": "被", "py": "bèi", "gl": "(passive marker)"},
+      {"zh": "标记", "py": "biāojì", "gl": "flag"},
+      {"zh": "的", "py": "de", "gl": "(thing that)"},
+      {"zh": "吗", "py": "ma", "gl": "(question particle)"},
+      {"zh": "？"},
+      {"zh": "”"}
+     ],
+     "start": 321.96,
+     "end": 324.51
+    },
+    {
+     "id": "s051",
+     "zh": "史蒂文提醒学生：问卷和评教确实会带来缓慢的改变。",
+     "en": "Steven reminded the students that surveys and teacher evaluations really do bring slow change.",
+     "segments": [
+      {"zh": "史蒂文", "py": "Shǐdìwén", "gl": "Steven"},
+      {"zh": "提醒", "py": "tíxǐng", "gl": "remind"},
+      {"zh": "学生", "py": "xuésheng", "gl": "students"},
+      {"zh": "："},
+      {"zh": "问卷", "py": "wènjuàn", "gl": "surveys"},
+      {"zh": "和", "py": "hé", "gl": "and"},
+      {"zh": "评教", "py": "píngjiào", "gl": "teacher evaluations"},
+      {"zh": "确实", "py": "quèshí", "gl": "really"},
+      {"zh": "会", "py": "huì", "gl": "will"},
+      {"zh": "带来", "py": "dàilái", "gl": "bring"},
+      {"zh": "缓慢", "py": "huǎnmàn", "gl": "slow"},
+      {"zh": "的", "py": "de", "gl": "(modifier marker)"},
+      {"zh": "改变", "py": "gǎibiàn", "gl": "change"},
+      {"zh": "。"}
+     ],
+     "start": 324.96,
+     "end": 330.68
+    }
+   ]
+  },
+  {
+   "id": "p22",
+   "type": "heading",
+   "sentences": [
+    {
+     "id": "s052",
+     "zh": "咖啡店更正与安静的小区",
+     "en": "A Coffee Shop Correction and a Quiet Neighborhood",
+     "segments": [
+      {"zh": "咖啡店", "py": "kāfēidiàn", "gl": "coffee shop"},
+      {"zh": "更正", "py": "gēngzhèng", "gl": "correction"},
+      {"zh": "与", "py": "yǔ", "gl": "and"},
+      {"zh": "安静", "py": "ānjìng", "gl": "quiet"},
+      {"zh": "的", "py": "de", "gl": "(modifier particle)"},
+      {"zh": "小区", "py": "xiǎoqū", "gl": "neighborhood"}
+     ],
+     "start": 330.68,
+     "end": 334.79
+    }
+   ]
+  },
+  {
+   "id": "p23",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s053",
+     "zh": "更正一下：那家咖啡店并没有关门，只是搬到了街那头。",
+     "en": "A correction: that coffee shop didn't actually close; it just moved to the other end of the street.",
+     "segments": [
+      {"zh": "更正", "py": "gēngzhèng", "gl": "correct"},
+      {"zh": "一下", "py": "yíxià", "gl": "(briefly)"},
+      {"zh": "："},
+      {"zh": "那", "py": "nà", "gl": "that"},
+      {"zh": "家", "py": "jiā", "gl": "(measure word: shops)"},
+      {"zh": "咖啡店", "py": "kāfēidiàn", "gl": "coffee shop"},
+      {"zh": "并", "py": "bìng", "gl": "actually (emphatic)"},
+      {"zh": "没有", "py": "méiyǒu", "gl": "did not"},
+      {"zh": "关门", "py": "guānmén", "gl": "close down"},
+      {"zh": "，"},
+      {"zh": "只是", "py": "zhǐshì", "gl": "merely"},
+      {"zh": "搬到", "py": "bāndào", "gl": "move to"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "街", "py": "jiē", "gl": "street"},
+      {"zh": "那头", "py": "nàtóu", "gl": "other end"},
+      {"zh": "。"}
+     ],
+     "start": 335.5,
+     "end": 341.07
+    },
+    {
+     "id": "s054",
+     "zh": "小区里原来的学校有人来参观，他希望别有人租下，因为那里的发电机以前整天嗡嗡作响。",
+     "en": "Some people came to look at the old school in the neighborhood, and he hopes no one rents it, because the generator there used to hum all day long.",
+     "segments": [
+      {"zh": "小区", "py": "xiǎoqū", "gl": "neighborhood"},
+      {"zh": "里", "py": "lǐ", "gl": "in"},
+      {"zh": "原来", "py": "yuánlái", "gl": "former"},
+      {"zh": "的", "py": "de", "gl": "(modifier particle)"},
+      {"zh": "学校", "py": "xuéxiào", "gl": "school"},
+      {"zh": "有人", "py": "yǒurén", "gl": "someone"},
+      {"zh": "来", "py": "lái", "gl": "come"},
+      {"zh": "参观", "py": "cānguān", "gl": "visit, view"},
+      {"zh": "，"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "希望", "py": "xīwàng", "gl": "hope"},
+      {"zh": "别", "py": "bié", "gl": "not (don't)"},
+      {"zh": "有人", "py": "yǒurén", "gl": "anyone"},
+      {"zh": "租下", "py": "zūxià", "gl": "rent (it)"},
+      {"zh": "，"},
+      {"zh": "因为", "py": "yīnwèi", "gl": "because"},
+      {"zh": "那里", "py": "nàlǐ", "gl": "there"},
+      {"zh": "的", "py": "de", "gl": "(possessive particle)"},
+      {"zh": "发电机", "py": "fādiànjī", "gl": "generator"},
+      {"zh": "以前", "py": "yǐqián", "gl": "previously"},
+      {"zh": "整天", "py": "zhěngtiān", "gl": "all day"},
+      {"zh": "嗡嗡作响", "py": "wēngwēngzuòxiǎng", "gl": "hum, buzz"},
+      {"zh": "。"}
+     ],
+     "start": 341.5,
+     "end": 350.53
+    },
+    {
+     "id": "s055",
+     "zh": "他开玩笑说自己想租，但街头卖艺的收入不够，女朋友说炒股也帮不上忙。",
+     "en": "He joked that he'd like to rent it himself, but busking doesn't bring in enough money, and his girlfriend said playing the stock market wouldn't help either.",
+     "segments": [
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "开玩笑", "py": "kāiwánxiào", "gl": "joke"},
+      {"zh": "说", "py": "shuō", "gl": "say"},
+      {"zh": "自己", "py": "zìjǐ", "gl": "himself"},
+      {"zh": "想", "py": "xiǎng", "gl": "want to"},
+      {"zh": "租", "py": "zū", "gl": "rent"},
+      {"zh": "，"},
+      {"zh": "但", "py": "dàn", "gl": "but"},
+      {"zh": "街头卖艺", "py": "jiētóu màiyì", "gl": "busking"},
+      {"zh": "的", "py": "de", "gl": "(possessive particle)"},
+      {"zh": "收入", "py": "shōurù", "gl": "income"},
+      {"zh": "不够", "py": "búgòu", "gl": "not enough"},
+      {"zh": "，"},
+      {"zh": "女朋友", "py": "nǚpéngyou", "gl": "girlfriend"},
+      {"zh": "说", "py": "shuō", "gl": "say"},
+      {"zh": "炒股", "py": "chǎogǔ", "gl": "trade stocks"},
+      {"zh": "也", "py": "yě", "gl": "also"},
+      {"zh": "帮不上忙", "py": "bāngbushàngmáng", "gl": "can't help"},
+      {"zh": "。"}
+     ],
+     "start": 351.2,
+     "end": 358.09
+    },
+    {
+     "id": "s056",
+     "zh": "“亲爱的，这是为了学习。”",
+     "en": "\"Honey, it's for learning purposes.\"",
+     "segments": [
+      {"zh": "“"},
+      {"zh": "亲爱的", "py": "qīn'ài de", "gl": "honey, dear"},
+      {"zh": "，"},
+      {"zh": "这", "py": "zhè", "gl": "this"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "为了", "py": "wèile", "gl": "for the sake of"},
+      {"zh": "学习", "py": "xuéxí", "gl": "learning"},
+      {"zh": "。"},
+      {"zh": "”"}
+     ],
+     "start": 358.4,
+     "end": 361.42
+    }
+   ]
+  },
+  {
+   "id": "p24",
+   "type": "heading",
+   "sentences": [
+    {
+     "id": "s057",
+     "zh": "十二月鼓点与AI",
+     "en": "The December Drumbeat and AI",
+     "segments": [
+      {"zh": "十二月", "py": "shí'èryuè", "gl": "December"},
+      {"zh": "鼓点", "py": "gǔdiǎn", "gl": "drumbeat"},
+      {"zh": "与", "py": "yǔ", "gl": "and"},
+      {"zh": "AI"}
+     ],
+     "start": 361.42,
+     "end": 364.57
+    }
+   ]
+  },
+  {
+   "id": "p25",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s058",
+     "zh": "“十二月鼓点”继续进行。",
+     "en": "The \"December Drumbeat\" continues.",
+     "segments": [
+      {"zh": "“"},
+      {"zh": "十二月", "py": "shí'èryuè", "gl": "December"},
+      {"zh": "鼓点", "py": "gǔdiǎn", "gl": "drumbeat"},
+      {"zh": "”"},
+      {"zh": "继续", "py": "jìxù", "gl": "continue"},
+      {"zh": "进行", "py": "jìnxíng", "gl": "to go on"},
+      {"zh": "。"}
+     ],
+     "start": 365.46,
+     "end": 368.08
+    },
+    {
+     "id": "s059",
+     "zh": "一篇文章把人们对AI的恐惧比作1927年的《爵士歌手》：有声电影出现后，电影院里的乐手失了业。",
+     "en": "One article compared people's fear of AI to 1927's The Jazz Singer: after talking pictures arrived, the musicians in movie theaters lost their jobs.",
+     "segments": [
+      {"zh": "一篇", "py": "yì piān", "gl": "one (article)"},
+      {"zh": "文章", "py": "wénzhāng", "gl": "article"},
+      {"zh": "把", "py": "bǎ", "gl": "(marks object)"},
+      {"zh": "人们", "py": "rénmen", "gl": "people"},
+      {"zh": "对", "py": "duì", "gl": "toward"},
+      {"zh": "AI"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "恐惧", "py": "kǒngjù", "gl": "fear"},
+      {"zh": "比作", "py": "bǐzuò", "gl": "compare to"},
+      {"zh": "1927"},
+      {"zh": "年", "py": "nián", "gl": "year"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "《"},
+      {"zh": "爵士", "py": "juéshì", "gl": "jazz"},
+      {"zh": "歌手", "py": "gēshǒu", "gl": "singer"},
+      {"zh": "》"},
+      {"zh": "："},
+      {"zh": "有声电影", "py": "yǒushēng diànyǐng", "gl": "talking pictures"},
+      {"zh": "出现", "py": "chūxiàn", "gl": "appear"},
+      {"zh": "后", "py": "hòu", "gl": "after"},
+      {"zh": "，"},
+      {"zh": "电影院", "py": "diànyǐngyuàn", "gl": "movie theater"},
+      {"zh": "里", "py": "lǐ", "gl": "in"},
+      {"zh": "的", "py": "de", "gl": "(modifier marker)"},
+      {"zh": "乐手", "py": "yuèshǒu", "gl": "musicians"},
+      {"zh": "失", "py": "shī", "gl": "lose"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "业", "py": "yè", "gl": "job"},
+      {"zh": "。"}
+     ],
+     "start": 368.08,
+     "end": 379.75
+    },
+    {
+     "id": "s060",
+     "zh": "AI真正帮到他的是发布环节：现在一个脚本就能把每首曲子直接传到stevensirski.com，去年正是这个麻烦让他半途而废。",
+     "en": "Where AI really helped him was publishing: now a single script can upload each track straight to stevensirski.com, and it was exactly this hassle that made him give up halfway last year.",
+     "segments": [
+      {"zh": "AI"},
+      {"zh": "真正", "py": "zhēnzhèng", "gl": "really"},
+      {"zh": "帮到", "py": "bāngdào", "gl": "help"},
+      {"zh": "他", "py": "tā", "gl": "him"},
+      {"zh": "的", "py": "de", "gl": "(nominalizer)"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "发布", "py": "fābù", "gl": "publishing"},
+      {"zh": "环节", "py": "huánjié", "gl": "stage, step"},
+      {"zh": "："},
+      {"zh": "现在", "py": "xiànzài", "gl": "now"},
+      {"zh": "一个", "py": "yí ge", "gl": "one"},
+      {"zh": "脚本", "py": "jiǎoběn", "gl": "script"},
+      {"zh": "就", "py": "jiù", "gl": "then"},
+      {"zh": "能", "py": "néng", "gl": "can"},
+      {"zh": "把", "py": "bǎ", "gl": "(marks object)"},
+      {"zh": "每", "py": "měi", "gl": "each"},
+      {"zh": "首", "py": "shǒu", "gl": "(measure for songs)"},
+      {"zh": "曲子", "py": "qǔzi", "gl": "track, tune"},
+      {"zh": "直接", "py": "zhíjiē", "gl": "directly"},
+      {"zh": "传到", "py": "chuándào", "gl": "upload to"},
+      {"zh": "stevensirski.com"},
+      {"zh": "，"},
+      {"zh": "去年", "py": "qùnián", "gl": "last year"},
+      {"zh": "正是", "py": "zhèngshì", "gl": "precisely"},
+      {"zh": "这个", "py": "zhège", "gl": "this"},
+      {"zh": "麻烦", "py": "máfan", "gl": "hassle"},
+      {"zh": "让", "py": "ràng", "gl": "make"},
+      {"zh": "他", "py": "tā", "gl": "him"},
+      {"zh": "半途而废", "py": "bàntú'érfèi", "gl": "give up halfway"},
+      {"zh": "。"}
+     ],
+     "start": 380.56,
+     "end": 394.41
+    }
+   ]
+  },
+  {
+   "id": "p26",
+   "type": "heading",
+   "sentences": [
+    {
+     "id": "s061",
+     "zh": "去图书馆：中国A股",
+     "en": "Going to the library: China's A-shares",
+     "segments": [
+      {"zh": "去", "py": "qù", "gl": "go to"},
+      {"zh": "图书馆", "py": "túshūguǎn", "gl": "library"},
+      {"zh": "："},
+      {"zh": "中国", "py": "Zhōngguó", "gl": "China"},
+      {"zh": "A"},
+      {"zh": "股", "py": "gǔ", "gl": "shares"}
+     ],
+     "start": 394.72,
+     "end": 397.73
+    }
+   ]
+  },
+  {
+   "id": "p27",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s062",
+     "zh": "为了“中国政策观察”项目，他又买了两本讲中国股市的书。",
+     "en": "For his \"China Policy Watch\" project, he bought two more books about the Chinese stock market.",
+     "segments": [
+      {"zh": "为了", "py": "wèile", "gl": "for"},
+      {"zh": "“"},
+      {"zh": "中国", "py": "Zhōngguó", "gl": "China"},
+      {"zh": "政策", "py": "zhèngcè", "gl": "policy"},
+      {"zh": "观察", "py": "guānchá", "gl": "watch"},
+      {"zh": "”"},
+      {"zh": "项目", "py": "xiàngmù", "gl": "project"},
+      {"zh": "，"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "又", "py": "yòu", "gl": "again; more"},
+      {"zh": "买", "py": "mǎi", "gl": "buy"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "两", "py": "liǎng", "gl": "two"},
+      {"zh": "本", "py": "běn", "gl": "(measure word for books)"},
+      {"zh": "讲", "py": "jiǎng", "gl": "about"},
+      {"zh": "中国", "py": "Zhōngguó", "gl": "China"},
+      {"zh": "股市", "py": "gǔshì", "gl": "stock market"},
+      {"zh": "的", "py": "de", "gl": "(attributive particle)"},
+      {"zh": "书", "py": "shū", "gl": "book"},
+      {"zh": "。"}
+     ],
+     "start": 398.56,
+     "end": 404.12
+    },
+    {
+     "id": "s063",
+     "zh": "其中一本是华尔街的智慧，但“华尔街不是上海”。",
+     "en": "One of them is \"The Wisdom of Wall Street,\" but \"Wall Street isn't Shanghai.\"",
+     "segments": [
+      {"zh": "其中", "py": "qízhōng", "gl": "among them"},
+      {"zh": "一", "py": "yì", "gl": "one"},
+      {"zh": "本", "py": "běn", "gl": "(measure word for books)"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "华尔街", "py": "Huá'ěrjiē", "gl": "Wall Street"},
+      {"zh": "的", "py": "de", "gl": "(possessive particle)"},
+      {"zh": "智慧", "py": "zhìhuì", "gl": "wisdom"},
+      {"zh": "，"},
+      {"zh": "但", "py": "dàn", "gl": "but"},
+      {"zh": "“"},
+      {"zh": "华尔街", "py": "Huá'ěrjiē", "gl": "Wall Street"},
+      {"zh": "不是", "py": "búshì", "gl": "is not"},
+      {"zh": "上海", "py": "Shànghǎi", "gl": "Shanghai"},
+      {"zh": "”"},
+      {"zh": "。"}
+     ],
+     "start": 404.12,
+     "end": 410.12
+    },
+    {
+     "id": "s064",
+     "zh": "主要区别有：",
+     "en": "The main differences are:",
+     "segments": [
+      {"zh": "主要", "py": "zhǔyào", "gl": "main"},
+      {"zh": "区别", "py": "qūbié", "gl": "differences"},
+      {"zh": "有", "py": "yǒu", "gl": "there are"},
+      {"zh": "："}
+     ],
+     "start": 410.12,
+     "end": 411.84
+    }
+   ]
+  },
+  {
+   "id": "p28",
+   "type": "item",
+   "sentences": [
+    {
+     "id": "s065",
+     "zh": "没有递延税的账户，比如加拿大的RRSP或美国的401(k)，至少外国人开不了。",
+     "en": "There are no tax-deferred accounts like Canada's RRSP or America's 401(k), at least none that foreigners can open.",
+     "segments": [
+      {"zh": "没有", "py": "méiyǒu", "gl": "there are no"},
+      {"zh": "递延", "py": "dìyán", "gl": "deferred"},
+      {"zh": "税", "py": "shuì", "gl": "tax"},
+      {"zh": "的", "py": "de", "gl": "(attributive particle)"},
+      {"zh": "账户", "py": "zhànghù", "gl": "account"},
+      {"zh": "，"},
+      {"zh": "比如", "py": "bǐrú", "gl": "such as"},
+      {"zh": "加拿大", "py": "Jiānádà", "gl": "Canada"},
+      {"zh": "的", "py": "de", "gl": "(possessive particle)"},
+      {"zh": "RRSP"},
+      {"zh": "或", "py": "huò", "gl": "or"},
+      {"zh": "美国", "py": "Měiguó", "gl": "USA"},
+      {"zh": "的", "py": "de", "gl": "(possessive particle)"},
+      {"zh": "401(k)"},
+      {"zh": "，"},
+      {"zh": "至少", "py": "zhìshǎo", "gl": "at least"},
+      {"zh": "外国人", "py": "wàiguórén", "gl": "foreigners"},
+      {"zh": "开", "py": "kāi", "gl": "open"},
+      {"zh": "不了", "py": "bùliǎo", "gl": "unable to"},
+      {"zh": "。"}
+     ],
+     "start": 411.84,
+     "end": 421.23
+    }
+   ]
+  },
+  {
+   "id": "p29",
+   "type": "item",
+   "sentences": [
+    {
+     "id": "s066",
+     "zh": "T+1：当天买入不能当天卖出，所以没法日内交易。",
+     "en": "T+1: you can't sell on the same day you buy, so day trading isn't possible.",
+     "segments": [
+      {"zh": "T+1"},
+      {"zh": "："},
+      {"zh": "当天", "py": "dàngtiān", "gl": "same day"},
+      {"zh": "买入", "py": "mǎirù", "gl": "buy"},
+      {"zh": "不能", "py": "bùnéng", "gl": "cannot"},
+      {"zh": "当天", "py": "dàngtiān", "gl": "same day"},
+      {"zh": "卖出", "py": "màichū", "gl": "sell"},
+      {"zh": "，"},
+      {"zh": "所以", "py": "suǒyǐ", "gl": "so"},
+      {"zh": "没法", "py": "méifǎ", "gl": "no way to"},
+      {"zh": "日内", "py": "rìnèi", "gl": "intraday"},
+      {"zh": "交易", "py": "jiāoyì", "gl": "trading"},
+      {"zh": "。"}
+     ],
+     "start": 421.84,
+     "end": 428.09
+    }
+   ]
+  },
+  {
+   "id": "p30",
+   "type": "item",
+   "sentences": [
+    {
+     "id": "s067",
+     "zh": "涨跌停10%（或20%）：下跌时可能被锁死卖不出去，“那场面看着直叫人胃里翻腾”。",
+     "en": "A 10% (or 20%) daily price limit: when prices fall you can get locked in and be unable to sell, \"a sight that really makes your stomach churn.\"",
+     "segments": [
+      {"zh": "涨跌停", "py": "zhǎngdiētíng", "gl": "daily price limit"},
+      {"zh": "10%"},
+      {"zh": "（"},
+      {"zh": "或", "py": "huò", "gl": "or"},
+      {"zh": "20%"},
+      {"zh": "）"},
+      {"zh": "："},
+      {"zh": "下跌", "py": "xiàdiē", "gl": "fall"},
+      {"zh": "时", "py": "shí", "gl": "when"},
+      {"zh": "可能", "py": "kěnéng", "gl": "may"},
+      {"zh": "被", "py": "bèi", "gl": "(passive marker)"},
+      {"zh": "锁死", "py": "suǒsǐ", "gl": "locked"},
+      {"zh": "卖不出去", "py": "màibuchūqù", "gl": "unable to sell"},
+      {"zh": "，"},
+      {"zh": "“"},
+      {"zh": "那", "py": "nà", "gl": "that"},
+      {"zh": "场面", "py": "chǎngmiàn", "gl": "scene"},
+      {"zh": "看着", "py": "kànzhe", "gl": "watching"},
+      {"zh": "直", "py": "zhí", "gl": "really"},
+      {"zh": "叫", "py": "jiào", "gl": "make"},
+      {"zh": "人", "py": "rén", "gl": "one; people"},
+      {"zh": "胃", "py": "wèi", "gl": "stomach"},
+      {"zh": "里", "py": "li", "gl": "inside"},
+      {"zh": "翻腾", "py": "fānténg", "gl": "churn"},
+      {"zh": "”"},
+      {"zh": "。"}
+     ],
+     "start": 428.72,
+     "end": 439.71
+    }
+   ]
+  },
+  {
+   "id": "p31",
+   "type": "item",
+   "sentences": [
+    {
+     "id": "s068",
+     "zh": "市场更小、更年轻，1990年才起步。",
+     "en": "The market is smaller and younger; it only started in 1990.",
+     "segments": [
+      {"zh": "市场", "py": "shìchǎng", "gl": "market"},
+      {"zh": "更", "py": "gèng", "gl": "more"},
+      {"zh": "小", "py": "xiǎo", "gl": "small"},
+      {"zh": "、"},
+      {"zh": "更", "py": "gèng", "gl": "more"},
+      {"zh": "年轻", "py": "niánqīng", "gl": "young"},
+      {"zh": "，"},
+      {"zh": "1990"},
+      {"zh": "年", "py": "nián", "gl": "year"},
+      {"zh": "才", "py": "cái", "gl": "only (then)"},
+      {"zh": "起步", "py": "qǐbù", "gl": "start"},
+      {"zh": "。"}
+     ],
+     "start": 440.36,
+     "end": 445.09
+    }
+   ]
+  },
+  {
+   "id": "p32",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s069",
+     "zh": "有一本书说，坚持30年，你也许终于能赚到钱。",
+     "en": "One book says that if you stick with it for 30 years, you might finally make money.",
+     "segments": [
+      {"zh": "有", "py": "yǒu", "gl": "there is"},
+      {"zh": "一", "py": "yì", "gl": "one"},
+      {"zh": "本", "py": "běn", "gl": "(measure word for books)"},
+      {"zh": "书", "py": "shū", "gl": "book"},
+      {"zh": "说", "py": "shuō", "gl": "say"},
+      {"zh": "，"},
+      {"zh": "坚持", "py": "jiānchí", "gl": "persist"},
+      {"zh": "30"},
+      {"zh": "年", "py": "nián", "gl": "years"},
+      {"zh": "，"},
+      {"zh": "你", "py": "nǐ", "gl": "you"},
+      {"zh": "也许", "py": "yěxǔ", "gl": "perhaps"},
+      {"zh": "终于", "py": "zhōngyú", "gl": "finally"},
+      {"zh": "能", "py": "néng", "gl": "can"},
+      {"zh": "赚到", "py": "zhuàndào", "gl": "earn"},
+      {"zh": "钱", "py": "qián", "gl": "money"},
+      {"zh": "。"}
+     ],
+     "start": 445.68,
+     "end": 451.59
+    },
+    {
+     "id": "s070",
+     "zh": "“天哪，这可不太鼓舞人心。”",
+     "en": "\"Good grief, that's not very encouraging.\"",
+     "segments": [
+      {"zh": "“"},
+      {"zh": "天哪", "py": "tiān na", "gl": "good heavens"},
+      {"zh": "，"},
+      {"zh": "这", "py": "zhè", "gl": "this"},
+      {"zh": "可", "py": "kě", "gl": "(emphasis)"},
+      {"zh": "不太", "py": "bútài", "gl": "not very"},
+      {"zh": "鼓舞人心", "py": "gǔwǔ rénxīn", "gl": "encouraging"},
+      {"zh": "。"},
+      {"zh": "”"}
+     ],
+     "start": 452.16,
+     "end": 455.69
+    },
+    {
+     "id": "s071",
+     "zh": "所以他在读图书馆里2014年以前的旧书，把学到的分享出来，还会教股票词汇。",
+     "en": "So he's reading older pre-2014 books from the library, sharing what he learns, and he'll also teach stock-market vocabulary.",
+     "segments": [
+      {"zh": "所以", "py": "suǒyǐ", "gl": "so"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "在", "py": "zài", "gl": "(ongoing action)"},
+      {"zh": "读", "py": "dú", "gl": "read"},
+      {"zh": "图书馆", "py": "túshūguǎn", "gl": "library"},
+      {"zh": "里", "py": "li", "gl": "in"},
+      {"zh": "2014"},
+      {"zh": "年", "py": "nián", "gl": "year"},
+      {"zh": "以前", "py": "yǐqián", "gl": "before"},
+      {"zh": "的", "py": "de", "gl": "(attributive particle)"},
+      {"zh": "旧", "py": "jiù", "gl": "old"},
+      {"zh": "书", "py": "shū", "gl": "books"},
+      {"zh": "，"},
+      {"zh": "把", "py": "bǎ", "gl": "(object marker)"},
+      {"zh": "学到", "py": "xuédào", "gl": "learn"},
+      {"zh": "的", "py": "de", "gl": "what (nominalizer)"},
+      {"zh": "分享", "py": "fēnxiǎng", "gl": "share"},
+      {"zh": "出来", "py": "chulai", "gl": "out"},
+      {"zh": "，"},
+      {"zh": "还", "py": "hái", "gl": "also"},
+      {"zh": "会", "py": "huì", "gl": "will"},
+      {"zh": "教", "py": "jiāo", "gl": "teach"},
+      {"zh": "股票", "py": "gǔpiào", "gl": "stock"},
+      {"zh": "词汇", "py": "cíhuì", "gl": "vocabulary"},
+      {"zh": "。"}
+     ],
+     "start": 456.18,
+     "end": 464.67
+    }
+   ]
+  },
+  {
+   "id": "p33",
+   "type": "heading",
+   "sentences": [
+    {
+     "id": "s072",
+     "zh": "今日总结",
+     "en": "Today's Summary",
+     "segments": [
+      {"zh": "今日", "py": "jīnrì", "gl": "today"},
+      {"zh": "总结", "py": "zǒngjié", "gl": "summary"}
+     ],
+     "start": 465.1,
+     "end": 466.53
+    }
+   ]
+  },
+  {
+   "id": "p34",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s073",
+     "zh": "不管是壶铃、小测还是中国股票，史蒂文都在回到基本功，边做边学。",
+     "en": "Whether it's kettlebells, quizzes, or Chinese stocks, Steven is going back to the basics and learning by doing.",
+     "segments": [
+      {"zh": "不管", "py": "bùguǎn", "gl": "no matter"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "壶铃", "py": "húlíng", "gl": "kettlebells"},
+      {"zh": "、"},
+      {"zh": "小测", "py": "xiǎocè", "gl": "quizzes"},
+      {"zh": "还是", "py": "háishi", "gl": "or"},
+      {"zh": "中国", "py": "Zhōngguó", "gl": "China"},
+      {"zh": "股票", "py": "gǔpiào", "gl": "stocks"},
+      {"zh": "，"},
+      {"zh": "史蒂文", "py": "Shǐdìwén", "gl": "Steven"},
+      {"zh": "都", "py": "dōu", "gl": "in all cases"},
+      {"zh": "在", "py": "zài", "gl": "(ongoing action)"},
+      {"zh": "回到", "py": "huídào", "gl": "return to"},
+      {"zh": "基本功", "py": "jīběngōng", "gl": "the basics"},
+      {"zh": "，"},
+      {"zh": "边", "py": "biān", "gl": "while"},
+      {"zh": "做", "py": "zuò", "gl": "doing"},
+      {"zh": "边", "py": "biān", "gl": "while"},
+      {"zh": "学", "py": "xué", "gl": "learning"},
+      {"zh": "。"}
+     ],
+     "start": 466.98,
+     "end": 474.74
+    },
+    {
+     "id": "s074",
+     "zh": "女朋友想发财，而对他来说，“重要的是学习”。",
+     "en": "His girlfriend wants to get rich, but for him, \"what matters is learning.\"",
+     "segments": [
+      {"zh": "女朋友", "py": "nǚpéngyou", "gl": "girlfriend"},
+      {"zh": "想", "py": "xiǎng", "gl": "wants to"},
+      {"zh": "发财", "py": "fācái", "gl": "get rich"},
+      {"zh": "，"},
+      {"zh": "而", "py": "ér", "gl": "whereas"},
+      {"zh": "对", "py": "duì", "gl": "for"},
+      {"zh": "他", "py": "tā", "gl": "him"},
+      {"zh": "来说", "py": "láishuō", "gl": "as far as"},
+      {"zh": "，"},
+      {"zh": "“"},
+      {"zh": "重要", "py": "zhòngyào", "gl": "important"},
+      {"zh": "的", "py": "de", "gl": "(the thing that is)"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "学习", "py": "xuéxí", "gl": "learning"},
+      {"zh": "”"},
+      {"zh": "。"}
+     ],
+     "start": 474.74,
+     "end": 479.97
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {"zh": "肌酸", "py": "jī suān", "en": "creatine"},
+  {"zh": "壶铃", "py": "hú líng", "en": "kettlebell"},
+  {"zh": "双摇", "py": "shuāng yáo", "en": "double unders (jump rope)"},
+  {"zh": "利益相关者", "py": "lì yì xiāng guān zhě", "en": "stakeholder"},
+  {"zh": "骗局", "py": "piàn jú", "en": "scam"},
+  {"zh": "跑路", "py": "pǎo lù", "en": "to run off with customers' money, to disappear"},
+  {"zh": "涨跌停", "py": "zhǎng diē tíng", "en": "limit up/limit down"},
+  {"zh": "日内交易", "py": "rì nèi jiāo yì", "en": "day trading"},
+  {"zh": "递延税", "py": "dì yán shuì", "en": "tax-deferred"},
+  {"zh": "胃里翻腾", "py": "wèi lǐ fān téng", "en": "stomach-churning"}
+ ]
+}

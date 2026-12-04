@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-03T17:34",
+ "updated": "2026-12-04T21:12",
  "episodes": [
+  {
+   "id": "ssab-2026-12-04",
+   "date": "2026-12-04",
+   "title": "Kettlebells, Stakeholders and China's A-Shares",
+   "titleZh": "壶铃、利益相关者与A股",
+   "description": "Steven explains why he took a break from the gym and went back to kettlebells, jump rope and creatine at home, and shares a classroom lesson on stakeholders as the semester winds down. He also gives an update on the December Drumming project and covers what he's learning about China's A-share market, including T+1 settlement and the 10% daily price limits.",
+   "duration": 481,
+   "chars": 1461,
+   "hasAudio": true
+  },
   {
    "id": "ssab-2026-12-03",
    "date": "2026-12-03",
