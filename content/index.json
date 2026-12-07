@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-04T21:12",
+ "updated": "2026-12-07T16:45",
  "episodes": [
+  {
+   "id": "ssab-2026-12-07",
+   "date": "2026-12-07",
+   "title": "The Breakfast Shop Returns, Icy Spills, and an AI Chinese Tutor",
+   "titleZh": "早餐店回归，冰面摔跤与AI中文老师",
+   "description": "Steven celebrates his favorite Beijing breakfast shop reopening and recounts a snowy, icy bike ride where he and his girlfriend both fell. He also launches his AI-powered English-learning site, automates December Drumming, trims his AI subscriptions, and tries OpenAI dots as a Chinese tutor on his way to HSK5.",
+   "duration": 477,
+   "chars": 1485,
+   "hasAudio": true
+  },
   {
    "id": "ssab-2026-12-04",
    "date": "2026-12-04",
