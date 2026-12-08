@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-07T16:45",
+ "updated": "2026-12-08T23:17",
  "episodes": [
+  {
+   "id": "ssab-2026-12-08",
+   "date": "2026-12-08",
+   "title": "Even Smart AI Needs Self-Discipline",
+   "titleZh": "AI再强，也得自律到场",
+   "description": "Steven describes dinner with a former coworker at a fancy café in China World Mall, where they compared their very different ways of coding with AI and talked about friends getting married and having kids. He also explains how Claude built his free IELTS course videos and set up a Google Sheets workaround so his Muse agent and Claude can work together, and he complains about his noisy upstairs neighbors.",
+   "duration": 428,
+   "chars": 1308,
+   "hasAudio": true
+  },
   {
    "id": "ssab-2026-12-07",
    "date": "2026-12-07",
