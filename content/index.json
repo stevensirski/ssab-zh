@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-08T23:17",
+ "updated": "2026-12-09T19:13",
  "episodes": [
+  {
+   "id": "ssab-2026-12-09",
+   "date": "2026-12-09",
+   "title": "Cold Winds, Rabbit Holes, and Midterm Meetings",
+   "titleZh": "寒风、兔子洞与期中面谈",
+   "description": "Steven talks about Beijing's biting winter wind, getting lost in an AI project that took over his evenings, and a draining day of midterm grade meetings where he compares IELTS rubrics with university rubrics. He also covers a 1,500-word speaking script, colds going around campus, and his December Drumming challenge.",
+   "duration": 480,
+   "chars": 1418,
+   "hasAudio": true
+  },
   {
    "id": "ssab-2026-12-08",
    "date": "2026-12-08",
