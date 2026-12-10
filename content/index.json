@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-09T19:13",
+ "updated": "2026-12-10T17:41",
  "episodes": [
+  {
+   "id": "ssab-2026-12-10",
+   "date": "2026-12-10",
+   "title": "Google Suddenly Suspended My AI Project",
+   "titleZh": "谷歌突然封了我的AI项目",
+   "description": "Steven describes how Google suspended his paid AI cloud project just as his AI photo-sorting workflow started working, and he wonders why foreign friends with big Instagram followings haven't made money from them. He also covers gold, Fed rates, the Chinese stock market and a cold early-morning 7 km run in Beijing.",
+   "duration": null,
+   "chars": 1424,
+   "hasAudio": false
+  },
   {
    "id": "ssab-2026-12-09",
    "date": "2026-12-09",
