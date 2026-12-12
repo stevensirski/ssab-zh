@@ -163,7 +163,31 @@
     syncSaveButton();
     el.card.hidden = false;
     syncCardSpace();
-    keepInView(entry.node);
+    placeCard();
+  }
+  // The card opens next to the tapped word, not pinned to the bottom: some Android browsers lay
+  // their own toolbar over the bottom of the page and a bottom sheet ends up hidden under it.
+  function placeCard() {
+    if (el.card.hidden || !cardEntry) return;
+    const a = (cardWord || cardEntry.node).getBoundingClientRect();
+    const vv = window.visualViewport;
+    const visTop = vv ? vv.offsetTop : 0, visBottom = visTop + (vv ? vv.height : window.innerHeight);
+    const h = el.card.offsetHeight, gap = 8;
+    const low = visBottom - (el.player.hidden ? 0 : el.player.offsetHeight) - gap;
+    let top = a.bottom + gap;
+    if (top + h > low) top = a.top - gap - h;
+    el.card.style.top = Math.max(visTop + gap, Math.min(top, low - h)) + "px";
+  }
+  let placeQueued = false;
+  const queuePlace = () => {
+    if (placeQueued || el.card.hidden) return;
+    placeQueued = true;
+    requestAnimationFrame(() => { placeQueued = false; placeCard(); });
+  };
+  window.addEventListener("scroll", queuePlace, { passive: true });
+  if (window.visualViewport) {
+    window.visualViewport.addEventListener("resize", queuePlace);
+    window.visualViewport.addEventListener("scroll", queuePlace);
   }
   function closeCard(restoreFocus) {
     if (cardEntry) {
@@ -177,7 +201,6 @@
   }
   function syncCardSpace() {
     document.documentElement.style.setProperty("--player-h", (el.player.hidden ? 0 : el.player.offsetHeight) + "px");
-    document.documentElement.style.setProperty("--card-h", (el.card.hidden ? 0 : el.card.offsetHeight) + "px");
   }
   el.cardClose.addEventListener("click", () => closeCard(true));
   el.cardPlay.addEventListener("click", () => { if (cardEntry) playSentence(cardEntry); });
@@ -198,7 +221,7 @@
     if (el.card.hidden || e.target.closest(".sent") || el.card.contains(e.target) || el.player.contains(e.target)) return;
     closeCard(false);
   });
-  window.addEventListener("resize", syncCardSpace);
+  window.addEventListener("resize", () => { syncCardSpace(); queuePlace(); });
 
   const fmtDate = (iso) => {
     const d = new Date(iso + "T12:00:00");
@@ -384,7 +407,7 @@
   }
   function keepInView(node) {
     const r = node.getBoundingClientRect();
-    const top = 72, bottom = window.innerHeight - el.player.offsetHeight - (el.card.hidden ? 0 : el.card.offsetHeight) - 16;
+    const top = 72, bottom = window.innerHeight - el.player.offsetHeight - 16;
     if (r.top < top || r.bottom > bottom) {
       const smooth = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
       node.scrollIntoView({ block: "center", behavior: smooth ? "smooth" : "auto" });

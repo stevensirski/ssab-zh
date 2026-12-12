@@ -171,9 +171,10 @@ body.pinyin .sec { line-height: 2.4; }
 
 /* ---------- Word card ---------- */
 .card {
-  position: fixed; left: 0; right: 0; bottom: var(--player-h, 0px); z-index: 11;
-  background: var(--surface); border-top: 1px solid var(--line);
-  box-shadow: 0 -6px 24px rgb(0 0 0 / .08);
+  position: fixed; left: 8px; right: 8px; top: 0; z-index: 11; margin: 0 auto;
+  max-width: calc(var(--measure) + 2 * var(--gutter));
+  background: var(--surface); border: 1px solid var(--line); border-radius: 14px;
+  box-shadow: 0 8px 28px rgb(0 0 0 / .18);
 }
 .card[hidden] { display: none; }
 .card-inner { max-width: calc(var(--measure) + 2 * var(--gutter)); margin: 0 auto; padding: 12px var(--gutter) 14px; }
