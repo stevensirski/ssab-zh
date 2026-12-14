@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-12T11:40",
+ "updated": "2026-12-14T17:37",
  "episodes": [
+  {
+   "id": "ssab-2026-12-14",
+   "date": "2026-12-14",
+   "title": "A Cold, Jackhammers, and a Banned AI",
+   "titleZh": "感冒、电钻与被封的AI",
+   "description": "Steven describes a cold that kept him in bed all weekend, this week's speaking exams, the drilling from the elevator replacement next door, and Google suddenly shutting down his AI Studio project. He also walks through his rebuilt website and a new China Policy Watch page, which shows that buying stocks tied to policy announcements would have lost money over the year.",
+   "duration": 483,
+   "chars": 1426,
+   "hasAudio": true
+  },
   {
    "id": "ssab-2026-12-11",
    "date": "2026-12-11",
