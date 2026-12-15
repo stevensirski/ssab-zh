@@ -1,0 +1,1956 @@
+{
+ "id": "ssab-2026-12-15",
+ "date": "2026-12-15",
+ "title": "Beijing Winds, Bike Shares and an AI Ban",
+ "titleZh": "北京寒风、单车与AI封禁",
+ "description": "Steven talks about Beijing's unusually cold winter, why El Niño didn't bring a warmer season, and why he still rides cheap shared bikes into the wind. He also covers his students' strong oral exams, how his Google AI ban was lifted, the new SSAB MCP server, and his plan to build an AI version of himself as an English teacher.",
+ "duration": null,
+ "audio": null,
+ "paragraphs": [
+  {
+   "id": "p1",
+   "type": "heading",
+   "sentences": [
+    {
+     "id": "s001",
+     "zh": "内容速览",
+     "en": "Content Overview",
+     "segments": [
+      {"zh": "内容", "py": "nèiróng", "gl": "content"},
+      {"zh": "速览", "py": "sùlǎn", "gl": "quick overview"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s002",
+     "zh": "今天这期节目，史蒂文聊了北京异常寒冷的冬天，聊了厄尔尼诺为什么没能让冬天暖和起来，也聊了他为什么还是顶着大风骑共享单车。",
+     "en": "In today's episode, Steven talked about Beijing's unusually cold winter, why El Niño failed to make the winter warmer, and why he still rides a shared bike against the strong wind.",
+     "segments": [
+      {"zh": "今天", "py": "jīntiān", "gl": "today"},
+      {"zh": "这", "py": "zhè", "gl": "this"},
+      {"zh": "期", "py": "qī", "gl": "(measure word: episode)"},
+      {"zh": "节目", "py": "jiémù", "gl": "program; show"},
+      {"zh": "，"},
+      {"zh": "史蒂文", "py": "Shǐdìwén", "gl": "Steven"},
+      {"zh": "聊", "py": "liáo", "gl": "talk about"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "北京", "py": "Běijīng", "gl": "Beijing"},
+      {"zh": "异常", "py": "yìcháng", "gl": "unusually"},
+      {"zh": "寒冷", "py": "hánlěng", "gl": "cold"},
+      {"zh": "的", "py": "de", "gl": "(attributive particle)"},
+      {"zh": "冬天", "py": "dōngtiān", "gl": "winter"},
+      {"zh": "，"},
+      {"zh": "聊", "py": "liáo", "gl": "talk about"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "厄尔尼诺", "py": "È'ěrnínuò", "gl": "El Niño"},
+      {"zh": "为什么", "py": "wèishénme", "gl": "why"},
+      {"zh": "没能", "py": "méinéng", "gl": "failed to"},
+      {"zh": "让", "py": "ràng", "gl": "make; cause"},
+      {"zh": "冬天", "py": "dōngtiān", "gl": "winter"},
+      {"zh": "暖和", "py": "nuǎnhuo", "gl": "warm"},
+      {"zh": "起来", "py": "qǐlai", "gl": "(become; start to)"},
+      {"zh": "，"},
+      {"zh": "也", "py": "yě", "gl": "also"},
+      {"zh": "聊", "py": "liáo", "gl": "talk about"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "为什么", "py": "wèishénme", "gl": "why"},
+      {"zh": "还是", "py": "háishi", "gl": "still"},
+      {"zh": "顶着", "py": "dǐngzhe", "gl": "braving; against"},
+      {"zh": "大风", "py": "dàfēng", "gl": "strong wind"},
+      {"zh": "骑", "py": "qí", "gl": "ride"},
+      {"zh": "共享单车", "py": "gòngxiǎngdānchē", "gl": "shared bike"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s003",
+     "zh": "今天是学生们的口语考试，大家全部到齐，讨论的质量比期中考试时好得多。",
+     "en": "Today was the students' oral exam; everyone was present, and the quality of the discussion was much better than during the midterm exam.",
+     "segments": [
+      {"zh": "今天", "py": "jīntiān", "gl": "today"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "学生们", "py": "xuéshengmen", "gl": "students"},
+      {"zh": "的", "py": "de", "gl": "(possessive particle)"},
+      {"zh": "口语", "py": "kǒuyǔ", "gl": "oral; spoken"},
+      {"zh": "考试", "py": "kǎoshì", "gl": "exam"},
+      {"zh": "，"},
+      {"zh": "大家", "py": "dàjiā", "gl": "everyone"},
+      {"zh": "全部", "py": "quánbù", "gl": "all"},
+      {"zh": "到齐", "py": "dàoqí", "gl": "all present"},
+      {"zh": "，"},
+      {"zh": "讨论", "py": "tǎolùn", "gl": "discussion"},
+      {"zh": "的", "py": "de", "gl": "(possessive particle)"},
+      {"zh": "质量", "py": "zhìliàng", "gl": "quality"},
+      {"zh": "比", "py": "bǐ", "gl": "compared to"},
+      {"zh": "期中考试", "py": "qīzhōngkǎoshì", "gl": "midterm exam"},
+      {"zh": "时", "py": "shí", "gl": "time; when"},
+      {"zh": "好", "py": "hǎo", "gl": "good"},
+      {"zh": "得多", "py": "deduō", "gl": "much more"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s004",
+     "zh": "接着他讲了自己这一周和 AI 打交道的经历：谷歌账号的封禁昨晚解除了，他给这档播客做了一个 MCP 服务器，还想做一个“AI 老师版”的自己。",
+     "en": "Then he talked about his experiences dealing with AI this week: his Google account ban was lifted last night, he built an MCP server for this podcast, and he also wants to make an \"AI teacher version\" of himself.",
+     "segments": [
+      {"zh": "接着", "py": "jiēzhe", "gl": "next; then"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "讲", "py": "jiǎng", "gl": "talk about"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "自己", "py": "zìjǐ", "gl": "his own"},
+      {"zh": "这", "py": "zhè", "gl": "this"},
+      {"zh": "一周", "py": "yìzhōu", "gl": "one week"},
+      {"zh": "和", "py": "hé", "gl": "with"},
+      {"zh": " "},
+      {"zh": "AI"},
+      {"zh": " "},
+      {"zh": "打交道", "py": "dǎjiāodao", "gl": "deal with"},
+      {"zh": "的", "py": "de", "gl": "(attributive particle)"},
+      {"zh": "经历", "py": "jīnglì", "gl": "experience"},
+      {"zh": "："},
+      {"zh": "谷歌", "py": "Gǔgē", "gl": "Google"},
+      {"zh": "账号", "py": "zhànghào", "gl": "account"},
+      {"zh": "的", "py": "de", "gl": "(possessive particle)"},
+      {"zh": "封禁", "py": "fēngjìn", "gl": "ban"},
+      {"zh": "昨晚", "py": "zuówǎn", "gl": "last night"},
+      {"zh": "解除", "py": "jiěchú", "gl": "lift; remove"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "，"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "给", "py": "gěi", "gl": "for"},
+      {"zh": "这", "py": "zhè", "gl": "this"},
+      {"zh": "档", "py": "dàng", "gl": "(measure word: show)"},
+      {"zh": "播客", "py": "bōkè", "gl": "podcast"},
+      {"zh": "做", "py": "zuò", "gl": "make; build"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "一个", "py": "yí ge", "gl": "a; one"},
+      {"zh": " "},
+      {"zh": "MCP"},
+      {"zh": " "},
+      {"zh": "服务器", "py": "fúwùqì", "gl": "server"},
+      {"zh": "，"},
+      {"zh": "还", "py": "hái", "gl": "also"},
+      {"zh": "想", "py": "xiǎng", "gl": "want to"},
+      {"zh": "做", "py": "zuò", "gl": "make"},
+      {"zh": "一个", "py": "yí ge", "gl": "a; one"},
+      {"zh": "“"},
+      {"zh": "AI"},
+      {"zh": " "},
+      {"zh": "老师", "py": "lǎoshī", "gl": "teacher"},
+      {"zh": "版", "py": "bǎn", "gl": "version"},
+      {"zh": "”"},
+      {"zh": "的", "py": "de", "gl": "(attributive particle)"},
+      {"zh": "自己", "py": "zìjǐ", "gl": "himself"},
+      {"zh": "。"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "type": "heading",
+   "sentences": [
+    {
+     "id": "s005",
+     "zh": "北京的寒冬与厄尔尼诺之谜",
+     "en": "Beijing's Bitter Winter and the El Niño Mystery",
+     "segments": [
+      {"zh": "北京", "py": "Běijīng", "gl": "Beijing"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "寒冬", "py": "hándōng", "gl": "harsh winter"},
+      {"zh": "与", "py": "yǔ", "gl": "and"},
+      {"zh": "厄尔尼诺", "py": "È'ěrnínuò", "gl": "El Niño"},
+      {"zh": "之", "py": "zhī", "gl": "(of)"},
+      {"zh": "谜", "py": "mí", "gl": "mystery"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s006",
+     "zh": "今年北京的冷确实不一般。",
+     "en": "Beijing's cold this year really is unusual.",
+     "segments": [
+      {"zh": "今年", "py": "jīnnián", "gl": "this year"},
+      {"zh": "北京", "py": "Běijīng", "gl": "Beijing"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "冷", "py": "lěng", "gl": "cold"},
+      {"zh": "确实", "py": "quèshí", "gl": "really"},
+      {"zh": "不一般", "py": "bùyìbān", "gl": "unusual"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s007",
+     "zh": "两周前下了一场雪，到现在还没化。",
+     "en": "It snowed two weeks ago, and the snow still hasn't melted.",
+     "segments": [
+      {"zh": "两周", "py": "liǎngzhōu", "gl": "two weeks"},
+      {"zh": "前", "py": "qián", "gl": "ago"},
+      {"zh": "下", "py": "xià", "gl": "fall (snow)"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "一场", "py": "yì cháng", "gl": "one (fall of)"},
+      {"zh": "雪", "py": "xuě", "gl": "snow"},
+      {"zh": "，"},
+      {"zh": "到", "py": "dào", "gl": "until"},
+      {"zh": "现在", "py": "xiànzài", "gl": "now"},
+      {"zh": "还", "py": "hái", "gl": "still"},
+      {"zh": "没", "py": "méi", "gl": "not (yet)"},
+      {"zh": "化", "py": "huà", "gl": "melt"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s008",
+     "zh": "今天早上他和女朋友出门时，气温是零下八度。",
+     "en": "This morning, when he went out with his girlfriend, it was minus eight degrees.",
+     "segments": [
+      {"zh": "今天", "py": "jīntiān", "gl": "today"},
+      {"zh": "早上", "py": "zǎoshang", "gl": "morning"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "和", "py": "hé", "gl": "and"},
+      {"zh": "女朋友", "py": "nǚpéngyou", "gl": "girlfriend"},
+      {"zh": "出门", "py": "chūmén", "gl": "go out"},
+      {"zh": "时", "py": "shí", "gl": "when"},
+      {"zh": "，"},
+      {"zh": "气温", "py": "qìwēn", "gl": "temperature"},
+      {"zh": "是", "py": "shì", "gl": "was"},
+      {"zh": "零下", "py": "língxià", "gl": "below zero"},
+      {"zh": "八", "py": "bā", "gl": "eight"},
+      {"zh": "度", "py": "dù", "gl": "degrees"},
+      {"zh": "。"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s009",
+     "zh": "史蒂文小时候在加拿大，记得厄尔尼诺会让冬天变暖，所以他以为北京也一样。",
+     "en": "Steven grew up in Canada, where he remembers El Niño making winters warmer, so he assumed it would be the same in Beijing.",
+     "segments": [
+      {"zh": "史蒂文", "py": "Shǐdìwén", "gl": "Steven"},
+      {"zh": "小时候", "py": "xiǎoshíhou", "gl": "as a child"},
+      {"zh": "在", "py": "zài", "gl": "in"},
+      {"zh": "加拿大", "py": "Jiānádà", "gl": "Canada"},
+      {"zh": "，"},
+      {"zh": "记得", "py": "jìde", "gl": "remember"},
+      {"zh": "厄尔尼诺", "py": "È'ěrnínuò", "gl": "El Niño"},
+      {"zh": "会", "py": "huì", "gl": "would"},
+      {"zh": "让", "py": "ràng", "gl": "make"},
+      {"zh": "冬天", "py": "dōngtiān", "gl": "winter"},
+      {"zh": "变", "py": "biàn", "gl": "become"},
+      {"zh": "暖", "py": "nuǎn", "gl": "warm"},
+      {"zh": "，"},
+      {"zh": "所以", "py": "suǒyǐ", "gl": "so"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "以为", "py": "yǐwéi", "gl": "assumed"},
+      {"zh": "北京", "py": "Běijīng", "gl": "Beijing"},
+      {"zh": "也", "py": "yě", "gl": "also"},
+      {"zh": "一样", "py": "yíyàng", "gl": "the same"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s010",
+     "zh": "结果他现场读了报道：《环球时报》说，中国今年冬天整体偏暖，但寒潮会更频繁，气温骤降和北方大雪也更多。",
+     "en": "Then he read a report on air: the Global Times said China's winter this year will be warmer overall, but cold waves will be more frequent, with more sudden temperature drops and more heavy snow in the north.",
+     "segments": [
+      {"zh": "结果", "py": "jiéguǒ", "gl": "as it turned out"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "现场", "py": "xiànchǎng", "gl": "on the spot"},
+      {"zh": "读", "py": "dú", "gl": "read"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "报道", "py": "bàodào", "gl": "report"},
+      {"zh": "："},
+      {"zh": "《"},
+      {"zh": "环球时报", "py": "Huánqiú Shíbào", "gl": "Global Times"},
+      {"zh": "》"},
+      {"zh": "说", "py": "shuō", "gl": "said"},
+      {"zh": "，"},
+      {"zh": "中国", "py": "Zhōngguó", "gl": "China"},
+      {"zh": "今年", "py": "jīnnián", "gl": "this year"},
+      {"zh": "冬天", "py": "dōngtiān", "gl": "winter"},
+      {"zh": "整体", "py": "zhěngtǐ", "gl": "overall"},
+      {"zh": "偏", "py": "piān", "gl": "leaning toward"},
+      {"zh": "暖", "py": "nuǎn", "gl": "warm"},
+      {"zh": "，"},
+      {"zh": "但", "py": "dàn", "gl": "but"},
+      {"zh": "寒潮", "py": "háncháo", "gl": "cold wave"},
+      {"zh": "会", "py": "huì", "gl": "will"},
+      {"zh": "更", "py": "gèng", "gl": "more"},
+      {"zh": "频繁", "py": "pínfán", "gl": "frequent"},
+      {"zh": "，"},
+      {"zh": "气温", "py": "qìwēn", "gl": "temperature"},
+      {"zh": "骤降", "py": "zhòujiàng", "gl": "sudden drop"},
+      {"zh": "和", "py": "hé", "gl": "and"},
+      {"zh": "北方", "py": "běifāng", "gl": "the north"},
+      {"zh": "大雪", "py": "dàxuě", "gl": "heavy snow"},
+      {"zh": "也", "py": "yě", "gl": "also"},
+      {"zh": "更", "py": "gèng", "gl": "more"},
+      {"zh": "多", "py": "duō", "gl": "many"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s011",
+     "zh": "他调侃说：“他们两头都说到了，既说会更暖，又说会更冷，真是滴水不漏。”",
+     "en": "He joked: \"They've covered both bases — saying it'll be warmer and also saying it'll be colder. Totally airtight.\"",
+     "segments": [
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "调侃", "py": "tiáokǎn", "gl": "joke, tease"},
+      {"zh": "说", "py": "shuō", "gl": "say"},
+      {"zh": "："},
+      {"zh": "“"},
+      {"zh": "他们", "py": "tāmen", "gl": "they"},
+      {"zh": "两头", "py": "liǎngtóu", "gl": "both sides"},
+      {"zh": "都", "py": "dōu", "gl": "both"},
+      {"zh": "说到", "py": "shuōdào", "gl": "mention"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "，"},
+      {"zh": "既", "py": "jì", "gl": "both...(and)"},
+      {"zh": "说", "py": "shuō", "gl": "say"},
+      {"zh": "会", "py": "huì", "gl": "will"},
+      {"zh": "更", "py": "gèng", "gl": "more"},
+      {"zh": "暖", "py": "nuǎn", "gl": "warm"},
+      {"zh": "，"},
+      {"zh": "又", "py": "yòu", "gl": "and also"},
+      {"zh": "说", "py": "shuō", "gl": "say"},
+      {"zh": "会", "py": "huì", "gl": "will"},
+      {"zh": "更", "py": "gèng", "gl": "more"},
+      {"zh": "冷", "py": "lěng", "gl": "cold"},
+      {"zh": "，"},
+      {"zh": "真是", "py": "zhēnshi", "gl": "truly"},
+      {"zh": "滴水不漏", "py": "dīshuǐbúlòu", "gl": "airtight"},
+      {"zh": "。"},
+      {"zh": "”"}
+     ]
+    },
+    {
+     "id": "s012",
+     "zh": "这就是教科书式的“模棱两可”。",
+     "en": "That's a textbook case of being \"ambiguous.\"",
+     "segments": [
+      {"zh": "这", "py": "zhè", "gl": "this"},
+      {"zh": "就是", "py": "jiùshì", "gl": "is exactly"},
+      {"zh": "教科书", "py": "jiàokēshū", "gl": "textbook"},
+      {"zh": "式", "py": "shì", "gl": "style"},
+      {"zh": "的", "py": "de", "gl": "(attributive)"},
+      {"zh": "“"},
+      {"zh": "模棱两可", "py": "móléngliǎngkě", "gl": "ambiguous"},
+      {"zh": "”"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s013",
+     "zh": "好消息是，最近空气质量不错。",
+     "en": "The good news is that the air quality has been pretty good lately.",
+     "segments": [
+      {"zh": "好", "py": "hǎo", "gl": "good"},
+      {"zh": "消息", "py": "xiāoxi", "gl": "news"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "，"},
+      {"zh": "最近", "py": "zuìjìn", "gl": "lately"},
+      {"zh": "空气", "py": "kōngqì", "gl": "air"},
+      {"zh": "质量", "py": "zhìliàng", "gl": "quality"},
+      {"zh": "不错", "py": "búcuò", "gl": "pretty good"},
+      {"zh": "。"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p6",
+   "type": "heading",
+   "sentences": [
+    {
+     "id": "s014",
+     "zh": "冬天的风与共享单车",
+     "en": "Winter wind and shared bikes",
+     "segments": [
+      {"zh": "冬天", "py": "dōngtiān", "gl": "winter"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "风", "py": "fēng", "gl": "wind"},
+      {"zh": "与", "py": "yǔ", "gl": "and"},
+      {"zh": "共享单车", "py": "gòngxiǎng dānchē", "gl": "shared bikes"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s015",
+     "zh": "真正难熬的是风。",
+     "en": "What's really hard to bear is the wind.",
+     "segments": [
+      {"zh": "真正", "py": "zhēnzhèng", "gl": "really"},
+      {"zh": "难熬", "py": "nán'áo", "gl": "hard to endure"},
+      {"zh": "的", "py": "de", "gl": "(nominalizer)"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "风", "py": "fēng", "gl": "wind"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s016",
+     "zh": "北京的风几乎不停。",
+     "en": "The wind in Beijing almost never stops.",
+     "segments": [
+      {"zh": "北京", "py": "Běijīng", "gl": "Beijing"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "风", "py": "fēng", "gl": "wind"},
+      {"zh": "几乎", "py": "jīhū", "gl": "almost"},
+      {"zh": "不停", "py": "bùtíng", "gl": "never stop"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s017",
+     "zh": "在加拿大，风寒效应能让体感温度再低五到十度。",
+     "en": "In Canada, the wind chill can make it feel another five to ten degrees colder.",
+     "segments": [
+      {"zh": "在", "py": "zài", "gl": "in"},
+      {"zh": "加拿大", "py": "Jiānádà", "gl": "Canada"},
+      {"zh": "，"},
+      {"zh": "风寒", "py": "fēnghán", "gl": "wind chill"},
+      {"zh": "效应", "py": "xiàoyìng", "gl": "effect"},
+      {"zh": "能", "py": "néng", "gl": "can"},
+      {"zh": "让", "py": "ràng", "gl": "make"},
+      {"zh": "体感", "py": "tǐgǎn", "gl": "perceived"},
+      {"zh": "温度", "py": "wēndù", "gl": "temperature"},
+      {"zh": "再", "py": "zài", "gl": "further"},
+      {"zh": "低", "py": "dī", "gl": "lower"},
+      {"zh": "五", "py": "wǔ", "gl": "five"},
+      {"zh": "到", "py": "dào", "gl": "to"},
+      {"zh": "十", "py": "shí", "gl": "ten"},
+      {"zh": "度", "py": "dù", "gl": "degrees"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s018",
+     "zh": "在北京，你最能感觉到风的时候就是骑共享单车。",
+     "en": "In Beijing, you feel the wind most when you ride a shared bike.",
+     "segments": [
+      {"zh": "在", "py": "zài", "gl": "in"},
+      {"zh": "北京", "py": "Běijīng", "gl": "Beijing"},
+      {"zh": "，"},
+      {"zh": "你", "py": "nǐ", "gl": "you"},
+      {"zh": "最", "py": "zuì", "gl": "most"},
+      {"zh": "能", "py": "néng", "gl": "can"},
+      {"zh": "感觉到", "py": "gǎnjuédào", "gl": "feel"},
+      {"zh": "风", "py": "fēng", "gl": "wind"},
+      {"zh": "的", "py": "de", "gl": "(attributive)"},
+      {"zh": "时候", "py": "shíhou", "gl": "time; when"},
+      {"zh": "就是", "py": "jiùshì", "gl": "is precisely"},
+      {"zh": "骑", "py": "qí", "gl": "ride"},
+      {"zh": "共享单车", "py": "gòngxiǎng dānchē", "gl": "shared bike"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s019",
+     "zh": "天一冷，车子好像都发涩了，风又总是迎面吹来，你得使出更大的力气才蹬得动。",
+     "en": "Once it gets cold, the bikes seem to get stiff, and the wind always blows right in your face, so you have to push harder just to pedal.",
+     "segments": [
+      {"zh": "天", "py": "tiān", "gl": "weather"},
+      {"zh": "一", "py": "yì", "gl": "once"},
+      {"zh": "冷", "py": "lěng", "gl": "cold"},
+      {"zh": "，"},
+      {"zh": "车子", "py": "chēzi", "gl": "bikes"},
+      {"zh": "好像", "py": "hǎoxiàng", "gl": "seem"},
+      {"zh": "都", "py": "dōu", "gl": "all"},
+      {"zh": "发涩", "py": "fāsè", "gl": "get stiff"},
+      {"zh": "了", "py": "le", "gl": "(change of state)"},
+      {"zh": "，"},
+      {"zh": "风", "py": "fēng", "gl": "wind"},
+      {"zh": "又", "py": "yòu", "gl": "also"},
+      {"zh": "总是", "py": "zǒngshì", "gl": "always"},
+      {"zh": "迎面", "py": "yíngmiàn", "gl": "head-on"},
+      {"zh": "吹来", "py": "chuīlái", "gl": "blow toward"},
+      {"zh": "，"},
+      {"zh": "你", "py": "nǐ", "gl": "you"},
+      {"zh": "得", "py": "děi", "gl": "have to"},
+      {"zh": "使出", "py": "shǐchū", "gl": "exert"},
+      {"zh": "更", "py": "gèng", "gl": "more"},
+      {"zh": "大", "py": "dà", "gl": "great"},
+      {"zh": "的", "py": "de", "gl": "(attributive)"},
+      {"zh": "力气", "py": "lìqi", "gl": "strength"},
+      {"zh": "才", "py": "cái", "gl": "only then"},
+      {"zh": "蹬得动", "py": "dēngdedòng", "gl": "able to pedal"},
+      {"zh": "。"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p8",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s020",
+     "zh": "夏天则正好相反：气温四十度，车身的金属烫得不敢碰。",
+     "en": "Summer is exactly the opposite: at 40 degrees, the bike's metal frame is too hot to touch.",
+     "segments": [
+      {"zh": "夏天", "py": "xiàtiān", "gl": "summer"},
+      {"zh": "则", "py": "zé", "gl": "on the other hand"},
+      {"zh": "正好", "py": "zhènghǎo", "gl": "exactly"},
+      {"zh": "相反", "py": "xiāngfǎn", "gl": "opposite"},
+      {"zh": "："},
+      {"zh": "气温", "py": "qìwēn", "gl": "air temperature"},
+      {"zh": "四十", "py": "sìshí", "gl": "forty"},
+      {"zh": "度", "py": "dù", "gl": "degrees"},
+      {"zh": "，"},
+      {"zh": "车身", "py": "chēshēn", "gl": "bike frame"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "金属", "py": "jīnshǔ", "gl": "metal"},
+      {"zh": "烫", "py": "tàng", "gl": "scalding hot"},
+      {"zh": "得", "py": "de", "gl": "(so…that)"},
+      {"zh": "不敢", "py": "bùgǎn", "gl": "dare not"},
+      {"zh": "碰", "py": "pèng", "gl": "touch"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s021",
+     "zh": "那么，你宁愿遇上酷热还是严寒？",
+     "en": "So, would you rather face scorching heat or bitter cold?",
+     "segments": [
+      {"zh": "那么", "py": "nàme", "gl": "so"},
+      {"zh": "，"},
+      {"zh": "你", "py": "nǐ", "gl": "you"},
+      {"zh": "宁愿", "py": "nìngyuàn", "gl": "would rather"},
+      {"zh": "遇上", "py": "yùshang", "gl": "encounter"},
+      {"zh": "酷热", "py": "kùrè", "gl": "scorching heat"},
+      {"zh": "还是", "py": "háishi", "gl": "or"},
+      {"zh": "严寒", "py": "yánhán", "gl": "bitter cold"},
+      {"zh": "？"}
+     ]
+    },
+    {
+     "id": "s022",
+     "zh": "史蒂文说他真的选不出来。",
+     "en": "Steven says he really can't choose.",
+     "segments": [
+      {"zh": "史蒂文", "py": "Shǐdìwén", "gl": "Steven"},
+      {"zh": "说", "py": "shuō", "gl": "say"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "真的", "py": "zhēnde", "gl": "really"},
+      {"zh": "选不出来", "py": "xuǎnbuchūlái", "gl": "can't choose"},
+      {"zh": "。"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p9",
+   "type": "heading",
+   "sentences": [
+    {
+     "id": "s023",
+     "zh": "支付宝单车 vs. 美团单车",
+     "en": "Alipay Bikes vs. Meituan Bikes",
+     "segments": [
+      {"zh": "支付宝", "py": "Zhīfùbǎo", "gl": "Alipay"},
+      {"zh": "单车", "py": "dānchē", "gl": "bicycle"},
+      {"zh": " "},
+      {"zh": "vs."},
+      {"zh": " "},
+      {"zh": "美团", "py": "Měituán", "gl": "Meituan"},
+      {"zh": "单车", "py": "dānchē", "gl": "bicycle"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p10",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s024",
+     "zh": "共享单车在中国好用得惊人，而且全国通用。",
+     "en": "Shared bikes in China are amazingly convenient, and they work all over the country.",
+     "segments": [
+      {"zh": "共享单车", "py": "gòngxiǎng dānchē", "gl": "shared bikes"},
+      {"zh": "在", "py": "zài", "gl": "in"},
+      {"zh": "中国", "py": "Zhōngguó", "gl": "China"},
+      {"zh": "好用", "py": "hǎoyòng", "gl": "easy to use"},
+      {"zh": "得", "py": "de", "gl": "(degree complement)"},
+      {"zh": "惊人", "py": "jīngrén", "gl": "astonishingly"},
+      {"zh": "，"},
+      {"zh": "而且", "py": "érqiě", "gl": "moreover"},
+      {"zh": "全国", "py": "quánguó", "gl": "nationwide"},
+      {"zh": "通用", "py": "tōngyòng", "gl": "usable everywhere"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s025",
+     "zh": "如今市场上只剩两大玩家：",
+     "en": "Today there are only two big players left in the market:",
+     "segments": [
+      {"zh": "如今", "py": "rújīn", "gl": "nowadays"},
+      {"zh": "市场", "py": "shìchǎng", "gl": "market"},
+      {"zh": "上", "py": "shang", "gl": "on; in"},
+      {"zh": "只", "py": "zhǐ", "gl": "only"},
+      {"zh": "剩", "py": "shèng", "gl": "remain"},
+      {"zh": "两", "py": "liǎng", "gl": "two"},
+      {"zh": "大", "py": "dà", "gl": "big"},
+      {"zh": "玩家", "py": "wánjiā", "gl": "players"},
+      {"zh": "："}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p11",
+   "type": "item",
+   "sentences": [
+    {
+     "id": "s026",
+     "zh": "美团：绿色和黄色的车。",
+     "en": "Meituan: the green and yellow bikes.",
+     "segments": [
+      {"zh": "美团", "py": "Měituán", "gl": "Meituan"},
+      {"zh": "："},
+      {"zh": "绿色", "py": "lǜsè", "gl": "green"},
+      {"zh": "和", "py": "hé", "gl": "and"},
+      {"zh": "黄色", "py": "huángsè", "gl": "yellow"},
+      {"zh": "的", "py": "de", "gl": "(attributive particle)"},
+      {"zh": "车", "py": "chē", "gl": "bikes"},
+      {"zh": "。"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p12",
+   "type": "item",
+   "sentences": [
+    {
+     "id": "s027",
+     "zh": "支付宝：蓝色的车，也是史蒂文一直在用的。",
+     "en": "Alipay: the blue bikes, which are also the ones Steven always uses.",
+     "segments": [
+      {"zh": "支付宝", "py": "Zhīfùbǎo", "gl": "Alipay"},
+      {"zh": "："},
+      {"zh": "蓝色", "py": "lánsè", "gl": "blue"},
+      {"zh": "的", "py": "de", "gl": "(attributive particle)"},
+      {"zh": "车", "py": "chē", "gl": "bikes"},
+      {"zh": "，"},
+      {"zh": "也", "py": "yě", "gl": "also"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "史蒂文", "py": "Shǐdìwén", "gl": "Steven"},
+      {"zh": "一直", "py": "yìzhí", "gl": "all along"},
+      {"zh": "在", "py": "zài", "gl": "(ongoing action)"},
+      {"zh": "用", "py": "yòng", "gl": "use"},
+      {"zh": "的", "py": "de", "gl": "(the one that)"},
+      {"zh": "。"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p13",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s028",
+     "zh": "美团那个应用始终认不出他的护照，支付宝却一点问题没有。",
+     "en": "The Meituan app could never recognize his passport, but Alipay had no problem at all.",
+     "segments": [
+      {"zh": "美团", "py": "Měituán", "gl": "Meituan"},
+      {"zh": "那个", "py": "nàge", "gl": "that"},
+      {"zh": "应用", "py": "yìngyòng", "gl": "app"},
+      {"zh": "始终", "py": "shǐzhōng", "gl": "never; always"},
+      {"zh": "认不出", "py": "rènbuchū", "gl": "can't recognize"},
+      {"zh": "他", "py": "tā", "gl": "his"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "护照", "py": "hùzhào", "gl": "passport"},
+      {"zh": "，"},
+      {"zh": "支付宝", "py": "Zhīfùbǎo", "gl": "Alipay"},
+      {"zh": "却", "py": "què", "gl": "but"},
+      {"zh": "一点", "py": "yìdiǎn", "gl": "a bit"},
+      {"zh": "问题", "py": "wèntí", "gl": "problem"},
+      {"zh": "没有", "py": "méiyǒu", "gl": "not have"},
+      {"zh": "。"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p14",
+   "type": "heading",
+   "sentences": [
+    {
+     "id": "s029",
+     "zh": "地铁、公交和全家挤一辆摩托",
+     "en": "The subway, buses, and the whole family on one motorbike",
+     "segments": [
+      {"zh": "地铁", "py": "dìtiě", "gl": "subway"},
+      {"zh": "、"},
+      {"zh": "公交", "py": "gōngjiāo", "gl": "bus"},
+      {"zh": "和", "py": "hé", "gl": "and"},
+      {"zh": "全家", "py": "quánjiā", "gl": "whole family"},
+      {"zh": "挤", "py": "jǐ", "gl": "squeeze onto"},
+      {"zh": "一", "py": "yí", "gl": "one"},
+      {"zh": "辆", "py": "liàng", "gl": "(measure word: vehicles)"},
+      {"zh": "摩托", "py": "mótuō", "gl": "motorbike"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p15",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s030",
+     "zh": "他尽量什么地方都骑车去。",
+     "en": "He tries to cycle everywhere he goes.",
+     "segments": [
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "尽量", "py": "jǐnliàng", "gl": "as much as possible"},
+      {"zh": "什么", "py": "shénme", "gl": "any"},
+      {"zh": "地方", "py": "dìfang", "gl": "place"},
+      {"zh": "都", "py": "dōu", "gl": "all"},
+      {"zh": "骑车", "py": "qíchē", "gl": "ride a bike"},
+      {"zh": "去", "py": "qù", "gl": "go"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s031",
+     "zh": "用他的话说，“挤地铁是对耐心的一场考验”。",
+     "en": "In his words, \"riding a packed subway is a test of patience.\"",
+     "segments": [
+      {"zh": "用", "py": "yòng", "gl": "in, using"},
+      {"zh": "他", "py": "tā", "gl": "his"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "话", "py": "huà", "gl": "words"},
+      {"zh": "说", "py": "shuō", "gl": "say"},
+      {"zh": "，"},
+      {"zh": "“"},
+      {"zh": "挤", "py": "jǐ", "gl": "squeeze onto"},
+      {"zh": "地铁", "py": "dìtiě", "gl": "subway"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "对", "py": "duì", "gl": "of, for"},
+      {"zh": "耐心", "py": "nàixīn", "gl": "patience"},
+      {"zh": "的", "py": "de", "gl": "(attributive)"},
+      {"zh": "一", "py": "yì", "gl": "a"},
+      {"zh": "场", "py": "chǎng", "gl": "(measure word: event)"},
+      {"zh": "考验", "py": "kǎoyàn", "gl": "test"},
+      {"zh": "”"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s032",
+     "zh": "从家门到大学校门骑车大约十五分钟，选哪个根本不用想。",
+     "en": "It's about a fifteen-minute bike ride from his front door to the university gate, so the choice is a no-brainer.",
+     "segments": [
+      {"zh": "从", "py": "cóng", "gl": "from"},
+      {"zh": "家门", "py": "jiāmén", "gl": "front door"},
+      {"zh": "到", "py": "dào", "gl": "to"},
+      {"zh": "大学", "py": "dàxué", "gl": "university"},
+      {"zh": "校门", "py": "xiàomén", "gl": "campus gate"},
+      {"zh": "骑车", "py": "qíchē", "gl": "by bike"},
+      {"zh": "大约", "py": "dàyuē", "gl": "about"},
+      {"zh": "十五", "py": "shíwǔ", "gl": "fifteen"},
+      {"zh": "分钟", "py": "fēnzhōng", "gl": "minutes"},
+      {"zh": "，"},
+      {"zh": "选", "py": "xuǎn", "gl": "choose"},
+      {"zh": "哪个", "py": "nǎge", "gl": "which one"},
+      {"zh": "根本", "py": "gēnběn", "gl": "at all"},
+      {"zh": "不用", "py": "búyòng", "gl": "no need"},
+      {"zh": "想", "py": "xiǎng", "gl": "think"},
+      {"zh": "。"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p16",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s033",
+     "zh": "北京最近对一家人挤在一辆摩托车上的现象严加整治：必须戴头盔，载第二个人时还可能被查身份证。",
+     "en": "Beijing has recently cracked down hard on whole families squeezing onto one motorcycle: helmets are mandatory, and if you carry a second person, you may even have your ID checked.",
+     "segments": [
+      {"zh": "北京", "py": "Běijīng", "gl": "Beijing"},
+      {"zh": "最近", "py": "zuìjìn", "gl": "recently"},
+      {"zh": "对", "py": "duì", "gl": "on, toward"},
+      {"zh": "一家人", "py": "yìjiārén", "gl": "a whole family"},
+      {"zh": "挤", "py": "jǐ", "gl": "crowd"},
+      {"zh": "在", "py": "zài", "gl": "on"},
+      {"zh": "一", "py": "yí", "gl": "one"},
+      {"zh": "辆", "py": "liàng", "gl": "(measure word: vehicles)"},
+      {"zh": "摩托车", "py": "mótuōchē", "gl": "motorcycle"},
+      {"zh": "上", "py": "shang", "gl": "on"},
+      {"zh": "的", "py": "de", "gl": "(attributive)"},
+      {"zh": "现象", "py": "xiànxiàng", "gl": "phenomenon"},
+      {"zh": "严加", "py": "yánjiā", "gl": "strictly"},
+      {"zh": "整治", "py": "zhěngzhì", "gl": "crack down"},
+      {"zh": "："},
+      {"zh": "必须", "py": "bìxū", "gl": "must"},
+      {"zh": "戴", "py": "dài", "gl": "wear"},
+      {"zh": "头盔", "py": "tóukuī", "gl": "helmet"},
+      {"zh": "，"},
+      {"zh": "载", "py": "zài", "gl": "carry"},
+      {"zh": "第二", "py": "dì'èr", "gl": "second"},
+      {"zh": "个", "py": "ge", "gl": "(measure word)"},
+      {"zh": "人", "py": "rén", "gl": "person"},
+      {"zh": "时", "py": "shí", "gl": "when"},
+      {"zh": "还", "py": "hái", "gl": "also"},
+      {"zh": "可能", "py": "kěnéng", "gl": "may"},
+      {"zh": "被", "py": "bèi", "gl": "(passive)"},
+      {"zh": "查", "py": "chá", "gl": "check"},
+      {"zh": "身份证", "py": "shēnfènzhèng", "gl": "ID card"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s034",
+     "zh": "路边甚至有标语，提醒不要把孩子放在共享单车的车筐里，可家长照样这么做。",
+     "en": "There are even roadside signs reminding people not to put children in the baskets of shared bikes, but parents do it anyway.",
+     "segments": [
+      {"zh": "路边", "py": "lùbiān", "gl": "roadside"},
+      {"zh": "甚至", "py": "shènzhì", "gl": "even"},
+      {"zh": "有", "py": "yǒu", "gl": "there are"},
+      {"zh": "标语", "py": "biāoyǔ", "gl": "slogans, signs"},
+      {"zh": "，"},
+      {"zh": "提醒", "py": "tíxǐng", "gl": "reminding"},
+      {"zh": "不要", "py": "búyào", "gl": "not to"},
+      {"zh": "把", "py": "bǎ", "gl": "(object marker)"},
+      {"zh": "孩子", "py": "háizi", "gl": "children"},
+      {"zh": "放", "py": "fàng", "gl": "put"},
+      {"zh": "在", "py": "zài", "gl": "in"},
+      {"zh": "共享单车", "py": "gòngxiǎngdānchē", "gl": "shared bike"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "车筐", "py": "chēkuāng", "gl": "bike basket"},
+      {"zh": "里", "py": "lǐ", "gl": "inside"},
+      {"zh": "，"},
+      {"zh": "可", "py": "kě", "gl": "but"},
+      {"zh": "家长", "py": "jiāzhǎng", "gl": "parents"},
+      {"zh": "照样", "py": "zhàoyàng", "gl": "anyway"},
+      {"zh": "这么", "py": "zhème", "gl": "like this"},
+      {"zh": "做", "py": "zuò", "gl": "do"},
+      {"zh": "。"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p17",
+   "type": "heading",
+   "sentences": [
+    {
+     "id": "s035",
+     "zh": "三个月六十块",
+     "en": "Sixty yuan for three months",
+     "segments": [
+      {"zh": "三", "py": "sān", "gl": "three"},
+      {"zh": "个", "py": "ge", "gl": "(measure word)"},
+      {"zh": "月", "py": "yuè", "gl": "month"},
+      {"zh": "六十", "py": "liùshí", "gl": "sixty"},
+      {"zh": "块", "py": "kuài", "gl": "yuan (colloquial)"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p18",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s036",
+     "zh": "史蒂文的包月今天早上续了费。",
+     "en": "Steven's monthly pass was renewed this morning.",
+     "segments": [
+      {"zh": "史蒂文", "py": "Shǐdìwén", "gl": "Steven"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "包月", "py": "bāoyuè", "gl": "monthly plan"},
+      {"zh": "今天", "py": "jīntiān", "gl": "today"},
+      {"zh": "早上", "py": "zǎoshang", "gl": "morning"},
+      {"zh": "续", "py": "xù", "gl": "renew"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "费", "py": "fèi", "gl": "fee"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s037",
+     "zh": "六十元（约合十二加元），九十天，全国任意骑，不限次数，比坐地铁还便宜。",
+     "en": "Sixty yuan (about twelve Canadian dollars) for ninety days, unlimited rides anywhere in the country, cheaper than taking the subway.",
+     "segments": [
+      {"zh": "六十", "py": "liùshí", "gl": "sixty"},
+      {"zh": "元", "py": "yuán", "gl": "yuan"},
+      {"zh": "（"},
+      {"zh": "约合", "py": "yuēhé", "gl": "roughly equal to"},
+      {"zh": "十二", "py": "shí'èr", "gl": "twelve"},
+      {"zh": "加元", "py": "jiāyuán", "gl": "Canadian dollars"},
+      {"zh": "）"},
+      {"zh": "，"},
+      {"zh": "九十", "py": "jiǔshí", "gl": "ninety"},
+      {"zh": "天", "py": "tiān", "gl": "days"},
+      {"zh": "，"},
+      {"zh": "全国", "py": "quánguó", "gl": "nationwide"},
+      {"zh": "任意", "py": "rènyì", "gl": "any; freely"},
+      {"zh": "骑", "py": "qí", "gl": "ride"},
+      {"zh": "，"},
+      {"zh": "不限", "py": "búxiàn", "gl": "unlimited"},
+      {"zh": "次数", "py": "cìshù", "gl": "number of times"},
+      {"zh": "，"},
+      {"zh": "比", "py": "bǐ", "gl": "than"},
+      {"zh": "坐", "py": "zuò", "gl": "take (transport)"},
+      {"zh": "地铁", "py": "dìtiě", "gl": "subway"},
+      {"zh": "还", "py": "hái", "gl": "even"},
+      {"zh": "便宜", "py": "piányi", "gl": "cheap"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s038",
+     "zh": "他顺便给了个小贴士：“苹果地图在中国烂透了。”",
+     "en": "He also gave a quick tip: \"Apple Maps is terrible in China.\"",
+     "segments": [
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "顺便", "py": "shùnbiàn", "gl": "in passing"},
+      {"zh": "给", "py": "gěi", "gl": "give"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "个", "py": "ge", "gl": "(measure word)"},
+      {"zh": "小贴士", "py": "xiǎotiēshì", "gl": "tip"},
+      {"zh": "："},
+      {"zh": "“"},
+      {"zh": "苹果", "py": "Píngguǒ", "gl": "Apple"},
+      {"zh": "地图", "py": "dìtú", "gl": "map"},
+      {"zh": "在", "py": "zài", "gl": "in"},
+      {"zh": "中国", "py": "Zhōngguó", "gl": "China"},
+      {"zh": "烂透", "py": "làntòu", "gl": "utterly terrible"},
+      {"zh": "了", "py": "le", "gl": "(emphasis)"},
+      {"zh": "。"},
+      {"zh": "”"}
+     ]
+    },
+    {
+     "id": "s039",
+     "zh": "换成腾讯地图或高德吧。",
+     "en": "Switch to Tencent Maps or Amap instead.",
+     "segments": [
+      {"zh": "换成", "py": "huànchéng", "gl": "switch to"},
+      {"zh": "腾讯", "py": "Téngxùn", "gl": "Tencent"},
+      {"zh": "地图", "py": "dìtú", "gl": "map"},
+      {"zh": "或", "py": "huò", "gl": "or"},
+      {"zh": "高德", "py": "Gāodé", "gl": "Amap (Gaode)"},
+      {"zh": "吧", "py": "ba", "gl": "(suggestion)"},
+      {"zh": "。"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p19",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s040",
+     "zh": "住在中国确实比加拿大省钱。",
+     "en": "Living in China really is cheaper than living in Canada.",
+     "segments": [
+      {"zh": "住", "py": "zhù", "gl": "live"},
+      {"zh": "在", "py": "zài", "gl": "in"},
+      {"zh": "中国", "py": "Zhōngguó", "gl": "China"},
+      {"zh": "确实", "py": "quèshí", "gl": "indeed"},
+      {"zh": "比", "py": "bǐ", "gl": "than"},
+      {"zh": "加拿大", "py": "Jiānádà", "gl": "Canada"},
+      {"zh": "省钱", "py": "shěngqián", "gl": "save money"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s041",
+     "zh": "代价是住小房子，城市又拥挤。",
+     "en": "The trade-off is living in a small apartment in a crowded city.",
+     "segments": [
+      {"zh": "代价", "py": "dàijià", "gl": "cost; price"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "住", "py": "zhù", "gl": "live in"},
+      {"zh": "小", "py": "xiǎo", "gl": "small"},
+      {"zh": "房子", "py": "fángzi", "gl": "home; apartment"},
+      {"zh": "，"},
+      {"zh": "城市", "py": "chéngshì", "gl": "city"},
+      {"zh": "又", "py": "yòu", "gl": "also"},
+      {"zh": "拥挤", "py": "yōngjǐ", "gl": "crowded"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s042",
+     "zh": "但交通便宜，他的收入是房租的好几倍，对比加拿大又要买房又要买车，差别很明显。",
+     "en": "But transportation is cheap, and his income is several times his rent; compared with Canada, where you need both a house and a car, the difference is obvious.",
+     "segments": [
+      {"zh": "但", "py": "dàn", "gl": "but"},
+      {"zh": "交通", "py": "jiāotōng", "gl": "transportation"},
+      {"zh": "便宜", "py": "piányi", "gl": "cheap"},
+      {"zh": "，"},
+      {"zh": "他", "py": "tā", "gl": "his"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "收入", "py": "shōurù", "gl": "income"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "房租", "py": "fángzū", "gl": "rent"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "好几", "py": "hǎojǐ", "gl": "several"},
+      {"zh": "倍", "py": "bèi", "gl": "times (multiple)"},
+      {"zh": "，"},
+      {"zh": "对比", "py": "duìbǐ", "gl": "compared with"},
+      {"zh": "加拿大", "py": "Jiānádà", "gl": "Canada"},
+      {"zh": "又", "py": "yòu", "gl": "both"},
+      {"zh": "要", "py": "yào", "gl": "need to"},
+      {"zh": "买房", "py": "mǎifáng", "gl": "buy a house"},
+      {"zh": "又", "py": "yòu", "gl": "and also"},
+      {"zh": "要", "py": "yào", "gl": "need to"},
+      {"zh": "买车", "py": "mǎichē", "gl": "buy a car"},
+      {"zh": "，"},
+      {"zh": "差别", "py": "chābié", "gl": "difference"},
+      {"zh": "很", "py": "hěn", "gl": "very"},
+      {"zh": "明显", "py": "míngxiǎn", "gl": "obvious"},
+      {"zh": "。"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p20",
+   "type": "heading",
+   "sentences": [
+    {
+     "id": "s043",
+     "zh": "口语考试：进步看得见",
+     "en": "Oral exams: progress you can see",
+     "segments": [
+      {"zh": "口语", "py": "kǒuyǔ", "gl": "spoken language"},
+      {"zh": "考试", "py": "kǎoshì", "gl": "exam"},
+      {"zh": "："},
+      {"zh": "进步", "py": "jìnbù", "gl": "progress"},
+      {"zh": "看得见", "py": "kàndejiàn", "gl": "can be seen"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p21",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s044",
+     "zh": "今天学生全员到场，口语考试顺利考完。",
+     "en": "Today every student showed up, and the oral exams went smoothly.",
+     "segments": [
+      {"zh": "今天", "py": "jīntiān", "gl": "today"},
+      {"zh": "学生", "py": "xuésheng", "gl": "students"},
+      {"zh": "全员", "py": "quányuán", "gl": "all members"},
+      {"zh": "到场", "py": "dàochǎng", "gl": "showed up"},
+      {"zh": "，"},
+      {"zh": "口语", "py": "kǒuyǔ", "gl": "oral"},
+      {"zh": "考试", "py": "kǎoshì", "gl": "exam"},
+      {"zh": "顺利", "py": "shùnlì", "gl": "smoothly"},
+      {"zh": "考完", "py": "kǎowán", "gl": "finished testing"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s045",
+     "zh": "明天还有四组。",
+     "en": "There are four more groups tomorrow.",
+     "segments": [
+      {"zh": "明天", "py": "míngtiān", "gl": "tomorrow"},
+      {"zh": "还有", "py": "háiyǒu", "gl": "there are still"},
+      {"zh": "四", "py": "sì", "gl": "four"},
+      {"zh": "组", "py": "zǔ", "gl": "groups"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s046",
+     "zh": "因为学生们早就知道自己的分组，周末都在排练，所以这次讨论比期中强多了。",
+     "en": "Because the students had known their groups well in advance and spent the weekend rehearsing, the discussions were much better than at the midterm.",
+     "segments": [
+      {"zh": "因为", "py": "yīnwèi", "gl": "because"},
+      {"zh": "学生们", "py": "xuéshengmen", "gl": "students"},
+      {"zh": "早就", "py": "zǎojiù", "gl": "long since"},
+      {"zh": "知道", "py": "zhīdào", "gl": "know"},
+      {"zh": "自己", "py": "zìjǐ", "gl": "their own"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "分组", "py": "fēnzǔ", "gl": "group assignment"},
+      {"zh": "，"},
+      {"zh": "周末", "py": "zhōumò", "gl": "weekend"},
+      {"zh": "都", "py": "dōu", "gl": "all"},
+      {"zh": "在", "py": "zài", "gl": "(ongoing action)"},
+      {"zh": "排练", "py": "páiliàn", "gl": "rehearse"},
+      {"zh": "，"},
+      {"zh": "所以", "py": "suǒyǐ", "gl": "so"},
+      {"zh": "这次", "py": "zhècì", "gl": "this time"},
+      {"zh": "讨论", "py": "tǎolùn", "gl": "discussion"},
+      {"zh": "比", "py": "bǐ", "gl": "compared to"},
+      {"zh": "期中", "py": "qīzhōng", "gl": "midterm"},
+      {"zh": "强", "py": "qiáng", "gl": "better"},
+      {"zh": "多了", "py": "duōle", "gl": "much more"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s047",
+     "zh": "他们会引用文章里的统计数据和事实，而不是只说一句“政府应该解决一切”。",
+     "en": "They cited statistics and facts from the articles instead of just saying \"the government should solve everything.\"",
+     "segments": [
+      {"zh": "他们", "py": "tāmen", "gl": "they"},
+      {"zh": "会", "py": "huì", "gl": "would"},
+      {"zh": "引用", "py": "yǐnyòng", "gl": "cite"},
+      {"zh": "文章", "py": "wénzhāng", "gl": "article"},
+      {"zh": "里", "py": "li", "gl": "in"},
+      {"zh": "的", "py": "de", "gl": "(attributive)"},
+      {"zh": "统计", "py": "tǒngjì", "gl": "statistical"},
+      {"zh": "数据", "py": "shùjù", "gl": "data"},
+      {"zh": "和", "py": "hé", "gl": "and"},
+      {"zh": "事实", "py": "shìshí", "gl": "facts"},
+      {"zh": "，"},
+      {"zh": "而不是", "py": "érbúshì", "gl": "rather than"},
+      {"zh": "只", "py": "zhǐ", "gl": "only"},
+      {"zh": "说", "py": "shuō", "gl": "say"},
+      {"zh": "一", "py": "yí", "gl": "one"},
+      {"zh": "句", "py": "jù", "gl": "(sentence measure word)"},
+      {"zh": "“"},
+      {"zh": "政府", "py": "zhèngfǔ", "gl": "government"},
+      {"zh": "应该", "py": "yīnggāi", "gl": "should"},
+      {"zh": "解决", "py": "jiějué", "gl": "solve"},
+      {"zh": "一切", "py": "yíqiè", "gl": "everything"},
+      {"zh": "”"},
+      {"zh": "。"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p22",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s048",
+     "zh": "大多数组都用满了十五分钟，所以他又拖到很晚才结束。",
+     "en": "Most groups used the full fifteen minutes, so once again he finished very late.",
+     "segments": [
+      {"zh": "大多数", "py": "dàduōshù", "gl": "most"},
+      {"zh": "组", "py": "zǔ", "gl": "groups"},
+      {"zh": "都", "py": "dōu", "gl": "all"},
+      {"zh": "用满", "py": "yòngmǎn", "gl": "use up fully"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "十五", "py": "shíwǔ", "gl": "fifteen"},
+      {"zh": "分钟", "py": "fēnzhōng", "gl": "minutes"},
+      {"zh": "，"},
+      {"zh": "所以", "py": "suǒyǐ", "gl": "so"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "又", "py": "yòu", "gl": "again"},
+      {"zh": "拖到", "py": "tuōdào", "gl": "drag on until"},
+      {"zh": "很", "py": "hěn", "gl": "very"},
+      {"zh": "晚", "py": "wǎn", "gl": "late"},
+      {"zh": "才", "py": "cái", "gl": "only then"},
+      {"zh": "结束", "py": "jiéshù", "gl": "finish"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s049",
+     "zh": "不过，他还是为学生们点赞。",
+     "en": "Still, he gave the students a thumbs-up.",
+     "segments": [
+      {"zh": "不过", "py": "búguò", "gl": "however"},
+      {"zh": "，"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "还是", "py": "háishi", "gl": "still"},
+      {"zh": "为", "py": "wèi", "gl": "for"},
+      {"zh": "学生们", "py": "xuéshengmen", "gl": "students"},
+      {"zh": "点赞", "py": "diǎnzàn", "gl": "give a thumbs-up"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s050",
+     "zh": "就像他常说的：“没有哪位老师能教会你一门语言，语言只能靠你自己去学。”",
+     "en": "As he often says: \"No teacher can teach you a language; you can only learn a language yourself.\"",
+     "segments": [
+      {"zh": "就像", "py": "jiùxiàng", "gl": "just like"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "常", "py": "cháng", "gl": "often"},
+      {"zh": "说", "py": "shuō", "gl": "say"},
+      {"zh": "的", "py": "de", "gl": "(what is said)"},
+      {"zh": "：“"},
+      {"zh": "没有", "py": "méiyǒu", "gl": "there is no"},
+      {"zh": "哪", "py": "nǎ", "gl": "any"},
+      {"zh": "位", "py": "wèi", "gl": "(polite measure word)"},
+      {"zh": "老师", "py": "lǎoshī", "gl": "teacher"},
+      {"zh": "能", "py": "néng", "gl": "can"},
+      {"zh": "教会", "py": "jiāohuì", "gl": "teach successfully"},
+      {"zh": "你", "py": "nǐ", "gl": "you"},
+      {"zh": "一", "py": "yì", "gl": "one"},
+      {"zh": "门", "py": "mén", "gl": "(measure word for languages)"},
+      {"zh": "语言", "py": "yǔyán", "gl": "language"},
+      {"zh": "，"},
+      {"zh": "语言", "py": "yǔyán", "gl": "language"},
+      {"zh": "只能", "py": "zhǐnéng", "gl": "can only"},
+      {"zh": "靠", "py": "kào", "gl": "rely on"},
+      {"zh": "你", "py": "nǐ", "gl": "you"},
+      {"zh": "自己", "py": "zìjǐ", "gl": "yourself"},
+      {"zh": "去", "py": "qù", "gl": "(go and do)"},
+      {"zh": "学", "py": "xué", "gl": "learn"},
+      {"zh": "。”"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p23",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s051",
+     "zh": "如果明天顺利，他从周四到下周一放假，之后还要工作大约三周，然后是一个放到二月二十二日左右的长假。",
+     "en": "If tomorrow goes smoothly, he has Thursday through next Monday off, then about three more weeks of work, followed by a long break until around February 22nd.",
+     "segments": [
+      {"zh": "如果", "py": "rúguǒ", "gl": "if"},
+      {"zh": "明天", "py": "míngtiān", "gl": "tomorrow"},
+      {"zh": "顺利", "py": "shùnlì", "gl": "goes smoothly"},
+      {"zh": "，"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "从", "py": "cóng", "gl": "from"},
+      {"zh": "周四", "py": "zhōusì", "gl": "Thursday"},
+      {"zh": "到", "py": "dào", "gl": "to"},
+      {"zh": "下", "py": "xià", "gl": "next"},
+      {"zh": "周一", "py": "zhōuyī", "gl": "Monday"},
+      {"zh": "放假", "py": "fàngjià", "gl": "have time off"},
+      {"zh": "，"},
+      {"zh": "之后", "py": "zhīhòu", "gl": "afterward"},
+      {"zh": "还要", "py": "háiyào", "gl": "still has to"},
+      {"zh": "工作", "py": "gōngzuò", "gl": "work"},
+      {"zh": "大约", "py": "dàyuē", "gl": "about"},
+      {"zh": "三", "py": "sān", "gl": "three"},
+      {"zh": "周", "py": "zhōu", "gl": "weeks"},
+      {"zh": "，"},
+      {"zh": "然后", "py": "ránhòu", "gl": "then"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "一个", "py": "yíge", "gl": "a"},
+      {"zh": "放到", "py": "fàngdào", "gl": "lasting until"},
+      {"zh": "二月", "py": "èryuè", "gl": "February"},
+      {"zh": "二十二日", "py": "èrshí'èrrì", "gl": "22nd"},
+      {"zh": "左右", "py": "zuǒyòu", "gl": "around"},
+      {"zh": "的", "py": "de", "gl": "(attributive)"},
+      {"zh": "长假", "py": "chángjià", "gl": "long vacation"},
+      {"zh": "。"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p24",
+   "type": "heading",
+   "sentences": [
+    {
+     "id": "s052",
+     "zh": "三个 AI 与谷歌的封禁",
+     "en": "Three AIs and Google's Ban",
+     "segments": [
+      {"zh": "三", "py": "sān", "gl": "three"},
+      {"zh": "个", "py": "ge", "gl": "(measure word)"},
+      {"zh": " "},
+      {"zh": "AI"},
+      {"zh": " "},
+      {"zh": "与", "py": "yǔ", "gl": "and"},
+      {"zh": "谷歌", "py": "Gǔgē", "gl": "Google"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "封禁", "py": "fēngjìn", "gl": "ban"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p25",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s053",
+     "zh": "史蒂文现在同时付费订阅三个 AI。",
+     "en": "Steven now pays for three AI subscriptions at the same time.",
+     "segments": [
+      {"zh": "史蒂文", "py": "Shǐdìwén", "gl": "Steven"},
+      {"zh": "现在", "py": "xiànzài", "gl": "now"},
+      {"zh": "同时", "py": "tóngshí", "gl": "at the same time"},
+      {"zh": "付费", "py": "fùfèi", "gl": "pay"},
+      {"zh": "订阅", "py": "dìngyuè", "gl": "subscribe to"},
+      {"zh": "三", "py": "sān", "gl": "three"},
+      {"zh": "个", "py": "ge", "gl": "(measure word)"},
+      {"zh": " "},
+      {"zh": "AI"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s054",
+     "zh": "在他心里，Claude 排第一。",
+     "en": "In his mind, Claude ranks first.",
+     "segments": [
+      {"zh": "在", "py": "zài", "gl": "in"},
+      {"zh": "他", "py": "tā", "gl": "his"},
+      {"zh": "心里", "py": "xīnli", "gl": "mind; heart"},
+      {"zh": "，"},
+      {"zh": "Claude"},
+      {"zh": " "},
+      {"zh": "排", "py": "pái", "gl": "rank"},
+      {"zh": "第一", "py": "dìyī", "gl": "first"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s055",
+     "zh": "他在终端里用 Claude Code，让它更新网站，做那些他自己永远学不会的编程工作。",
+     "en": "He uses Claude Code in the terminal to update his website and do the programming work he could never learn himself.",
+     "segments": [
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "在", "py": "zài", "gl": "in"},
+      {"zh": "终端", "py": "zhōngduān", "gl": "terminal"},
+      {"zh": "里", "py": "li", "gl": "inside"},
+      {"zh": "用", "py": "yòng", "gl": "use"},
+      {"zh": " "},
+      {"zh": "Claude Code"},
+      {"zh": "，"},
+      {"zh": "让", "py": "ràng", "gl": "have; let"},
+      {"zh": "它", "py": "tā", "gl": "it"},
+      {"zh": "更新", "py": "gēngxīn", "gl": "update"},
+      {"zh": "网站", "py": "wǎngzhàn", "gl": "website"},
+      {"zh": "，"},
+      {"zh": "做", "py": "zuò", "gl": "do"},
+      {"zh": "那些", "py": "nàxiē", "gl": "those"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "自己", "py": "zìjǐ", "gl": "himself"},
+      {"zh": "永远", "py": "yǒngyuǎn", "gl": "never (with neg.)"},
+      {"zh": "学不会", "py": "xuébuhuì", "gl": "can't learn"},
+      {"zh": "的", "py": "de", "gl": "(attributive)"},
+      {"zh": "编程", "py": "biānchéng", "gl": "programming"},
+      {"zh": "工作", "py": "gōngzuò", "gl": "work"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s056",
+     "zh": "它的短板是用量限制。",
+     "en": "Its weak spot is the usage limits.",
+     "segments": [
+      {"zh": "它", "py": "tā", "gl": "it"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "短板", "py": "duǎnbǎn", "gl": "weak spot"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "用量", "py": "yòngliàng", "gl": "usage"},
+      {"zh": "限制", "py": "xiànzhì", "gl": "limit"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s057",
+     "zh": "Codex 适合检查成果、写脚本和生成图片。",
+     "en": "Codex is good for checking results, writing scripts, and generating images.",
+     "segments": [
+      {"zh": "Codex"},
+      {"zh": " "},
+      {"zh": "适合", "py": "shìhé", "gl": "suitable for"},
+      {"zh": "检查", "py": "jiǎnchá", "gl": "check"},
+      {"zh": "成果", "py": "chéngguǒ", "gl": "results"},
+      {"zh": "、"},
+      {"zh": "写", "py": "xiě", "gl": "write"},
+      {"zh": "脚本", "py": "jiǎoběn", "gl": "script"},
+      {"zh": "和", "py": "hé", "gl": "and"},
+      {"zh": "生成", "py": "shēngchéng", "gl": "generate"},
+      {"zh": "图片", "py": "túpiàn", "gl": "image"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s058",
+     "zh": "谷歌 AI 每月二十七美元，比单买谷歌云存储更划算。",
+     "en": "Google AI costs twenty-seven dollars a month, a better deal than buying Google cloud storage on its own.",
+     "segments": [
+      {"zh": "谷歌", "py": "Gǔgē", "gl": "Google"},
+      {"zh": " "},
+      {"zh": "AI"},
+      {"zh": " "},
+      {"zh": "每月", "py": "měi yuè", "gl": "per month"},
+      {"zh": "二十七", "py": "èrshíqī", "gl": "twenty-seven"},
+      {"zh": "美元", "py": "měiyuán", "gl": "US dollar"},
+      {"zh": "，"},
+      {"zh": "比", "py": "bǐ", "gl": "than"},
+      {"zh": "单", "py": "dān", "gl": "alone; separately"},
+      {"zh": "买", "py": "mǎi", "gl": "buy"},
+      {"zh": "谷歌", "py": "Gǔgē", "gl": "Google"},
+      {"zh": "云存储", "py": "yúncúnchǔ", "gl": "cloud storage"},
+      {"zh": "更", "py": "gèng", "gl": "more"},
+      {"zh": "划算", "py": "huásuàn", "gl": "cost-effective"},
+      {"zh": "。"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p26",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s059",
+     "zh": "他原来的计划是让 Claude 统筹全局，再把任务分给 Codex 和 Antigravity。",
+     "en": "His original plan was to have Claude coordinate everything and then hand tasks off to Codex and Antigravity.",
+     "segments": [
+      {"zh": "他", "py": "tā", "gl": "his"},
+      {"zh": "原来", "py": "yuánlái", "gl": "original"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "计划", "py": "jìhuà", "gl": "plan"},
+      {"zh": "是", "py": "shì", "gl": "was"},
+      {"zh": "让", "py": "ràng", "gl": "have; let"},
+      {"zh": " "},
+      {"zh": "Claude"},
+      {"zh": " "},
+      {"zh": "统筹", "py": "tǒngchóu", "gl": "coordinate"},
+      {"zh": "全局", "py": "quánjú", "gl": "the whole picture"},
+      {"zh": "，"},
+      {"zh": "再", "py": "zài", "gl": "then"},
+      {"zh": "把", "py": "bǎ", "gl": "(object marker)"},
+      {"zh": "任务", "py": "rènwu", "gl": "task"},
+      {"zh": "分给", "py": "fēngěi", "gl": "distribute to"},
+      {"zh": " "},
+      {"zh": "Codex"},
+      {"zh": " "},
+      {"zh": "和", "py": "hé", "gl": "and"},
+      {"zh": " "},
+      {"zh": "Antigravity"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s060",
+     "zh": "这违反了谷歌的条款：不能把谷歌 AI 套餐当作别的智能体的后端。",
+     "en": "This violated Google's terms: you can't use a Google AI plan as the backend for other agents.",
+     "segments": [
+      {"zh": "这", "py": "zhè", "gl": "this"},
+      {"zh": "违反", "py": "wéifǎn", "gl": "violate"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "谷歌", "py": "Gǔgē", "gl": "Google"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "条款", "py": "tiáokuǎn", "gl": "terms"},
+      {"zh": "："},
+      {"zh": "不能", "py": "bùnéng", "gl": "cannot"},
+      {"zh": "把", "py": "bǎ", "gl": "(object marker)"},
+      {"zh": "谷歌", "py": "Gǔgē", "gl": "Google"},
+      {"zh": " "},
+      {"zh": "AI"},
+      {"zh": " "},
+      {"zh": "套餐", "py": "tàocān", "gl": "plan; package"},
+      {"zh": "当作", "py": "dàngzuò", "gl": "treat as"},
+      {"zh": "别的", "py": "biéde", "gl": "other"},
+      {"zh": "智能体", "py": "zhìnéngtǐ", "gl": "agent"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "后端", "py": "hòuduān", "gl": "backend"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s061",
+     "zh": "付费后一两周，他的项目就被封了。",
+     "en": "A week or two after he paid, his project got banned.",
+     "segments": [
+      {"zh": "付费", "py": "fùfèi", "gl": "pay"},
+      {"zh": "后", "py": "hòu", "gl": "after"},
+      {"zh": "一两", "py": "yìliǎng", "gl": "one or two"},
+      {"zh": "周", "py": "zhōu", "gl": "week"},
+      {"zh": "，"},
+      {"zh": "他", "py": "tā", "gl": "his"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "项目", "py": "xiàngmù", "gl": "project"},
+      {"zh": "就", "py": "jiù", "gl": "then; already"},
+      {"zh": "被", "py": "bèi", "gl": "(passive marker)"},
+      {"zh": "封", "py": "fēng", "gl": "ban; block"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s062",
+     "zh": "“我觉得有点被坑了。”",
+     "en": "\"I feel like I got a bit ripped off.\"",
+     "segments": [
+      {"zh": "“"},
+      {"zh": "我", "py": "wǒ", "gl": "I"},
+      {"zh": "觉得", "py": "juéde", "gl": "feel"},
+      {"zh": "有点", "py": "yǒudiǎn", "gl": "a bit"},
+      {"zh": "被", "py": "bèi", "gl": "(passive marker)"},
+      {"zh": "坑", "py": "kēng", "gl": "cheat; rip off"},
+      {"zh": "了", "py": "le", "gl": "(change of state)"},
+      {"zh": "。"},
+      {"zh": "”"}
+     ]
+    },
+    {
+     "id": "s063",
+     "zh": "好在昨晚十点半，谷歌解除了封禁。",
+     "en": "Fortunately, at ten thirty last night, Google lifted the ban.",
+     "segments": [
+      {"zh": "好在", "py": "hǎozài", "gl": "fortunately"},
+      {"zh": "昨晚", "py": "zuówǎn", "gl": "last night"},
+      {"zh": "十", "py": "shí", "gl": "ten"},
+      {"zh": "点", "py": "diǎn", "gl": "o'clock"},
+      {"zh": "半", "py": "bàn", "gl": "half"},
+      {"zh": "，"},
+      {"zh": "谷歌", "py": "Gǔgē", "gl": "Google"},
+      {"zh": "解除", "py": "jiěchú", "gl": "lift; remove"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "封禁", "py": "fēngjìn", "gl": "ban"},
+      {"zh": "。"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p27",
+   "type": "heading",
+   "sentences": [
+    {
+     "id": "s064",
+     "zh": "被标记的项目与解决办法",
+     "en": "Flagged projects and the solution",
+     "segments": [
+      {"zh": "被", "py": "bèi", "gl": "(passive marker)"},
+      {"zh": "标记", "py": "biāojì", "gl": "flag, mark"},
+      {"zh": "的", "py": "de", "gl": "(attributive particle)"},
+      {"zh": "项目", "py": "xiàngmù", "gl": "project"},
+      {"zh": "与", "py": "yǔ", "gl": "and"},
+      {"zh": "解决", "py": "jiějué", "gl": "solve"},
+      {"zh": "办法", "py": "bànfǎ", "gl": "method, way"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p28",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s065",
+     "zh": "谷歌没有说明他到底错在哪，于是他让 Claude 和 Antigravity 一起查原因。",
+     "en": "Google didn't explain exactly what he had done wrong, so he had Claude and Antigravity look into the cause together.",
+     "segments": [
+      {"zh": "谷歌", "py": "Gǔgē", "gl": "Google"},
+      {"zh": "没有", "py": "méiyǒu", "gl": "did not"},
+      {"zh": "说明", "py": "shuōmíng", "gl": "explain"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "到底", "py": "dàodǐ", "gl": "exactly, after all"},
+      {"zh": "错", "py": "cuò", "gl": "be wrong"},
+      {"zh": "在", "py": "zài", "gl": "at, in"},
+      {"zh": "哪", "py": "nǎ", "gl": "where"},
+      {"zh": "，"},
+      {"zh": "于是", "py": "yúshì", "gl": "so, thereupon"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "让", "py": "ràng", "gl": "have, let"},
+      {"zh": " "},
+      {"zh": "Claude"},
+      {"zh": " "},
+      {"zh": "和", "py": "hé", "gl": "and"},
+      {"zh": " "},
+      {"zh": "Antigravity"},
+      {"zh": " "},
+      {"zh": "一起", "py": "yìqǐ", "gl": "together"},
+      {"zh": "查", "py": "chá", "gl": "investigate"},
+      {"zh": "原因", "py": "yuányīn", "gl": "cause, reason"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s066",
+     "zh": "结果有两个项目被标记：一个是英语教学漫画流水线，另一个是《中国政策观察》的视频检查。",
+     "en": "In the end, two projects were flagged: one was the English-teaching comic pipeline, and the other was the video check for \"China Policy Watch.\"",
+     "segments": [
+      {"zh": "结果", "py": "jiéguǒ", "gl": "in the end"},
+      {"zh": "有", "py": "yǒu", "gl": "there are"},
+      {"zh": "两个", "py": "liǎngge", "gl": "two"},
+      {"zh": "项目", "py": "xiàngmù", "gl": "project"},
+      {"zh": "被", "py": "bèi", "gl": "(passive marker)"},
+      {"zh": "标记", "py": "biāojì", "gl": "flag, mark"},
+      {"zh": "："},
+      {"zh": "一个", "py": "yíge", "gl": "one"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "英语", "py": "Yīngyǔ", "gl": "English"},
+      {"zh": "教学", "py": "jiàoxué", "gl": "teaching"},
+      {"zh": "漫画", "py": "mànhuà", "gl": "comic"},
+      {"zh": "流水线", "py": "liúshuǐxiàn", "gl": "pipeline"},
+      {"zh": "，"},
+      {"zh": "另一个", "py": "lìngyíge", "gl": "the other one"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "《"},
+      {"zh": "中国", "py": "Zhōngguó", "gl": "China"},
+      {"zh": "政策", "py": "zhèngcè", "gl": "policy"},
+      {"zh": "观察", "py": "guānchá", "gl": "watch, observation"},
+      {"zh": "》"},
+      {"zh": "的", "py": "de", "gl": "(possessive particle)"},
+      {"zh": "视频", "py": "shìpín", "gl": "video"},
+      {"zh": "检查", "py": "jiǎnchá", "gl": "check, inspection"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s067",
+     "zh": "解决办法是让 Claude 承担大部分工作，只让 Antigravity 做检查。",
+     "en": "The solution was to have Claude take on most of the work and only have Antigravity do the checking.",
+     "segments": [
+      {"zh": "解决", "py": "jiějué", "gl": "solve"},
+      {"zh": "办法", "py": "bànfǎ", "gl": "method, way"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "让", "py": "ràng", "gl": "have, let"},
+      {"zh": " "},
+      {"zh": "Claude"},
+      {"zh": " "},
+      {"zh": "承担", "py": "chéngdān", "gl": "take on"},
+      {"zh": "大部分", "py": "dàbùfen", "gl": "most"},
+      {"zh": "工作", "py": "gōngzuò", "gl": "work"},
+      {"zh": "，"},
+      {"zh": "只", "py": "zhǐ", "gl": "only"},
+      {"zh": "让", "py": "ràng", "gl": "have, let"},
+      {"zh": " "},
+      {"zh": "Antigravity"},
+      {"zh": " "},
+      {"zh": "做", "py": "zuò", "gl": "do"},
+      {"zh": "检查", "py": "jiǎnchá", "gl": "checking"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s068",
+     "zh": "“规矩就是这样，又不是我定的。”",
+     "en": "\"Those are the rules, and it's not like I made them.\"",
+     "segments": [
+      {"zh": "“"},
+      {"zh": "规矩", "py": "guīju", "gl": "rules"},
+      {"zh": "就是", "py": "jiùshì", "gl": "is just"},
+      {"zh": "这样", "py": "zhèyàng", "gl": "like this"},
+      {"zh": "，"},
+      {"zh": "又", "py": "yòu", "gl": "(emphatic: after all)"},
+      {"zh": "不是", "py": "búshì", "gl": "is not"},
+      {"zh": "我", "py": "wǒ", "gl": "I"},
+      {"zh": "定", "py": "dìng", "gl": "set, decide"},
+      {"zh": "的", "py": "de", "gl": "(emphasis on agent)"},
+      {"zh": "。"},
+      {"zh": "”"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p29",
+   "type": "heading",
+   "sentences": [
+    {
+     "id": "s069",
+     "zh": "SSAB 的 MCP 服务器与“史蒂夫 AI”",
+     "en": "SSAB's MCP Server and \"Steve AI\"",
+     "segments": [
+      {"zh": "SSAB"},
+      {"zh": " "},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": " "},
+      {"zh": "MCP"},
+      {"zh": " "},
+      {"zh": "服务器", "py": "fúwùqì", "gl": "server"},
+      {"zh": "与", "py": "yǔ", "gl": "and"},
+      {"zh": "“"},
+      {"zh": "史蒂夫", "py": "Shǐdìfū", "gl": "Steve"},
+      {"zh": " "},
+      {"zh": "AI"},
+      {"zh": "”"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p30",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s070",
+     "zh": "这档播客现在有了自己的 MCP 服务器，链接放在节目说明里。",
+     "en": "This podcast now has its own MCP server, and the link is in the show notes.",
+     "segments": [
+      {"zh": "这", "py": "zhè", "gl": "this"},
+      {"zh": "档", "py": "dàng", "gl": "(measure word for shows)"},
+      {"zh": "播客", "py": "bōkè", "gl": "podcast"},
+      {"zh": "现在", "py": "xiànzài", "gl": "now"},
+      {"zh": "有", "py": "yǒu", "gl": "have"},
+      {"zh": "了", "py": "le", "gl": "(change of state)"},
+      {"zh": "自己", "py": "zìjǐ", "gl": "own"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": " "},
+      {"zh": "MCP"},
+      {"zh": " "},
+      {"zh": "服务器", "py": "fúwùqì", "gl": "server"},
+      {"zh": "，"},
+      {"zh": "链接", "py": "liànjiē", "gl": "link"},
+      {"zh": "放", "py": "fàng", "gl": "put"},
+      {"zh": "在", "py": "zài", "gl": "in"},
+      {"zh": "节目", "py": "jiémù", "gl": "show"},
+      {"zh": "说明", "py": "shuōmíng", "gl": "notes"},
+      {"zh": "里", "py": "lǐ", "gl": "in"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s071",
+     "zh": "把连接器贴进 Claude、Codex 或 Gemini，就能搜索每一期节目。",
+     "en": "Paste the connector into Claude, Codex or Gemini, and you can search every episode.",
+     "segments": [
+      {"zh": "把", "py": "bǎ", "gl": "(object marker)"},
+      {"zh": "连接器", "py": "liánjiēqì", "gl": "connector"},
+      {"zh": "贴进", "py": "tiējìn", "gl": "paste into"},
+      {"zh": " "},
+      {"zh": "Claude"},
+      {"zh": "、"},
+      {"zh": "Codex"},
+      {"zh": " "},
+      {"zh": "或", "py": "huò", "gl": "or"},
+      {"zh": " "},
+      {"zh": "Gemini"},
+      {"zh": "，"},
+      {"zh": "就", "py": "jiù", "gl": "then"},
+      {"zh": "能", "py": "néng", "gl": "can"},
+      {"zh": "搜索", "py": "sōusuǒ", "gl": "search"},
+      {"zh": "每", "py": "měi", "gl": "every"},
+      {"zh": "一", "py": "yì", "gl": "one"},
+      {"zh": "期", "py": "qī", "gl": "episode"},
+      {"zh": "节目", "py": "jiémù", "gl": "show"},
+      {"zh": "。"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p31",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s072",
+     "zh": "接下来，他想为“史蒂文的语言博客”的观众做一个英语老师版本，只学习他自己的英语教学内容。",
+     "en": "Next, he wants to make an English teacher version for the audience of \"Steven's Language Blog\" that learns only from his own English teaching content.",
+     "segments": [
+      {"zh": "接下来", "py": "jiēxiàlái", "gl": "next"},
+      {"zh": "，"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "想", "py": "xiǎng", "gl": "want"},
+      {"zh": "为", "py": "wèi", "gl": "for"},
+      {"zh": "“"},
+      {"zh": "史蒂文", "py": "Shǐdìwén", "gl": "Steven"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "语言", "py": "yǔyán", "gl": "language"},
+      {"zh": "博客", "py": "bókè", "gl": "blog"},
+      {"zh": "”"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "观众", "py": "guānzhòng", "gl": "audience"},
+      {"zh": "做", "py": "zuò", "gl": "make"},
+      {"zh": "一个", "py": "yí ge", "gl": "a"},
+      {"zh": "英语", "py": "Yīngyǔ", "gl": "English"},
+      {"zh": "老师", "py": "lǎoshī", "gl": "teacher"},
+      {"zh": "版本", "py": "bǎnběn", "gl": "version"},
+      {"zh": "，"},
+      {"zh": "只", "py": "zhǐ", "gl": "only"},
+      {"zh": "学习", "py": "xuéxí", "gl": "learn"},
+      {"zh": "他", "py": "tā", "gl": "his"},
+      {"zh": "自己", "py": "zìjǐ", "gl": "own"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "英语", "py": "Yīngyǔ", "gl": "English"},
+      {"zh": "教学", "py": "jiàoxué", "gl": "teaching"},
+      {"zh": "内容", "py": "nèiróng", "gl": "content"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s073",
+     "zh": "学生可以随时随地、免费地问“史蒂夫 AI”：“如果是我，会怎么评价你的回答？”",
+     "en": "Students can ask \"Steve AI\" anytime, anywhere, for free: \"If it were you, how would you rate my answer?\"",
+     "segments": [
+      {"zh": "学生", "py": "xuésheng", "gl": "students"},
+      {"zh": "可以", "py": "kěyǐ", "gl": "can"},
+      {"zh": "随时随地", "py": "suíshí-suídì", "gl": "anytime, anywhere"},
+      {"zh": "、"},
+      {"zh": "免费", "py": "miǎnfèi", "gl": "free"},
+      {"zh": "地", "py": "de", "gl": "(adverb marker)"},
+      {"zh": "问", "py": "wèn", "gl": "ask"},
+      {"zh": "“"},
+      {"zh": "史蒂夫", "py": "Shǐdìfū", "gl": "Steve"},
+      {"zh": " "},
+      {"zh": "AI"},
+      {"zh": "”"},
+      {"zh": "："},
+      {"zh": "“"},
+      {"zh": "如果", "py": "rúguǒ", "gl": "if"},
+      {"zh": "是", "py": "shì", "gl": "were"},
+      {"zh": "我", "py": "wǒ", "gl": "I"},
+      {"zh": "，"},
+      {"zh": "会", "py": "huì", "gl": "would"},
+      {"zh": "怎么", "py": "zěnme", "gl": "how"},
+      {"zh": "评价", "py": "píngjià", "gl": "evaluate"},
+      {"zh": "你", "py": "nǐ", "gl": "your"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "回答", "py": "huídá", "gl": "answer"},
+      {"zh": "？"},
+      {"zh": "”"}
+     ]
+    },
+    {
+     "id": "s074",
+     "zh": "用他的话说：“这就是把你老师的大脑上传到了互联网。”",
+     "en": "In his words: \"This is uploading your teacher's brain to the internet.\"",
+     "segments": [
+      {"zh": "用", "py": "yòng", "gl": "use"},
+      {"zh": "他", "py": "tā", "gl": "his"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "话", "py": "huà", "gl": "words"},
+      {"zh": "说", "py": "shuō", "gl": "say"},
+      {"zh": "："},
+      {"zh": "“"},
+      {"zh": "这", "py": "zhè", "gl": "this"},
+      {"zh": "就是", "py": "jiùshì", "gl": "is exactly"},
+      {"zh": "把", "py": "bǎ", "gl": "(object marker)"},
+      {"zh": "你", "py": "nǐ", "gl": "your"},
+      {"zh": "老师", "py": "lǎoshī", "gl": "teacher"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "大脑", "py": "dànǎo", "gl": "brain"},
+      {"zh": "上传", "py": "shàngchuán", "gl": "upload"},
+      {"zh": "到", "py": "dào", "gl": "to"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "互联网", "py": "hùliánwǎng", "gl": "internet"},
+      {"zh": "。"},
+      {"zh": "”"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p32",
+   "type": "heading",
+   "sentences": [
+    {
+     "id": "s075",
+     "zh": "今日总结",
+     "en": "Today's summary",
+     "segments": [
+      {"zh": "今日", "py": "jīnrì", "gl": "today"},
+      {"zh": "总结", "py": "zǒngjié", "gl": "summary"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p33",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s076",
+     "zh": "便宜的共享单车，让北京刺骨的寒风变得可以忍受；而学生们的表现也证明，勤加练习总有回报。",
+     "en": "Cheap shared bikes make Beijing's bitter cold wind bearable, and the students' performance also proves that diligent practice always pays off.",
+     "segments": [
+      {"zh": "便宜", "py": "piányi", "gl": "cheap"},
+      {"zh": "的", "py": "de", "gl": "(attributive particle)"},
+      {"zh": "共享单车", "py": "gòngxiǎng dānchē", "gl": "shared bikes"},
+      {"zh": "，"},
+      {"zh": "让", "py": "ràng", "gl": "make"},
+      {"zh": "北京", "py": "Běijīng", "gl": "Beijing"},
+      {"zh": "刺骨", "py": "cìgǔ", "gl": "bone-chilling"},
+      {"zh": "的", "py": "de", "gl": "(attributive particle)"},
+      {"zh": "寒风", "py": "hánfēng", "gl": "cold wind"},
+      {"zh": "变得", "py": "biànde", "gl": "become"},
+      {"zh": "可以", "py": "kěyǐ", "gl": "can"},
+      {"zh": "忍受", "py": "rěnshòu", "gl": "bear"},
+      {"zh": "；"},
+      {"zh": "而", "py": "ér", "gl": "and"},
+      {"zh": "学生们", "py": "xuéshengmen", "gl": "students"},
+      {"zh": "的", "py": "de", "gl": "(possessive particle)"},
+      {"zh": "表现", "py": "biǎoxiàn", "gl": "performance"},
+      {"zh": "也", "py": "yě", "gl": "also"},
+      {"zh": "证明", "py": "zhèngmíng", "gl": "prove"},
+      {"zh": "，"},
+      {"zh": "勤加", "py": "qínjiā", "gl": "diligently"},
+      {"zh": "练习", "py": "liànxí", "gl": "practice"},
+      {"zh": "总", "py": "zǒng", "gl": "always"},
+      {"zh": "有", "py": "yǒu", "gl": "have"},
+      {"zh": "回报", "py": "huíbào", "gl": "payoff"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s077",
+     "zh": "如果你是老师，不妨从现在就开始录下自己的课，因为这正是打造“数字分身老师”的第一步。",
+     "en": "If you're a teacher, you might as well start recording your own classes right now, because this is exactly the first step to creating a \"digital twin teacher.\"",
+     "segments": [
+      {"zh": "如果", "py": "rúguǒ", "gl": "if"},
+      {"zh": "你", "py": "nǐ", "gl": "you"},
+      {"zh": "是", "py": "shì", "gl": "are"},
+      {"zh": "老师", "py": "lǎoshī", "gl": "teacher"},
+      {"zh": "，"},
+      {"zh": "不妨", "py": "bùfáng", "gl": "might as well"},
+      {"zh": "从", "py": "cóng", "gl": "from"},
+      {"zh": "现在", "py": "xiànzài", "gl": "now"},
+      {"zh": "就", "py": "jiù", "gl": "right (emphasis)"},
+      {"zh": "开始", "py": "kāishǐ", "gl": "start"},
+      {"zh": "录下", "py": "lùxià", "gl": "record"},
+      {"zh": "自己", "py": "zìjǐ", "gl": "one's own"},
+      {"zh": "的", "py": "de", "gl": "(possessive particle)"},
+      {"zh": "课", "py": "kè", "gl": "classes"},
+      {"zh": "，"},
+      {"zh": "因为", "py": "yīnwèi", "gl": "because"},
+      {"zh": "这", "py": "zhè", "gl": "this"},
+      {"zh": "正是", "py": "zhèngshì", "gl": "is exactly"},
+      {"zh": "打造", "py": "dǎzào", "gl": "create"},
+      {"zh": "“"},
+      {"zh": "数字", "py": "shùzì", "gl": "digital"},
+      {"zh": "分身", "py": "fēnshēn", "gl": "double; avatar"},
+      {"zh": "老师", "py": "lǎoshī", "gl": "teacher"},
+      {"zh": "”"},
+      {"zh": "的", "py": "de", "gl": "(attributive particle)"},
+      {"zh": "第一步", "py": "dìyībù", "gl": "first step"},
+      {"zh": "。"}
+     ]
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {"zh": "滴水不漏", "py": "dī shuǐ bú lòu", "en": "watertight; leaving no gaps (here, hedging on every side)"},
+  {"zh": "模棱两可", "py": "mó léng liǎng kě", "en": "ambiguous; non-committal"},
+  {"zh": "寒潮", "py": "hán cháo", "en": "cold wave"},
+  {"zh": "风寒效应", "py": "fēng hán xiàoyìng", "en": "wind chill"},
+  {"zh": "不用想", "py": "bú yòng xiǎng", "en": "no-brainer; an obvious choice"},
+  {"zh": "严加整治", "py": "yán jiā zhěngzhì", "en": "to crack down on strictly"},
+  {"zh": "骤降", "py": "zhòu jiàng", "en": "to drop sharply"},
+  {"zh": "点赞", "py": "diǎn zàn", "en": "to give a thumbs-up; to praise"},
+  {"zh": "被坑", "py": "bèi kēng", "en": "to be ripped off or tricked"},
+  {"zh": "封禁", "py": "fēngjìn", "en": "to ban or suspend (an account)"}
+ ]
+}
