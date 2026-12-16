@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-15T19:21",
+ "updated": "2026-12-16T17:38",
  "episodes": [
+  {
+   "id": "ssab-2026-12-16",
+   "date": "2026-12-16",
+   "title": "Oral Exams Done Amid Drilling as Stocks Tumble",
+   "titleZh": "电钻声中考完口语，股市大跌",
+   "description": "Recording over the noise of elevator renovation drills, Steven wraps up his students' oral exams and talks about the gaokao, student motivation, tricky exam questions, a coming meeting with administration, and using DeepSeek for feedback in class. He also covers the market sell-off and explains Canadian tax-loss selling and the 30-day wash-sale rule.",
+   "duration": 473,
+   "chars": 1500,
+   "hasAudio": true
+  },
   {
    "id": "ssab-2026-12-15",
    "date": "2026-12-15",
