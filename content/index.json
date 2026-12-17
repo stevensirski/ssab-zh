@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-16T17:38",
+ "updated": "2026-12-17T16:26",
  "episodes": [
+  {
+   "id": "ssab-2026-12-17",
+   "date": "2026-12-17",
+   "title": "Cutting Back Amid the Drilling",
+   "titleZh": "钻孔声中的减法人生",
+   "description": "Steven talks about renovation noise taking over his recordings, cutting back on the gym and supplements, and the Harbin slaughterhouse scandal. He also covers new plans for his language blog, including an ebook, a Chinese course, and a \"Teacher Steven\" MCP server, and says AI has made making music fun again.",
+   "duration": null,
+   "chars": 1492,
+   "hasAudio": false
+  },
   {
    "id": "ssab-2026-12-16",
    "date": "2026-12-16",
