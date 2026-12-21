@@ -1,0 +1,1827 @@
+{
+ "id": "ssab-2026-12-21",
+ "date": "2026-12-21",
+ "title": "Solstice Borscht and the AI Rice Bowl",
+ "titleZh": "冬至罗宋汤与AI饭碗",
+ "description": "On the winter solstice in Beijing, Steven talks about Ukrainian Christmas dishes and a buy-one-get-one burger deal, a cringe-worthy Guangzhou coat-hanger story, and university-approved access to Google and other foreign sites in China. He also recaps a dinner with former colleagues who worry AI will replace English test-prep teachers, and argues that so far AI has given him more work, not more freedom.",
+ "duration": null,
+ "audio": null,
+ "paragraphs": [
+  {
+   "id": "p1",
+   "type": "heading",
+   "sentences": [
+    {
+     "id": "s001",
+     "zh": "内容速览",
+     "en": "Quick Overview",
+     "segments": [
+      {"zh": "内容", "py": "nèiróng", "gl": "content"},
+      {"zh": "速览", "py": "sùlǎn", "gl": "quick overview"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s002",
+     "zh": "今天的节目里，史蒂文聊了聊北京一年中白天最短的这一天，还有他的晚餐菜单：罗宋汤和库蒂亚，或者蓝蛙“买一送一”的汉堡。",
+     "en": "In today's episode, Steven talks about the shortest day of the year in Beijing, and his dinner menu: borscht and kutia, or Blue Frog's \"buy one, get one free\" burgers.",
+     "segments": [
+      {"zh": "今天", "py": "jīntiān", "gl": "today"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "节目", "py": "jiémù", "gl": "show; episode"},
+      {"zh": "里", "py": "li", "gl": "in"},
+      {"zh": "，"},
+      {"zh": "史蒂文", "py": "Shǐdìwén", "gl": "Steven"},
+      {"zh": "聊了聊", "py": "liáoleliáo", "gl": "chatted a bit"},
+      {"zh": "北京", "py": "Běijīng", "gl": "Beijing"},
+      {"zh": "一年", "py": "yì nián", "gl": "a year"},
+      {"zh": "中", "py": "zhōng", "gl": "in; within"},
+      {"zh": "白天", "py": "báitiān", "gl": "daytime"},
+      {"zh": "最", "py": "zuì", "gl": "most"},
+      {"zh": "短", "py": "duǎn", "gl": "short"},
+      {"zh": "的", "py": "de", "gl": "(attributive)"},
+      {"zh": "这", "py": "zhè", "gl": "this"},
+      {"zh": "一天", "py": "yì tiān", "gl": "one day"},
+      {"zh": "，"},
+      {"zh": "还有", "py": "háiyǒu", "gl": "and also"},
+      {"zh": "他", "py": "tā", "gl": "his"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "晚餐", "py": "wǎncān", "gl": "dinner"},
+      {"zh": "菜单", "py": "càidān", "gl": "menu"},
+      {"zh": "："},
+      {"zh": "罗宋汤", "py": "luósòngtāng", "gl": "borscht"},
+      {"zh": "和", "py": "hé", "gl": "and"},
+      {"zh": "库蒂亚", "py": "kùdìyà", "gl": "kutia"},
+      {"zh": "，"},
+      {"zh": "或者", "py": "huòzhě", "gl": "or"},
+      {"zh": "蓝蛙", "py": "Lánwā", "gl": "Blue Frog"},
+      {"zh": "“"},
+      {"zh": "买一送一", "py": "mǎiyīsòngyī", "gl": "buy one get one free"},
+      {"zh": "”"},
+      {"zh": "的", "py": "de", "gl": "(attributive)"},
+      {"zh": "汉堡", "py": "hànbǎo", "gl": "burger"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s003",
+     "zh": "接着是广州一则让人尴尬的衣架新闻，以及谷歌、Gmail、维基百科和 GitHub 将通过高校认可的网络回到中国的消息。",
+     "en": "Next comes an embarrassing clothes-hanger news story from Guangzhou, and news that Google, Gmail, Wikipedia and GitHub will return to China through university-approved networks.",
+     "segments": [
+      {"zh": "接着", "py": "jiēzhe", "gl": "next"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "广州", "py": "Guǎngzhōu", "gl": "Guangzhou"},
+      {"zh": "一", "py": "yì", "gl": "one"},
+      {"zh": "则", "py": "zé", "gl": "(measure word: news item)"},
+      {"zh": "让", "py": "ràng", "gl": "make"},
+      {"zh": "人", "py": "rén", "gl": "people"},
+      {"zh": "尴尬", "py": "gāngà", "gl": "embarrassed"},
+      {"zh": "的", "py": "de", "gl": "(attributive)"},
+      {"zh": "衣架", "py": "yījià", "gl": "clothes hanger"},
+      {"zh": "新闻", "py": "xīnwén", "gl": "news"},
+      {"zh": "，"},
+      {"zh": "以及", "py": "yǐjí", "gl": "as well as"},
+      {"zh": "谷歌", "py": "Gǔgē", "gl": "Google"},
+      {"zh": "、"},
+      {"zh": "Gmail"},
+      {"zh": "、"},
+      {"zh": "维基百科", "py": "Wéijībǎikē", "gl": "Wikipedia"},
+      {"zh": "和", "py": "hé", "gl": "and"},
+      {"zh": " "},
+      {"zh": "GitHub"},
+      {"zh": " "},
+      {"zh": "将", "py": "jiāng", "gl": "will"},
+      {"zh": "通过", "py": "tōngguò", "gl": "through; via"},
+      {"zh": "高校", "py": "gāoxiào", "gl": "universities"},
+      {"zh": "认可", "py": "rènkě", "gl": "approved"},
+      {"zh": "的", "py": "de", "gl": "(attributive)"},
+      {"zh": "网络", "py": "wǎngluò", "gl": "network"},
+      {"zh": "回到", "py": "huídào", "gl": "return to"},
+      {"zh": "中国", "py": "Zhōngguó", "gl": "China"},
+      {"zh": "的", "py": "de", "gl": "(attributive)"},
+      {"zh": "消息", "py": "xiāoxi", "gl": "news"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s004",
+     "zh": "最后，他讲了和前同事的一顿晚饭：大家担心 AI 会抢走英语培训的饭碗。",
+     "en": "Finally, he talks about a dinner with former colleagues: everyone is worried AI will take away English teaching jobs.",
+     "segments": [
+      {"zh": "最后", "py": "zuìhòu", "gl": "finally"},
+      {"zh": "，"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "讲", "py": "jiǎng", "gl": "talk about"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "和", "py": "hé", "gl": "with"},
+      {"zh": "前", "py": "qián", "gl": "former"},
+      {"zh": "同事", "py": "tóngshì", "gl": "colleagues"},
+      {"zh": "的", "py": "de", "gl": "(attributive)"},
+      {"zh": "一顿", "py": "yí dùn", "gl": "a (meal)"},
+      {"zh": "晚饭", "py": "wǎnfàn", "gl": "dinner"},
+      {"zh": "："},
+      {"zh": "大家", "py": "dàjiā", "gl": "everyone"},
+      {"zh": "担心", "py": "dānxīn", "gl": "worry"},
+      {"zh": " "},
+      {"zh": "AI"},
+      {"zh": " "},
+      {"zh": "会", "py": "huì", "gl": "will"},
+      {"zh": "抢走", "py": "qiǎngzǒu", "gl": "snatch away"},
+      {"zh": "英语", "py": "Yīngyǔ", "gl": "English"},
+      {"zh": "培训", "py": "péixùn", "gl": "training; teaching"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "饭碗", "py": "fànwǎn", "gl": "livelihood; job"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s005",
+     "zh": "史蒂文觉得事情没那么简单，AI 给他带来的是更多工作，不是海滩上的椰林飘香。",
+     "en": "Steven thinks it's not that simple: AI has brought him more work, not coconut groves on a beach.",
+     "segments": [
+      {"zh": "史蒂文", "py": "Shǐdìwén", "gl": "Steven"},
+      {"zh": "觉得", "py": "juéde", "gl": "thinks"},
+      {"zh": "事情", "py": "shìqing", "gl": "things; matter"},
+      {"zh": "没", "py": "méi", "gl": "not"},
+      {"zh": "那么", "py": "nàme", "gl": "that; so"},
+      {"zh": "简单", "py": "jiǎndān", "gl": "simple"},
+      {"zh": "，"},
+      {"zh": "AI"},
+      {"zh": " "},
+      {"zh": "给", "py": "gěi", "gl": "to; for"},
+      {"zh": "他", "py": "tā", "gl": "him"},
+      {"zh": "带来", "py": "dàilái", "gl": "bring"},
+      {"zh": "的", "py": "de", "gl": "(nominalizer)"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "更多", "py": "gèngduō", "gl": "more"},
+      {"zh": "工作", "py": "gōngzuò", "gl": "work"},
+      {"zh": "，"},
+      {"zh": "不是", "py": "búshì", "gl": "not"},
+      {"zh": "海滩", "py": "hǎitān", "gl": "beach"},
+      {"zh": "上", "py": "shang", "gl": "on"},
+      {"zh": "的", "py": "de", "gl": "(attributive)"},
+      {"zh": "椰林", "py": "yēlín", "gl": "coconut groves"},
+      {"zh": "飘香", "py": "piāoxiāng", "gl": "wafting fragrance"},
+      {"zh": "。"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "type": "heading",
+   "sentences": [
+    {
+     "id": "s006",
+     "zh": "冬至、积雪和晚饭难题",
+     "en": "Winter Solstice, Snow on the Ground, and the Dinner Dilemma",
+     "segments": [
+      {"zh": "冬至", "py": "dōngzhì", "gl": "winter solstice"},
+      {"zh": "、"},
+      {"zh": "积雪", "py": "jīxuě", "gl": "accumulated snow"},
+      {"zh": "和", "py": "hé", "gl": "and"},
+      {"zh": "晚饭", "py": "wǎnfàn", "gl": "dinner"},
+      {"zh": "难题", "py": "nántí", "gl": "dilemma"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s007",
+     "zh": "12月21日，星期一，冬至。",
+     "en": "Monday, December 21st, the winter solstice.",
+     "segments": [
+      {"zh": "12"},
+      {"zh": "月", "py": "yuè", "gl": "month"},
+      {"zh": "21"},
+      {"zh": "日", "py": "rì", "gl": "day (date)"},
+      {"zh": "，"},
+      {"zh": "星期一", "py": "xīngqīyī", "gl": "Monday"},
+      {"zh": "，"},
+      {"zh": "冬至", "py": "dōngzhì", "gl": "winter solstice"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s008",
+     "zh": "史蒂文下午4点04分开始录音，太阳已经快落山了，不过从今天起，白天会一天天变长。",
+     "en": "Steven started recording at 4:04 p.m., and the sun was already about to set, but from today on, the days will get longer and longer.",
+     "segments": [
+      {"zh": "史蒂文", "py": "Shǐdìwén", "gl": "Steven"},
+      {"zh": "下午", "py": "xiàwǔ", "gl": "afternoon"},
+      {"zh": "4"},
+      {"zh": "点", "py": "diǎn", "gl": "o'clock"},
+      {"zh": "04"},
+      {"zh": "分", "py": "fēn", "gl": "minute"},
+      {"zh": "开始", "py": "kāishǐ", "gl": "start"},
+      {"zh": "录音", "py": "lùyīn", "gl": "record audio"},
+      {"zh": "，"},
+      {"zh": "太阳", "py": "tàiyáng", "gl": "sun"},
+      {"zh": "已经", "py": "yǐjīng", "gl": "already"},
+      {"zh": "快", "py": "kuài", "gl": "about to"},
+      {"zh": "落山", "py": "luòshān", "gl": "set (sun)"},
+      {"zh": "了", "py": "le", "gl": "(change of state)"},
+      {"zh": "，"},
+      {"zh": "不过", "py": "búguò", "gl": "but"},
+      {"zh": "从", "py": "cóng", "gl": "from"},
+      {"zh": "今天", "py": "jīntiān", "gl": "today"},
+      {"zh": "起", "py": "qǐ", "gl": "on (starting)"},
+      {"zh": "，"},
+      {"zh": "白天", "py": "báitiān", "gl": "daytime"},
+      {"zh": "会", "py": "huì", "gl": "will"},
+      {"zh": "一天天", "py": "yìtiāntiān", "gl": "day by day"},
+      {"zh": "变", "py": "biàn", "gl": "become"},
+      {"zh": "长", "py": "cháng", "gl": "long"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s009",
+     "zh": "地上有积雪，离圣诞节还有四天，他和女朋友圣诞当天都要上班。",
+     "en": "There's snow on the ground, Christmas is four days away, and he and his girlfriend both have to work on Christmas Day.",
+     "segments": [
+      {"zh": "地上", "py": "dìshang", "gl": "on the ground"},
+      {"zh": "有", "py": "yǒu", "gl": "there is"},
+      {"zh": "积雪", "py": "jīxuě", "gl": "snow (accumulated)"},
+      {"zh": "，"},
+      {"zh": "离", "py": "lí", "gl": "until (away from)"},
+      {"zh": "圣诞节", "py": "Shèngdànjié", "gl": "Christmas"},
+      {"zh": "还有", "py": "háiyǒu", "gl": "still have"},
+      {"zh": "四", "py": "sì", "gl": "four"},
+      {"zh": "天", "py": "tiān", "gl": "days"},
+      {"zh": "，"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "和", "py": "hé", "gl": "and"},
+      {"zh": "女朋友", "py": "nǚpéngyou", "gl": "girlfriend"},
+      {"zh": "圣诞", "py": "Shèngdàn", "gl": "Christmas"},
+      {"zh": "当天", "py": "dàngtiān", "gl": "that very day"},
+      {"zh": "都", "py": "dōu", "gl": "both"},
+      {"zh": "要", "py": "yào", "gl": "have to"},
+      {"zh": "上班", "py": "shàngbān", "gl": "go to work"},
+      {"zh": "。"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s010",
+     "zh": "上午11点半，女朋友就问他：“亲爱的，晚上吃什么？”",
+     "en": "At 11:30 in the morning, his girlfriend was already asking him, \"Honey, what are we having for dinner?\"",
+     "segments": [
+      {"zh": "上午", "py": "shàngwǔ", "gl": "morning"},
+      {"zh": "11"},
+      {"zh": "点", "py": "diǎn", "gl": "o'clock"},
+      {"zh": "半", "py": "bàn", "gl": "half"},
+      {"zh": "，"},
+      {"zh": "女朋友", "py": "nǚpéngyou", "gl": "girlfriend"},
+      {"zh": "就", "py": "jiù", "gl": "already"},
+      {"zh": "问", "py": "wèn", "gl": "ask"},
+      {"zh": "他", "py": "tā", "gl": "him"},
+      {"zh": "："},
+      {"zh": "“"},
+      {"zh": "亲爱的", "py": "qīn'àide", "gl": "honey, dear"},
+      {"zh": "，"},
+      {"zh": "晚上", "py": "wǎnshang", "gl": "evening"},
+      {"zh": "吃", "py": "chī", "gl": "eat"},
+      {"zh": "什么", "py": "shénme", "gl": "what"},
+      {"zh": "？"},
+      {"zh": "”"}
+     ]
+    },
+    {
+     "id": "s011",
+     "zh": "史蒂文觉得未免太早了。",
+     "en": "Steven thought that was a bit too early.",
+     "segments": [
+      {"zh": "史蒂文", "py": "Shǐdìwén", "gl": "Steven"},
+      {"zh": "觉得", "py": "juéde", "gl": "think, feel"},
+      {"zh": "未免", "py": "wèimiǎn", "gl": "rather, a bit"},
+      {"zh": "太", "py": "tài", "gl": "too"},
+      {"zh": "早", "py": "zǎo", "gl": "early"},
+      {"zh": "了", "py": "le", "gl": "(emphasis)"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s012",
+     "zh": "他不爱做饭，更不爱收拾，思维“十足是个单身汉”。",
+     "en": "He doesn't like cooking, and likes cleaning up even less; his mindset is \"a total bachelor's.\"",
+     "segments": [
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "不", "py": "bú", "gl": "not"},
+      {"zh": "爱", "py": "ài", "gl": "like, love"},
+      {"zh": "做饭", "py": "zuòfàn", "gl": "cook"},
+      {"zh": "，"},
+      {"zh": "更", "py": "gèng", "gl": "even more"},
+      {"zh": "不", "py": "bú", "gl": "not"},
+      {"zh": "爱", "py": "ài", "gl": "like"},
+      {"zh": "收拾", "py": "shōushi", "gl": "tidy up"},
+      {"zh": "，"},
+      {"zh": "思维", "py": "sīwéi", "gl": "way of thinking"},
+      {"zh": "“"},
+      {"zh": "十足", "py": "shízú", "gl": "total, through and through"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "个", "py": "ge", "gl": "a (measure word)"},
+      {"zh": "单身汉", "py": "dānshēnhàn", "gl": "bachelor"},
+      {"zh": "”"},
+      {"zh": "。"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p6",
+   "type": "heading",
+   "sentences": [
+    {
+     "id": "s013",
+     "zh": "罗宋汤、库蒂亚和中国的乌克兰人",
+     "en": "Borscht, Kutia and Ukrainians in China",
+     "segments": [
+      {"zh": "罗宋汤", "py": "luósòngtāng", "gl": "borscht"},
+      {"zh": "、"},
+      {"zh": "库蒂亚", "py": "kùdìyà", "gl": "kutia"},
+      {"zh": "和", "py": "hé", "gl": "and"},
+      {"zh": "中国", "py": "Zhōngguó", "gl": "China"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "乌克兰人", "py": "Wūkèlánrén", "gl": "Ukrainians"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s014",
+     "zh": "每年十二月，史蒂文都要琢磨：自己的乌克兰裔加拿大人身份，到底能带多少去中国。",
+     "en": "Every December, Steven has to think about how much of his Ukrainian-Canadian identity he can actually bring to China.",
+     "segments": [
+      {"zh": "每年", "py": "měi nián", "gl": "every year"},
+      {"zh": "十二月", "py": "shí'èryuè", "gl": "December"},
+      {"zh": "，"},
+      {"zh": "史蒂文", "py": "Shǐdìwén", "gl": "Steven"},
+      {"zh": "都", "py": "dōu", "gl": "always"},
+      {"zh": "要", "py": "yào", "gl": "has to"},
+      {"zh": "琢磨", "py": "zuómo", "gl": "ponder"},
+      {"zh": "："},
+      {"zh": "自己", "py": "zìjǐ", "gl": "his own"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "乌克兰裔", "py": "Wūkèlányì", "gl": "Ukrainian-descended"},
+      {"zh": "加拿大人", "py": "Jiānádàrén", "gl": "Canadian"},
+      {"zh": "身份", "py": "shēnfèn", "gl": "identity"},
+      {"zh": "，"},
+      {"zh": "到底", "py": "dàodǐ", "gl": "actually"},
+      {"zh": "能", "py": "néng", "gl": "can"},
+      {"zh": "带", "py": "dài", "gl": "bring"},
+      {"zh": "多少", "py": "duōshao", "gl": "how much"},
+      {"zh": "去", "py": "qù", "gl": "to"},
+      {"zh": "中国", "py": "Zhōngguó", "gl": "China"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s015",
+     "zh": "于是他给女朋友出了道题：做罗宋汤，或者库蒂亚。",
+     "en": "So he gave his girlfriend a challenge: make borscht or kutia.",
+     "segments": [
+      {"zh": "于是", "py": "yúshì", "gl": "so"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "给", "py": "gěi", "gl": "to"},
+      {"zh": "女朋友", "py": "nǚpéngyou", "gl": "girlfriend"},
+      {"zh": "出", "py": "chū", "gl": "set"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "道", "py": "dào", "gl": "(measure word)"},
+      {"zh": "题", "py": "tí", "gl": "challenge"},
+      {"zh": "："},
+      {"zh": "做", "py": "zuò", "gl": "make"},
+      {"zh": "罗宋汤", "py": "luósòngtāng", "gl": "borscht"},
+      {"zh": "，"},
+      {"zh": "或者", "py": "huòzhě", "gl": "or"},
+      {"zh": "库蒂亚", "py": "kùdìyà", "gl": "kutia"},
+      {"zh": "。"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p8",
+   "type": "item",
+   "sentences": [
+    {
+     "id": "s016",
+     "zh": "罗宋汤是甜菜汤，波兰、俄罗斯、乌克兰和摩尔多瓦各有各的做法。",
+     "en": "Borscht is a beet soup, and Poland, Russia, Ukraine and Moldova each have their own way of making it.",
+     "segments": [
+      {"zh": "罗宋汤", "py": "luósòngtāng", "gl": "borscht"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "甜菜汤", "py": "tiáncàitāng", "gl": "beet soup"},
+      {"zh": "，"},
+      {"zh": "波兰", "py": "Bōlán", "gl": "Poland"},
+      {"zh": "、"},
+      {"zh": "俄罗斯", "py": "Éluósī", "gl": "Russia"},
+      {"zh": "、"},
+      {"zh": "乌克兰", "py": "Wūkèlán", "gl": "Ukraine"},
+      {"zh": "和", "py": "hé", "gl": "and"},
+      {"zh": "摩尔多瓦", "py": "Mó'ěrduōwǎ", "gl": "Moldova"},
+      {"zh": "各", "py": "gè", "gl": "each"},
+      {"zh": "有", "py": "yǒu", "gl": "has"},
+      {"zh": "各", "py": "gè", "gl": "its own"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "做法", "py": "zuòfǎ", "gl": "way of making"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s017",
+     "zh": "甜菜擦丝弄得到处都是，而且放一晚更好喝。",
+     "en": "Grating the beets makes a mess everywhere, and it tastes better after sitting overnight.",
+     "segments": [
+      {"zh": "甜菜", "py": "tiáncài", "gl": "beets"},
+      {"zh": "擦丝", "py": "cāsī", "gl": "grate into shreds"},
+      {"zh": "弄", "py": "nòng", "gl": "make"},
+      {"zh": "得", "py": "de", "gl": "(result complement)"},
+      {"zh": "到处", "py": "dàochù", "gl": "everywhere"},
+      {"zh": "都", "py": "dōu", "gl": "all"},
+      {"zh": "是", "py": "shì", "gl": "covered"},
+      {"zh": "，"},
+      {"zh": "而且", "py": "érqiě", "gl": "and also"},
+      {"zh": "放", "py": "fàng", "gl": "leave"},
+      {"zh": "一", "py": "yì", "gl": "one"},
+      {"zh": "晚", "py": "wǎn", "gl": "night"},
+      {"zh": "更", "py": "gèng", "gl": "even more"},
+      {"zh": "好喝", "py": "hǎohē", "gl": "tasty (drink)"},
+      {"zh": "。"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p9",
+   "type": "item",
+   "sentences": [
+    {
+     "id": "s018",
+     "zh": "库蒂亚是一种甜麦粒饭，平安夜是第一道菜。",
+     "en": "Kutia is a sweet wheat-berry dish, and it's the first course on Christmas Eve.",
+     "segments": [
+      {"zh": "库蒂亚", "py": "kùdìyà", "gl": "kutia"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "一", "py": "yì", "gl": "a"},
+      {"zh": "种", "py": "zhǒng", "gl": "kind of"},
+      {"zh": "甜", "py": "tián", "gl": "sweet"},
+      {"zh": "麦粒", "py": "màilì", "gl": "wheat berries"},
+      {"zh": "饭", "py": "fàn", "gl": "dish"},
+      {"zh": "，"},
+      {"zh": "平安夜", "py": "Píng'ānyè", "gl": "Christmas Eve"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "第一", "py": "dìyī", "gl": "first"},
+      {"zh": "道", "py": "dào", "gl": "(measure for courses)"},
+      {"zh": "菜", "py": "cài", "gl": "dish"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s019",
+     "zh": "在史蒂文家，大家要舀一勺扔向天花板，粘住多少，就预示来年有多丰收。",
+     "en": "In Steven's family, everyone throws a spoonful at the ceiling, and however much sticks tells how good next year's harvest will be.",
+     "segments": [
+      {"zh": "在", "py": "zài", "gl": "in"},
+      {"zh": "史蒂文", "py": "Shǐdìwén", "gl": "Steven"},
+      {"zh": "家", "py": "jiā", "gl": "family"},
+      {"zh": "，"},
+      {"zh": "大家", "py": "dàjiā", "gl": "everyone"},
+      {"zh": "要", "py": "yào", "gl": "has to"},
+      {"zh": "舀", "py": "yǎo", "gl": "scoop"},
+      {"zh": "一", "py": "yì", "gl": "one"},
+      {"zh": "勺", "py": "sháo", "gl": "spoonful"},
+      {"zh": "扔", "py": "rēng", "gl": "throw"},
+      {"zh": "向", "py": "xiàng", "gl": "toward"},
+      {"zh": "天花板", "py": "tiānhuābǎn", "gl": "ceiling"},
+      {"zh": "，"},
+      {"zh": "粘住", "py": "zhānzhù", "gl": "stick"},
+      {"zh": "多少", "py": "duōshao", "gl": "how much"},
+      {"zh": "，"},
+      {"zh": "就", "py": "jiù", "gl": "then"},
+      {"zh": "预示", "py": "yùshì", "gl": "foretell"},
+      {"zh": "来年", "py": "láinián", "gl": "next year"},
+      {"zh": "有", "py": "yǒu", "gl": "has"},
+      {"zh": "多", "py": "duō", "gl": "how"},
+      {"zh": "丰收", "py": "fēngshōu", "gl": "bountiful harvest"},
+      {"zh": "。"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p10",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s020",
+     "zh": "女朋友在小红书上找到了罗宋汤的做法，库蒂亚却没找着。",
+     "en": "His girlfriend found a borscht recipe on Xiaohongshu, but couldn't find one for kutia.",
+     "segments": [
+      {"zh": "女朋友", "py": "nǚpéngyou", "gl": "girlfriend"},
+      {"zh": "在", "py": "zài", "gl": "on"},
+      {"zh": "小红书", "py": "Xiǎohóngshū", "gl": "Xiaohongshu (RedNote)"},
+      {"zh": "上", "py": "shang", "gl": "on"},
+      {"zh": "找到", "py": "zhǎodào", "gl": "found"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "罗宋汤", "py": "luósòngtāng", "gl": "borscht"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "做法", "py": "zuòfǎ", "gl": "recipe"},
+      {"zh": "，"},
+      {"zh": "库蒂亚", "py": "kùdìyà", "gl": "kutia"},
+      {"zh": "却", "py": "què", "gl": "but"},
+      {"zh": "没", "py": "méi", "gl": "didn't"},
+      {"zh": "找着", "py": "zhǎozháo", "gl": "find"},
+      {"zh": "。"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p11",
+   "type": "heading",
+   "sentences": [
+    {
+     "id": "s021",
+     "zh": "没有罂粟籽，蓝蛙获胜",
+     "en": "Without poppy seeds, Blue Frog wins",
+     "segments": [
+      {"zh": "没有", "py": "méiyǒu", "gl": "without"},
+      {"zh": "罂粟籽", "py": "yīngsùzǐ", "gl": "poppy seeds"},
+      {"zh": "，"},
+      {"zh": "蓝蛙", "py": "Lán Wā", "gl": "Blue Frog"},
+      {"zh": "获胜", "py": "huòshèng", "gl": "wins"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p12",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s022",
+     "zh": "可是有个麻烦：罂粟籽在中国是禁品，而它象征生长与重生。",
+     "en": "But there's a problem: poppy seeds are banned in China, yet they symbolize growth and rebirth.",
+     "segments": [
+      {"zh": "可是", "py": "kěshì", "gl": "but"},
+      {"zh": "有", "py": "yǒu", "gl": "there is"},
+      {"zh": "个", "py": "ge", "gl": "(measure word)"},
+      {"zh": "麻烦", "py": "máfan", "gl": "problem"},
+      {"zh": "："},
+      {"zh": "罂粟籽", "py": "yīngsùzǐ", "gl": "poppy seeds"},
+      {"zh": "在", "py": "zài", "gl": "in"},
+      {"zh": "中国", "py": "Zhōngguó", "gl": "China"},
+      {"zh": "是", "py": "shì", "gl": "are"},
+      {"zh": "禁品", "py": "jìnpǐn", "gl": "banned item"},
+      {"zh": "，"},
+      {"zh": "而", "py": "ér", "gl": "yet"},
+      {"zh": "它", "py": "tā", "gl": "it"},
+      {"zh": "象征", "py": "xiàngzhēng", "gl": "symbolizes"},
+      {"zh": "生长", "py": "shēngzhǎng", "gl": "growth"},
+      {"zh": "与", "py": "yǔ", "gl": "and"},
+      {"zh": "重生", "py": "chóngshēng", "gl": "rebirth"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s023",
+     "zh": "没有罂粟籽的库蒂亚，是葬礼上吃的版本。",
+     "en": "Kutia without poppy seeds is the version eaten at funerals.",
+     "segments": [
+      {"zh": "没有", "py": "méiyǒu", "gl": "without"},
+      {"zh": "罂粟籽", "py": "yīngsùzǐ", "gl": "poppy seeds"},
+      {"zh": "的", "py": "de", "gl": "(attributive particle)"},
+      {"zh": "库蒂亚", "py": "Kùdìyà", "gl": "kutia"},
+      {"zh": "，"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "葬礼", "py": "zànglǐ", "gl": "funeral"},
+      {"zh": "上", "py": "shang", "gl": "at"},
+      {"zh": "吃", "py": "chī", "gl": "eat"},
+      {"zh": "的", "py": "de", "gl": "(attributive particle)"},
+      {"zh": "版本", "py": "bǎnběn", "gl": "version"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s024",
+     "zh": "女朋友的反应是：“哦，就是你做的那个麦子粥？”",
+     "en": "His girlfriend's reaction was: \"Oh, you mean that wheat porridge you made?\"",
+     "segments": [
+      {"zh": "女朋友", "py": "nǚpéngyou", "gl": "girlfriend"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "反应", "py": "fǎnyìng", "gl": "reaction"},
+      {"zh": "是", "py": "shì", "gl": "was"},
+      {"zh": "："},
+      {"zh": "“"},
+      {"zh": "哦", "py": "ò", "gl": "oh"},
+      {"zh": "，"},
+      {"zh": "就是", "py": "jiùshì", "gl": "you mean"},
+      {"zh": "你", "py": "nǐ", "gl": "you"},
+      {"zh": "做", "py": "zuò", "gl": "made"},
+      {"zh": "的", "py": "de", "gl": "(attributive particle)"},
+      {"zh": "那个", "py": "nàge", "gl": "that"},
+      {"zh": "麦子", "py": "màizi", "gl": "wheat"},
+      {"zh": "粥", "py": "zhōu", "gl": "porridge"},
+      {"zh": "？"},
+      {"zh": "”"}
+     ]
+    },
+    {
+     "id": "s025",
+     "zh": "基本没错。",
+     "en": "Pretty much right.",
+     "segments": [
+      {"zh": "基本", "py": "jīběn", "gl": "basically"},
+      {"zh": "没错", "py": "méicuò", "gl": "correct"},
+      {"zh": "。"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p13",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s026",
+     "zh": "结果两人都没动手。",
+     "en": "In the end, neither of them made it.",
+     "segments": [
+      {"zh": "结果", "py": "jiéguǒ", "gl": "in the end"},
+      {"zh": "两", "py": "liǎng", "gl": "two"},
+      {"zh": "人", "py": "rén", "gl": "people"},
+      {"zh": "都", "py": "dōu", "gl": "both"},
+      {"zh": "没", "py": "méi", "gl": "did not"},
+      {"zh": "动手", "py": "dòngshǒu", "gl": "get to work"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s027",
+     "zh": "蓝蛙的双层汉堡下午4点到8点买一送一，剩下的还够再吃一天半，实在划算。",
+     "en": "Blue Frog's double burgers are buy-one-get-one-free from 4 to 8 p.m., and the leftovers last another day and a half: a real bargain.",
+     "segments": [
+      {"zh": "蓝蛙", "py": "Lán Wā", "gl": "Blue Frog"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "双层", "py": "shuāngcéng", "gl": "double-layer"},
+      {"zh": "汉堡", "py": "hànbǎo", "gl": "burger"},
+      {"zh": "下午", "py": "xiàwǔ", "gl": "p.m."},
+      {"zh": "4"},
+      {"zh": "点", "py": "diǎn", "gl": "o'clock"},
+      {"zh": "到", "py": "dào", "gl": "to"},
+      {"zh": "8"},
+      {"zh": "点", "py": "diǎn", "gl": "o'clock"},
+      {"zh": "买一送一", "py": "mǎiyīsòngyī", "gl": "buy one get one"},
+      {"zh": "，"},
+      {"zh": "剩下", "py": "shèngxià", "gl": "left over"},
+      {"zh": "的", "py": "de", "gl": "(nominalizer)"},
+      {"zh": "还", "py": "hái", "gl": "still"},
+      {"zh": "够", "py": "gòu", "gl": "enough"},
+      {"zh": "再", "py": "zài", "gl": "again"},
+      {"zh": "吃", "py": "chī", "gl": "eat"},
+      {"zh": "一天半", "py": "yìtiānbàn", "gl": "a day and a half"},
+      {"zh": "，"},
+      {"zh": "实在", "py": "shízài", "gl": "truly"},
+      {"zh": "划算", "py": "huásuàn", "gl": "good value"},
+      {"zh": "。"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p14",
+   "type": "heading",
+   "sentences": [
+    {
+     "id": "s028",
+     "zh": "广州的衣架故事",
+     "en": "The Coat Hanger Story from Guangzhou",
+     "segments": [
+      {"zh": "广州", "py": "Guǎngzhōu", "gl": "Guangzhou"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "衣架", "py": "yījià", "gl": "coat hanger"},
+      {"zh": "故事", "py": "gùshi", "gl": "story"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p15",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s029",
+     "zh": "一本面向外国人的英文杂志刊登了一则新闻，让史蒂文忍不住想问：“……你在开玩笑吧？”",
+     "en": "An English-language magazine for foreigners ran a news story that made Steven want to ask, \"...Are you kidding me?\"",
+     "segments": [
+      {"zh": "一", "py": "yì", "gl": "one"},
+      {"zh": "本", "py": "běn", "gl": "(measure word, books)"},
+      {"zh": "面向", "py": "miànxiàng", "gl": "aimed at"},
+      {"zh": "外国人", "py": "wàiguórén", "gl": "foreigners"},
+      {"zh": "的", "py": "de", "gl": "(attributive)"},
+      {"zh": "英文", "py": "Yīngwén", "gl": "English"},
+      {"zh": "杂志", "py": "zázhì", "gl": "magazine"},
+      {"zh": "刊登", "py": "kāndēng", "gl": "published"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "一", "py": "yì", "gl": "one"},
+      {"zh": "则", "py": "zé", "gl": "(measure word, news)"},
+      {"zh": "新闻", "py": "xīnwén", "gl": "news story"},
+      {"zh": "，"},
+      {"zh": "让", "py": "ràng", "gl": "made"},
+      {"zh": "史蒂文", "py": "Shǐdìwén", "gl": "Steven"},
+      {"zh": "忍不住", "py": "rěnbuzhù", "gl": "couldn't help"},
+      {"zh": "想", "py": "xiǎng", "gl": "want to"},
+      {"zh": "问", "py": "wèn", "gl": "ask"},
+      {"zh": "："},
+      {"zh": "“"},
+      {"zh": "……"},
+      {"zh": "你", "py": "nǐ", "gl": "you"},
+      {"zh": "在", "py": "zài", "gl": "(ongoing action)"},
+      {"zh": "开玩笑", "py": "kāi wánxiào", "gl": "joke"},
+      {"zh": "吧", "py": "ba", "gl": "(supposition)"},
+      {"zh": "？"},
+      {"zh": "”"}
+     ]
+    },
+    {
+     "id": "s030",
+     "zh": "广州一名三十多岁的男子“探索自我”时，瓶子卡住了。",
+     "en": "A man in his thirties in Guangzhou got a bottle stuck while \"exploring himself.\"",
+     "segments": [
+      {"zh": "广州", "py": "Guǎngzhōu", "gl": "Guangzhou"},
+      {"zh": "一", "py": "yì", "gl": "one"},
+      {"zh": "名", "py": "míng", "gl": "(measure word, people)"},
+      {"zh": "三十", "py": "sānshí", "gl": "thirty"},
+      {"zh": "多", "py": "duō", "gl": "more than"},
+      {"zh": "岁", "py": "suì", "gl": "years old"},
+      {"zh": "的", "py": "de", "gl": "(attributive)"},
+      {"zh": "男子", "py": "nánzǐ", "gl": "man"},
+      {"zh": "“"},
+      {"zh": "探索", "py": "tànsuǒ", "gl": "explore"},
+      {"zh": "自我", "py": "zìwǒ", "gl": "oneself"},
+      {"zh": "”"},
+      {"zh": "时", "py": "shí", "gl": "while"},
+      {"zh": "，"},
+      {"zh": "瓶子", "py": "píngzi", "gl": "bottle"},
+      {"zh": "卡住", "py": "qiǎzhù", "gl": "got stuck"},
+      {"zh": "了", "py": "le", "gl": "(change of state)"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s031",
+     "zh": "他用衣架去掏，结果越弄越糟，拖了两天才去医院。",
+     "en": "He tried to fish it out with a coat hanger, but only made things worse, and waited two days before going to the hospital.",
+     "segments": [
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "用", "py": "yòng", "gl": "use"},
+      {"zh": "衣架", "py": "yījià", "gl": "coat hanger"},
+      {"zh": "去", "py": "qù", "gl": "to (purpose)"},
+      {"zh": "掏", "py": "tāo", "gl": "dig out"},
+      {"zh": "，"},
+      {"zh": "结果", "py": "jiéguǒ", "gl": "as a result"},
+      {"zh": "越", "py": "yuè", "gl": "the more"},
+      {"zh": "弄", "py": "nòng", "gl": "messed with it"},
+      {"zh": "越", "py": "yuè", "gl": "the more"},
+      {"zh": "糟", "py": "zāo", "gl": "worse"},
+      {"zh": "，"},
+      {"zh": "拖", "py": "tuō", "gl": "delayed"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "两天", "py": "liǎng tiān", "gl": "two days"},
+      {"zh": "才", "py": "cái", "gl": "only then"},
+      {"zh": "去", "py": "qù", "gl": "go to"},
+      {"zh": "医院", "py": "yīyuàn", "gl": "hospital"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s032",
+     "zh": "人没事，就是面子丢尽。",
+     "en": "He was fine physically, but his dignity was completely gone.",
+     "segments": [
+      {"zh": "人", "py": "rén", "gl": "he (the person)"},
+      {"zh": "没事", "py": "méishì", "gl": "is fine"},
+      {"zh": "，"},
+      {"zh": "就是", "py": "jiùshì", "gl": "it's just that"},
+      {"zh": "面子", "py": "miànzi", "gl": "face, dignity"},
+      {"zh": "丢尽", "py": "diūjìn", "gl": "completely lost"},
+      {"zh": "。"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p16",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s033",
+     "zh": "史蒂文把新闻发给了老家一位多年好友。",
+     "en": "Steven sent the story to a longtime friend back home.",
+     "segments": [
+      {"zh": "史蒂文", "py": "Shǐdìwén", "gl": "Steven"},
+      {"zh": "把", "py": "bǎ", "gl": "(object marker)"},
+      {"zh": "新闻", "py": "xīnwén", "gl": "news story"},
+      {"zh": "发给", "py": "fāgěi", "gl": "send to"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "老家", "py": "lǎojiā", "gl": "hometown"},
+      {"zh": "一", "py": "yí", "gl": "one"},
+      {"zh": "位", "py": "wèi", "gl": "(polite measure word)"},
+      {"zh": "多年", "py": "duōnián", "gl": "many years"},
+      {"zh": "好友", "py": "hǎoyǒu", "gl": "good friend"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s034",
+     "zh": "那位朋友曾为他以前的摇滚乐队写过一首歌，叫《衣架》，歌词是：“衣架，衣架，你还能干嘛？”",
+     "en": "That friend had once written a song called \"Coat Hanger\" for his old rock band, with the lyrics: \"Coat hanger, coat hanger, what else can you do?\"",
+     "segments": [
+      {"zh": "那", "py": "nà", "gl": "that"},
+      {"zh": "位", "py": "wèi", "gl": "(polite measure word)"},
+      {"zh": "朋友", "py": "péngyou", "gl": "friend"},
+      {"zh": "曾", "py": "céng", "gl": "once"},
+      {"zh": "为", "py": "wèi", "gl": "for"},
+      {"zh": "他", "py": "tā", "gl": "his"},
+      {"zh": "以前", "py": "yǐqián", "gl": "former"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "摇滚", "py": "yáogǔn", "gl": "rock"},
+      {"zh": "乐队", "py": "yuèduì", "gl": "band"},
+      {"zh": "写", "py": "xiě", "gl": "write"},
+      {"zh": "过", "py": "guo", "gl": "(past experience)"},
+      {"zh": "一", "py": "yì", "gl": "one"},
+      {"zh": "首", "py": "shǒu", "gl": "(measure word, songs)"},
+      {"zh": "歌", "py": "gē", "gl": "song"},
+      {"zh": "，"},
+      {"zh": "叫", "py": "jiào", "gl": "called"},
+      {"zh": "《"},
+      {"zh": "衣架", "py": "yījià", "gl": "Coat Hanger"},
+      {"zh": "》"},
+      {"zh": "，"},
+      {"zh": "歌词", "py": "gēcí", "gl": "lyrics"},
+      {"zh": "是", "py": "shì", "gl": "are"},
+      {"zh": "："},
+      {"zh": "“"},
+      {"zh": "衣架", "py": "yījià", "gl": "coat hanger"},
+      {"zh": "，"},
+      {"zh": "衣架", "py": "yījià", "gl": "coat hanger"},
+      {"zh": "，"},
+      {"zh": "你", "py": "nǐ", "gl": "you"},
+      {"zh": "还", "py": "hái", "gl": "else"},
+      {"zh": "能", "py": "néng", "gl": "can"},
+      {"zh": "干嘛", "py": "gànmá", "gl": "do what"},
+      {"zh": "？"},
+      {"zh": "”"}
+     ]
+    },
+    {
+     "id": "s035",
+     "zh": "答案是：别用它去取身体里的东西。",
+     "en": "The answer: don't use it to remove things from inside your body.",
+     "segments": [
+      {"zh": "答案", "py": "dá'àn", "gl": "answer"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "："},
+      {"zh": "别", "py": "bié", "gl": "don't"},
+      {"zh": "用", "py": "yòng", "gl": "use"},
+      {"zh": "它", "py": "tā", "gl": "it"},
+      {"zh": "去", "py": "qù", "gl": "to (purpose)"},
+      {"zh": "取", "py": "qǔ", "gl": "take out"},
+      {"zh": "身体", "py": "shēntǐ", "gl": "body"},
+      {"zh": "里", "py": "lǐ", "gl": "inside"},
+      {"zh": "的", "py": "de", "gl": "(attributive)"},
+      {"zh": "东西", "py": "dōngxi", "gl": "things"},
+      {"zh": "。"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p17",
+   "type": "heading",
+   "sentences": [
+    {
+     "id": "s036",
+     "zh": "谷歌回来了（算是吧）",
+     "en": "Google is back (sort of)",
+     "segments": [
+      {"zh": "谷歌", "py": "Gǔgē", "gl": "Google"},
+      {"zh": "回来", "py": "huílai", "gl": "come back"},
+      {"zh": "了", "py": "le", "gl": "(change of state)"},
+      {"zh": "（"},
+      {"zh": "算是", "py": "suànshì", "gl": "can be considered"},
+      {"zh": "吧", "py": "ba", "gl": "(softening particle)"},
+      {"zh": "）"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p18",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s037",
+     "zh": "也许正因如此，谷歌要回来了。",
+     "en": "Maybe that's exactly why Google is coming back.",
+     "segments": [
+      {"zh": "也许", "py": "yěxǔ", "gl": "maybe"},
+      {"zh": "正因如此", "py": "zhèngyīnrúcǐ", "gl": "precisely because of this"},
+      {"zh": "，"},
+      {"zh": "谷歌", "py": "Gǔgē", "gl": "Google"},
+      {"zh": "要", "py": "yào", "gl": "going to"},
+      {"zh": "回来", "py": "huílai", "gl": "come back"},
+      {"zh": "了", "py": "le", "gl": "(change of state)"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s038",
+     "zh": "教育部这几个月一直在试行一套系统：南京东南大学、山东农业大学等一千多所院校的师生，可以安装专用浏览器，访问谷歌学术、Gmail、维基百科、GitHub 和其他90多个国际网站。",
+     "en": "For the past few months, the Ministry of Education has been trialing a system: teachers and students at more than 1,000 institutions, including Southeast University in Nanjing and Shandong Agricultural University, can install a dedicated browser to access Google Scholar, Gmail, Wikipedia, GitHub and over 90 other international websites.",
+     "segments": [
+      {"zh": "教育部", "py": "Jiàoyùbù", "gl": "Ministry of Education"},
+      {"zh": "这", "py": "zhè", "gl": "these"},
+      {"zh": "几", "py": "jǐ", "gl": "few"},
+      {"zh": "个", "py": "ge", "gl": "(measure word)"},
+      {"zh": "月", "py": "yuè", "gl": "months"},
+      {"zh": "一直", "py": "yìzhí", "gl": "all along"},
+      {"zh": "在", "py": "zài", "gl": "(ongoing action)"},
+      {"zh": "试行", "py": "shìxíng", "gl": "trial"},
+      {"zh": "一", "py": "yí", "gl": "a"},
+      {"zh": "套", "py": "tào", "gl": "(measure word: set)"},
+      {"zh": "系统", "py": "xìtǒng", "gl": "system"},
+      {"zh": "："},
+      {"zh": "南京", "py": "Nánjīng", "gl": "Nanjing"},
+      {"zh": "东南大学", "py": "Dōngnán Dàxué", "gl": "Southeast University"},
+      {"zh": "、"},
+      {"zh": "山东农业大学", "py": "Shāndōng Nóngyè Dàxué", "gl": "Shandong Agricultural University"},
+      {"zh": "等", "py": "děng", "gl": "and others"},
+      {"zh": "一千", "py": "yìqiān", "gl": "one thousand"},
+      {"zh": "多", "py": "duō", "gl": "more than"},
+      {"zh": "所", "py": "suǒ", "gl": "(measure word: institutions)"},
+      {"zh": "院校", "py": "yuànxiào", "gl": "colleges"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "师生", "py": "shīshēng", "gl": "teachers and students"},
+      {"zh": "，"},
+      {"zh": "可以", "py": "kěyǐ", "gl": "can"},
+      {"zh": "安装", "py": "ānzhuāng", "gl": "install"},
+      {"zh": "专用", "py": "zhuānyòng", "gl": "dedicated"},
+      {"zh": "浏览器", "py": "liúlǎnqì", "gl": "browser"},
+      {"zh": "，"},
+      {"zh": "访问", "py": "fǎngwèn", "gl": "access"},
+      {"zh": "谷歌学术", "py": "Gǔgē Xuéshù", "gl": "Google Scholar"},
+      {"zh": "、"},
+      {"zh": "Gmail"},
+      {"zh": "、"},
+      {"zh": "维基百科", "py": "Wéijī Bǎikē", "gl": "Wikipedia"},
+      {"zh": "、"},
+      {"zh": "GitHub"},
+      {"zh": " "},
+      {"zh": "和", "py": "hé", "gl": "and"},
+      {"zh": "其他", "py": "qítā", "gl": "other"},
+      {"zh": "90"},
+      {"zh": "多", "py": "duō", "gl": "more than"},
+      {"zh": "个", "py": "ge", "gl": "(measure word)"},
+      {"zh": "国际", "py": "guójì", "gl": "international"},
+      {"zh": "网站", "py": "wǎngzhàn", "gl": "websites"},
+      {"zh": "。"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p19",
+   "type": "item",
+   "sentences": [
+    {
+     "id": "s039",
+     "zh": "这是官方许可的访问，不是不受限的互联网。",
+     "en": "This is officially sanctioned access, not the unrestricted internet.",
+     "segments": [
+      {"zh": "这", "py": "zhè", "gl": "this"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "官方", "py": "guānfāng", "gl": "official"},
+      {"zh": "许可", "py": "xǔkě", "gl": "permitted"},
+      {"zh": "的", "py": "de", "gl": "(attributive)"},
+      {"zh": "访问", "py": "fǎngwèn", "gl": "access"},
+      {"zh": "，"},
+      {"zh": "不是", "py": "búshì", "gl": "is not"},
+      {"zh": "不受限", "py": "búshòuxiàn", "gl": "unrestricted"},
+      {"zh": "的", "py": "de", "gl": "(attributive)"},
+      {"zh": "互联网", "py": "hùliánwǎng", "gl": "internet"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s040",
+     "zh": "需要大学账号，不少网站仍然显示“403 禁止访问”。",
+     "en": "You need a university account, and many sites still show \"403 Forbidden.\"",
+     "segments": [
+      {"zh": "需要", "py": "xūyào", "gl": "need"},
+      {"zh": "大学", "py": "dàxué", "gl": "university"},
+      {"zh": "账号", "py": "zhànghào", "gl": "account"},
+      {"zh": "，"},
+      {"zh": "不少", "py": "bùshǎo", "gl": "quite a few"},
+      {"zh": "网站", "py": "wǎngzhàn", "gl": "websites"},
+      {"zh": "仍然", "py": "réngrán", "gl": "still"},
+      {"zh": "显示", "py": "xiǎnshì", "gl": "display"},
+      {"zh": "“"},
+      {"zh": "403"},
+      {"zh": " "},
+      {"zh": "禁止", "py": "jìnzhǐ", "gl": "forbidden"},
+      {"zh": "访问", "py": "fǎngwèn", "gl": "access"},
+      {"zh": "”"},
+      {"zh": "。"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p20",
+   "type": "item",
+   "sentences": [
+    {
+     "id": "s041",
+     "zh": "这也意味着“一切都被记录”。",
+     "en": "It also means \"everything is logged.\"",
+     "segments": [
+      {"zh": "这", "py": "zhè", "gl": "this"},
+      {"zh": "也", "py": "yě", "gl": "also"},
+      {"zh": "意味着", "py": "yìwèizhe", "gl": "means"},
+      {"zh": "“"},
+      {"zh": "一切", "py": "yíqiè", "gl": "everything"},
+      {"zh": "都", "py": "dōu", "gl": "all"},
+      {"zh": "被", "py": "bèi", "gl": "(passive marker)"},
+      {"zh": "记录", "py": "jìlù", "gl": "recorded"},
+      {"zh": "”"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s042",
+     "zh": "如果你的节点突然掉线，就等着被约谈吧。",
+     "en": "If your node suddenly goes offline, just wait to be called in for a chat.",
+     "segments": [
+      {"zh": "如果", "py": "rúguǒ", "gl": "if"},
+      {"zh": "你", "py": "nǐ", "gl": "you"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "节点", "py": "jiédiǎn", "gl": "node (VPN)"},
+      {"zh": "突然", "py": "tūrán", "gl": "suddenly"},
+      {"zh": "掉线", "py": "diàoxiàn", "gl": "go offline"},
+      {"zh": "，"},
+      {"zh": "就", "py": "jiù", "gl": "then"},
+      {"zh": "等着", "py": "děngzhe", "gl": "wait for"},
+      {"zh": "被", "py": "bèi", "gl": "(passive marker)"},
+      {"zh": "约谈", "py": "yuētán", "gl": "summoned for talk"},
+      {"zh": "吧", "py": "ba", "gl": "(suggestion particle)"},
+      {"zh": "。"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p21",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s043",
+     "zh": "这是开放，还是又一次“百花齐放”？",
+     "en": "Is this opening up, or another \"Hundred Flowers\" campaign?",
+     "segments": [
+      {"zh": "这", "py": "zhè", "gl": "this"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "开放", "py": "kāifàng", "gl": "opening up"},
+      {"zh": "，"},
+      {"zh": "还是", "py": "háishi", "gl": "or"},
+      {"zh": "又", "py": "yòu", "gl": "again"},
+      {"zh": "一次", "py": "yícì", "gl": "one time"},
+      {"zh": "“"},
+      {"zh": "百花齐放", "py": "bǎihuāqífàng", "gl": "Hundred Flowers campaign"},
+      {"zh": "”"},
+      {"zh": "？"}
+     ]
+    },
+    {
+     "id": "s044",
+     "zh": "谁知道呢。",
+     "en": "Who knows.",
+     "segments": [
+      {"zh": "谁", "py": "shéi", "gl": "who"},
+      {"zh": "知道", "py": "zhīdao", "gl": "knows"},
+      {"zh": "呢", "py": "ne", "gl": "(rhetorical particle)"},
+      {"zh": "。"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p22",
+   "type": "heading",
+   "sentences": [
+    {
+     "id": "s045",
+     "zh": "外国 AI 模型进中国",
+     "en": "Foreign AI models enter China",
+     "segments": [
+      {"zh": "外国", "py": "wàiguó", "gl": "foreign"},
+      {"zh": " "},
+      {"zh": "AI"},
+      {"zh": " "},
+      {"zh": "模型", "py": "móxíng", "gl": "models"},
+      {"zh": "进", "py": "jìn", "gl": "enter"},
+      {"zh": "中国", "py": "Zhōngguó", "gl": "China"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p23",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s046",
+     "zh": "文章说 AI 模型也在名单里，史蒂文很意外。",
+     "en": "The article says AI models are also on the list, which surprised Steven.",
+     "segments": [
+      {"zh": "文章", "py": "wénzhāng", "gl": "article"},
+      {"zh": "说", "py": "shuō", "gl": "says"},
+      {"zh": " "},
+      {"zh": "AI"},
+      {"zh": " "},
+      {"zh": "模型", "py": "móxíng", "gl": "models"},
+      {"zh": "也", "py": "yě", "gl": "also"},
+      {"zh": "在", "py": "zài", "gl": "are (located) in"},
+      {"zh": "名单", "py": "míngdān", "gl": "list"},
+      {"zh": "里", "py": "li", "gl": "in, on"},
+      {"zh": "，"},
+      {"zh": "史蒂文", "py": "Shǐdìwén", "gl": "Steven"},
+      {"zh": "很", "py": "hěn", "gl": "very"},
+      {"zh": "意外", "py": "yìwài", "gl": "surprised"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s047",
+     "zh": "几周前，谷歌封了他的账号，多半是因为他在不被允许的地区使用谷歌 AI。",
+     "en": "A few weeks ago, Google banned his account, most likely because he was using Google AI in a region where it isn't allowed.",
+     "segments": [
+      {"zh": "几", "py": "jǐ", "gl": "a few"},
+      {"zh": "周", "py": "zhōu", "gl": "weeks"},
+      {"zh": "前", "py": "qián", "gl": "ago"},
+      {"zh": "，"},
+      {"zh": "谷歌", "py": "Gǔgē", "gl": "Google"},
+      {"zh": "封", "py": "fēng", "gl": "banned, blocked"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "他", "py": "tā", "gl": "his"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "账号", "py": "zhànghào", "gl": "account"},
+      {"zh": "，"},
+      {"zh": "多半", "py": "duōbàn", "gl": "most likely"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "因为", "py": "yīnwèi", "gl": "because"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "在", "py": "zài", "gl": "in"},
+      {"zh": "不", "py": "bú", "gl": "not"},
+      {"zh": "被", "py": "bèi", "gl": "(passive marker)"},
+      {"zh": "允许", "py": "yǔnxǔ", "gl": "allowed"},
+      {"zh": "的", "py": "de", "gl": "(attributive)"},
+      {"zh": "地区", "py": "dìqū", "gl": "region"},
+      {"zh": "使用", "py": "shǐyòng", "gl": "use"},
+      {"zh": "谷歌", "py": "Gǔgē", "gl": "Google"},
+      {"zh": " "},
+      {"zh": "AI"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s048",
+     "zh": "他的排名是：Claude 第一，谷歌第二，Codex 第三，三个他都在付费。",
+     "en": "His ranking: Claude first, Google second, Codex third — and he pays for all three.",
+     "segments": [
+      {"zh": "他", "py": "tā", "gl": "his"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "排名", "py": "páimíng", "gl": "ranking"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "："},
+      {"zh": "Claude"},
+      {"zh": " "},
+      {"zh": "第一", "py": "dìyī", "gl": "first"},
+      {"zh": "，"},
+      {"zh": "谷歌", "py": "Gǔgē", "gl": "Google"},
+      {"zh": "第二", "py": "dì'èr", "gl": "second"},
+      {"zh": "，"},
+      {"zh": "Codex"},
+      {"zh": " "},
+      {"zh": "第三", "py": "dìsān", "gl": "third"},
+      {"zh": "，"},
+      {"zh": "三", "py": "sān", "gl": "three"},
+      {"zh": "个", "py": "ge", "gl": "(measure word)"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "都", "py": "dōu", "gl": "all"},
+      {"zh": "在", "py": "zài", "gl": "(ongoing action)"},
+      {"zh": "付费", "py": "fùfèi", "gl": "pay"},
+      {"zh": "。"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p24",
+   "type": "heading",
+   "sentences": [
+    {
+     "id": "s049",
+     "zh": "和前同事吃饭：AI 会取代他们吗？",
+     "en": "Dinner with former colleagues: will AI replace them?",
+     "segments": [
+      {"zh": "和", "py": "hé", "gl": "with"},
+      {"zh": "前同事", "py": "qiántóngshì", "gl": "former colleagues"},
+      {"zh": "吃饭", "py": "chīfàn", "gl": "have a meal"},
+      {"zh": "："},
+      {"zh": "AI"},
+      {"zh": " "},
+      {"zh": "会", "py": "huì", "gl": "will"},
+      {"zh": "取代", "py": "qǔdài", "gl": "replace"},
+      {"zh": "他们", "py": "tāmen", "gl": "them"},
+      {"zh": "吗", "py": "ma", "gl": "(question particle)"},
+      {"zh": "？"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p25",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s050",
+     "zh": "昨晚，史蒂文和前同事吃了顿饭。",
+     "en": "Last night, Steven had dinner with some former colleagues.",
+     "segments": [
+      {"zh": "昨晚", "py": "zuówǎn", "gl": "last night"},
+      {"zh": "，"},
+      {"zh": "史蒂文", "py": "Shǐdìwén", "gl": "Steven"},
+      {"zh": "和", "py": "hé", "gl": "with"},
+      {"zh": "前同事", "py": "qiántóngshì", "gl": "former colleagues"},
+      {"zh": "吃", "py": "chī", "gl": "eat"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "顿", "py": "dùn", "gl": "(measure word for meals)"},
+      {"zh": "饭", "py": "fàn", "gl": "meal"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s051",
+     "zh": "他们在那家私营英语培训公司工作，史蒂文2025年初离开了那里。",
+     "en": "They work at a private English training company, which Steven left in early 2025.",
+     "segments": [
+      {"zh": "他们", "py": "tāmen", "gl": "they"},
+      {"zh": "在", "py": "zài", "gl": "at"},
+      {"zh": "那", "py": "nà", "gl": "that"},
+      {"zh": "家", "py": "jiā", "gl": "(measure word for companies)"},
+      {"zh": "私营", "py": "sīyíng", "gl": "privately run"},
+      {"zh": "英语", "py": "Yīngyǔ", "gl": "English"},
+      {"zh": "培训", "py": "péixùn", "gl": "training"},
+      {"zh": "公司", "py": "gōngsī", "gl": "company"},
+      {"zh": "工作", "py": "gōngzuò", "gl": "work"},
+      {"zh": "，"},
+      {"zh": "史蒂文", "py": "Shǐdìwén", "gl": "Steven"},
+      {"zh": "2025"},
+      {"zh": "年初", "py": "niánchū", "gl": "start of the year"},
+      {"zh": "离开", "py": "líkāi", "gl": "leave"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "那里", "py": "nàli", "gl": "there"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s052",
+     "zh": "公司缩水严重，也不招人了。",
+     "en": "The company has shrunk a lot and isn't hiring anymore.",
+     "segments": [
+      {"zh": "公司", "py": "gōngsī", "gl": "company"},
+      {"zh": "缩水", "py": "suōshuǐ", "gl": "shrink"},
+      {"zh": "严重", "py": "yánzhòng", "gl": "severely"},
+      {"zh": "，"},
+      {"zh": "也", "py": "yě", "gl": "also"},
+      {"zh": "不", "py": "bù", "gl": "not"},
+      {"zh": "招人", "py": "zhāorén", "gl": "hire people"},
+      {"zh": "了", "py": "le", "gl": "(change of state)"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s053",
+     "zh": "有位经理说，员工续一次合同后就由 AI 接手，史蒂文怀疑那是在保自己的预算。",
+     "en": "One manager said that after employees renew their contracts once, AI will take over, and Steven suspects that's about protecting the manager's own budget.",
+     "segments": [
+      {"zh": "有", "py": "yǒu", "gl": "there is"},
+      {"zh": "位", "py": "wèi", "gl": "(polite measure word)"},
+      {"zh": "经理", "py": "jīnglǐ", "gl": "manager"},
+      {"zh": "说", "py": "shuō", "gl": "say"},
+      {"zh": "，"},
+      {"zh": "员工", "py": "yuángōng", "gl": "employees"},
+      {"zh": "续", "py": "xù", "gl": "renew"},
+      {"zh": "一次", "py": "yí cì", "gl": "once"},
+      {"zh": "合同", "py": "hétong", "gl": "contract"},
+      {"zh": "后", "py": "hòu", "gl": "after"},
+      {"zh": "就", "py": "jiù", "gl": "then"},
+      {"zh": "由", "py": "yóu", "gl": "by"},
+      {"zh": " "},
+      {"zh": "AI"},
+      {"zh": " "},
+      {"zh": "接手", "py": "jiēshǒu", "gl": "take over"},
+      {"zh": "，"},
+      {"zh": "史蒂文", "py": "Shǐdìwén", "gl": "Steven"},
+      {"zh": "怀疑", "py": "huáiyí", "gl": "suspect"},
+      {"zh": "那", "py": "nà", "gl": "that"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "在", "py": "zài", "gl": "(ongoing action)"},
+      {"zh": "保", "py": "bǎo", "gl": "protect"},
+      {"zh": "自己", "py": "zìjǐ", "gl": "one's own"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "预算", "py": "yùsuàn", "gl": "budget"},
+      {"zh": "。"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p26",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s054",
+     "zh": "按雅思评分标准批改是门技术活，AI常常整整差一个分数段。",
+     "en": "Grading by IELTS criteria is a skilled job, and AI is often off by a whole band.",
+     "segments": [
+      {"zh": "按", "py": "àn", "gl": "according to"},
+      {"zh": "雅思", "py": "Yǎsī", "gl": "IELTS"},
+      {"zh": "评分", "py": "píngfēn", "gl": "scoring"},
+      {"zh": "标准", "py": "biāozhǔn", "gl": "criteria"},
+      {"zh": "批改", "py": "pīgǎi", "gl": "grade, correct"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "门", "py": "mén", "gl": "(measure word for skills)"},
+      {"zh": "技术活", "py": "jìshùhuó", "gl": "skilled work"},
+      {"zh": "，"},
+      {"zh": "AI"},
+      {"zh": "常常", "py": "chángcháng", "gl": "often"},
+      {"zh": "整整", "py": "zhěngzhěng", "gl": "a whole"},
+      {"zh": "差", "py": "chà", "gl": "be off by"},
+      {"zh": "一个", "py": "yí ge", "gl": "one"},
+      {"zh": "分数段", "py": "fēnshùduàn", "gl": "score band"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s055",
+     "zh": "史蒂文试着把自己的工作自动化已有一年半，他说调教 AI 就像“每天都在带一个新来的实习生”。",
+     "en": "Steven has been trying to automate his own work for a year and a half, and he says training AI is like \"supervising a new intern every day.\"",
+     "segments": [
+      {"zh": "史蒂文", "py": "Shǐdìwén", "gl": "Steven"},
+      {"zh": "试着", "py": "shìzhe", "gl": "try to"},
+      {"zh": "把", "py": "bǎ", "gl": "(object marker)"},
+      {"zh": "自己", "py": "zìjǐ", "gl": "one's own"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "工作", "py": "gōngzuò", "gl": "work"},
+      {"zh": "自动化", "py": "zìdònghuà", "gl": "automate"},
+      {"zh": "已", "py": "yǐ", "gl": "already"},
+      {"zh": "有", "py": "yǒu", "gl": "have been"},
+      {"zh": "一年半", "py": "yìniánbàn", "gl": "a year and a half"},
+      {"zh": "，"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "说", "py": "shuō", "gl": "say"},
+      {"zh": "调教", "py": "tiáojiào", "gl": "train, tune"},
+      {"zh": " "},
+      {"zh": "AI"},
+      {"zh": " "},
+      {"zh": "就", "py": "jiù", "gl": "just"},
+      {"zh": "像", "py": "xiàng", "gl": "be like"},
+      {"zh": "“"},
+      {"zh": "每天", "py": "měitiān", "gl": "every day"},
+      {"zh": "都", "py": "dōu", "gl": "all, always"},
+      {"zh": "在", "py": "zài", "gl": "(ongoing action)"},
+      {"zh": "带", "py": "dài", "gl": "supervise"},
+      {"zh": "一个", "py": "yí ge", "gl": "a"},
+      {"zh": "新来", "py": "xīnlái", "gl": "newly arrived"},
+      {"zh": "的", "py": "de", "gl": "(attributive)"},
+      {"zh": "实习生", "py": "shíxíshēng", "gl": "intern"},
+      {"zh": "”"},
+      {"zh": "。"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p27",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s056",
+     "zh": "AI 擅长词汇和语法，弱项是流利度和发音：它能量出停顿，却听不出语调和细微差别。",
+     "en": "AI is good at vocabulary and grammar; its weak points are fluency and pronunciation: it can measure pauses but can't hear intonation or subtle nuances.",
+     "segments": [
+      {"zh": "AI"},
+      {"zh": " "},
+      {"zh": "擅长", "py": "shàncháng", "gl": "be good at"},
+      {"zh": "词汇", "py": "cíhuì", "gl": "vocabulary"},
+      {"zh": "和", "py": "hé", "gl": "and"},
+      {"zh": "语法", "py": "yǔfǎ", "gl": "grammar"},
+      {"zh": "，"},
+      {"zh": "弱项", "py": "ruòxiàng", "gl": "weak point"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "流利度", "py": "liúlìdù", "gl": "fluency"},
+      {"zh": "和", "py": "hé", "gl": "and"},
+      {"zh": "发音", "py": "fāyīn", "gl": "pronunciation"},
+      {"zh": "："},
+      {"zh": "它", "py": "tā", "gl": "it"},
+      {"zh": "能", "py": "néng", "gl": "can"},
+      {"zh": "量出", "py": "liángchū", "gl": "measure"},
+      {"zh": "停顿", "py": "tíngdùn", "gl": "pauses"},
+      {"zh": "，"},
+      {"zh": "却", "py": "què", "gl": "but"},
+      {"zh": "听不出", "py": "tīngbuchū", "gl": "can't hear"},
+      {"zh": "语调", "py": "yǔdiào", "gl": "intonation"},
+      {"zh": "和", "py": "hé", "gl": "and"},
+      {"zh": "细微", "py": "xìwēi", "gl": "subtle"},
+      {"zh": "差别", "py": "chābié", "gl": "differences"},
+      {"zh": "。"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p28",
+   "type": "heading",
+   "sentences": [
+    {
+     "id": "s057",
+     "zh": "真正可能改变局面的事",
+     "en": "What could really change the picture",
+     "segments": [
+      {"zh": "真正", "py": "zhēnzhèng", "gl": "really"},
+      {"zh": "可能", "py": "kěnéng", "gl": "could"},
+      {"zh": "改变", "py": "gǎibiàn", "gl": "change"},
+      {"zh": "局面", "py": "júmiàn", "gl": "situation"},
+      {"zh": "的", "py": "de", "gl": "(modifier marker)"},
+      {"zh": "事", "py": "shì", "gl": "thing"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p29",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s058",
+     "zh": "真正的风险是政策变化，比如“双减”政策，一下子叫停了学科类课外辅导。",
+     "en": "The real risk is a policy change, like the \"Double Reduction\" policy, which suddenly shut down academic after-school tutoring.",
+     "segments": [
+      {"zh": "真正", "py": "zhēnzhèng", "gl": "real"},
+      {"zh": "的", "py": "de", "gl": "(modifier marker)"},
+      {"zh": "风险", "py": "fēngxiǎn", "gl": "risk"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "政策", "py": "zhèngcè", "gl": "policy"},
+      {"zh": "变化", "py": "biànhuà", "gl": "change"},
+      {"zh": "，"},
+      {"zh": "比如", "py": "bǐrú", "gl": "for example"},
+      {"zh": "“"},
+      {"zh": "双减", "py": "Shuāngjiǎn", "gl": "Double Reduction"},
+      {"zh": "”"},
+      {"zh": "政策", "py": "zhèngcè", "gl": "policy"},
+      {"zh": "，"},
+      {"zh": "一下子", "py": "yíxiàzi", "gl": "all at once"},
+      {"zh": "叫停", "py": "jiàotíng", "gl": "call a halt to"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "学科", "py": "xuékē", "gl": "academic subject"},
+      {"zh": "类", "py": "lèi", "gl": "category"},
+      {"zh": "课外", "py": "kèwài", "gl": "after-school"},
+      {"zh": "辅导", "py": "fǔdǎo", "gl": "tutoring"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s059",
+     "zh": "AI 也可能让教师岗位减少。",
+     "en": "AI could also mean fewer teaching jobs.",
+     "segments": [
+      {"zh": "AI"},
+      {"zh": " "},
+      {"zh": "也", "py": "yě", "gl": "also"},
+      {"zh": "可能", "py": "kěnéng", "gl": "may"},
+      {"zh": "让", "py": "ràng", "gl": "cause"},
+      {"zh": "教师", "py": "jiàoshī", "gl": "teacher"},
+      {"zh": "岗位", "py": "gǎngwèi", "gl": "post, job"},
+      {"zh": "减少", "py": "jiǎnshǎo", "gl": "decrease"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s060",
+     "zh": "但雅思、托福、多邻国、PTE 和剑桥考试都不会消失，而且考场上不能用 AI。",
+     "en": "But IELTS, TOEFL, Duolingo, PTE and the Cambridge exams won't disappear, and you can't use AI in the exam room.",
+     "segments": [
+      {"zh": "但", "py": "dàn", "gl": "but"},
+      {"zh": "雅思", "py": "Yǎsī", "gl": "IELTS"},
+      {"zh": "、"},
+      {"zh": "托福", "py": "Tuōfú", "gl": "TOEFL"},
+      {"zh": "、"},
+      {"zh": "多邻国", "py": "Duōlínguó", "gl": "Duolingo"},
+      {"zh": "、"},
+      {"zh": "PTE"},
+      {"zh": " "},
+      {"zh": "和", "py": "hé", "gl": "and"},
+      {"zh": "剑桥", "py": "Jiànqiáo", "gl": "Cambridge"},
+      {"zh": "考试", "py": "kǎoshì", "gl": "exam"},
+      {"zh": "都", "py": "dōu", "gl": "all"},
+      {"zh": "不会", "py": "búhuì", "gl": "will not"},
+      {"zh": "消失", "py": "xiāoshī", "gl": "disappear"},
+      {"zh": "，"},
+      {"zh": "而且", "py": "érqiě", "gl": "moreover"},
+      {"zh": "考场", "py": "kǎochǎng", "gl": "exam room"},
+      {"zh": "上", "py": "shang", "gl": "in, on"},
+      {"zh": "不能", "py": "bùnéng", "gl": "cannot"},
+      {"zh": "用", "py": "yòng", "gl": "use"},
+      {"zh": " "},
+      {"zh": "AI"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s061",
+     "zh": "一位经验丰富的老师，发布一个 markdown 文件，让学生载入自己的 AI，就可能触达4万名学生。",
+     "en": "An experienced teacher could publish a markdown file, have students load it into their own AI, and potentially reach 40,000 students.",
+     "segments": [
+      {"zh": "一", "py": "yí", "gl": "one"},
+      {"zh": "位", "py": "wèi", "gl": "(measure word, people)"},
+      {"zh": "经验", "py": "jīngyàn", "gl": "experience"},
+      {"zh": "丰富", "py": "fēngfù", "gl": "rich"},
+      {"zh": "的", "py": "de", "gl": "(modifier marker)"},
+      {"zh": "老师", "py": "lǎoshī", "gl": "teacher"},
+      {"zh": "，"},
+      {"zh": "发布", "py": "fābù", "gl": "publish"},
+      {"zh": "一个", "py": "yí ge", "gl": "a, one"},
+      {"zh": " "},
+      {"zh": "markdown"},
+      {"zh": " "},
+      {"zh": "文件", "py": "wénjiàn", "gl": "file"},
+      {"zh": "，"},
+      {"zh": "让", "py": "ràng", "gl": "let, have"},
+      {"zh": "学生", "py": "xuésheng", "gl": "students"},
+      {"zh": "载入", "py": "zàirù", "gl": "load into"},
+      {"zh": "自己", "py": "zìjǐ", "gl": "own"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": " "},
+      {"zh": "AI"},
+      {"zh": "，"},
+      {"zh": "就", "py": "jiù", "gl": "then"},
+      {"zh": "可能", "py": "kěnéng", "gl": "may"},
+      {"zh": "触达", "py": "chùdá", "gl": "reach"},
+      {"zh": "4"},
+      {"zh": "万", "py": "wàn", "gl": "ten thousand"},
+      {"zh": "名", "py": "míng", "gl": "(measure word, people)"},
+      {"zh": "学生", "py": "xuésheng", "gl": "students"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s062",
+     "zh": "代价是，一切都得自己扛。",
+     "en": "The price is that you have to carry everything yourself.",
+     "segments": [
+      {"zh": "代价", "py": "dàijià", "gl": "cost, price"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "，"},
+      {"zh": "一切", "py": "yíqiè", "gl": "everything"},
+      {"zh": "都", "py": "dōu", "gl": "all"},
+      {"zh": "得", "py": "děi", "gl": "must"},
+      {"zh": "自己", "py": "zìjǐ", "gl": "oneself"},
+      {"zh": "扛", "py": "káng", "gl": "shoulder, carry"},
+      {"zh": "。"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p30",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s063",
+     "zh": "史蒂文也一样：“这可不是什么丰饶自由的天堂，也不是海滩上的椰林飘香。”",
+     "en": "Steven is the same: \"This is no paradise of abundance and freedom, and it's not coconut palms swaying fragrantly on a beach.\"",
+     "segments": [
+      {"zh": "史蒂文", "py": "Shǐdìwén", "gl": "Steven"},
+      {"zh": "也", "py": "yě", "gl": "also"},
+      {"zh": "一样", "py": "yíyàng", "gl": "the same"},
+      {"zh": "："},
+      {"zh": "“"},
+      {"zh": "这", "py": "zhè", "gl": "this"},
+      {"zh": "可", "py": "kě", "gl": "(emphasis)"},
+      {"zh": "不是", "py": "búshì", "gl": "is not"},
+      {"zh": "什么", "py": "shénme", "gl": "any kind of"},
+      {"zh": "丰饶", "py": "fēngráo", "gl": "abundant"},
+      {"zh": "自由", "py": "zìyóu", "gl": "free"},
+      {"zh": "的", "py": "de", "gl": "(modifier marker)"},
+      {"zh": "天堂", "py": "tiāntáng", "gl": "paradise"},
+      {"zh": "，"},
+      {"zh": "也", "py": "yě", "gl": "also"},
+      {"zh": "不是", "py": "búshì", "gl": "is not"},
+      {"zh": "海滩", "py": "hǎitān", "gl": "beach"},
+      {"zh": "上", "py": "shang", "gl": "on"},
+      {"zh": "的", "py": "de", "gl": "(modifier marker)"},
+      {"zh": "椰林", "py": "yēlín", "gl": "coconut grove"},
+      {"zh": "飘香", "py": "piāoxiāng", "gl": "waft fragrance"},
+      {"zh": "。"},
+      {"zh": "”"}
+     ]
+    },
+    {
+     "id": "s064",
+     "zh": "现实是，他开着六个终端窗口，对六个第一天上班的实习生打字。",
+     "en": "The reality is he has six terminal windows open, typing to six interns on their first day at work.",
+     "segments": [
+      {"zh": "现实", "py": "xiànshí", "gl": "reality"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "，"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "开", "py": "kāi", "gl": "open"},
+      {"zh": "着", "py": "zhe", "gl": "(ongoing state)"},
+      {"zh": "六", "py": "liù", "gl": "six"},
+      {"zh": "个", "py": "ge", "gl": "(measure word)"},
+      {"zh": "终端", "py": "zhōngduān", "gl": "terminal"},
+      {"zh": "窗口", "py": "chuāngkǒu", "gl": "window"},
+      {"zh": "，"},
+      {"zh": "对", "py": "duì", "gl": "to, toward"},
+      {"zh": "六", "py": "liù", "gl": "six"},
+      {"zh": "个", "py": "ge", "gl": "(measure word)"},
+      {"zh": "第一", "py": "dìyī", "gl": "first"},
+      {"zh": "天", "py": "tiān", "gl": "day"},
+      {"zh": "上班", "py": "shàngbān", "gl": "go to work"},
+      {"zh": "的", "py": "de", "gl": "(modifier marker)"},
+      {"zh": "实习生", "py": "shíxíshēng", "gl": "intern"},
+      {"zh": "打字", "py": "dǎzì", "gl": "type"},
+      {"zh": "。"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p31",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s065",
+     "zh": "晚饭很棒：钢签子上的串儿、一堆小菜，聊了两个多小时。",
+     "en": "Dinner was great: skewers on steel sticks, a pile of small dishes, and over two hours of conversation.",
+     "segments": [
+      {"zh": "晚饭", "py": "wǎnfàn", "gl": "dinner"},
+      {"zh": "很", "py": "hěn", "gl": "very"},
+      {"zh": "棒", "py": "bàng", "gl": "great"},
+      {"zh": "："},
+      {"zh": "钢", "py": "gāng", "gl": "steel"},
+      {"zh": "签子", "py": "qiānzi", "gl": "skewer stick"},
+      {"zh": "上", "py": "shang", "gl": "on"},
+      {"zh": "的", "py": "de", "gl": "(modifier marker)"},
+      {"zh": "串儿", "py": "chuànr", "gl": "kebabs"},
+      {"zh": "、"},
+      {"zh": "一", "py": "yì", "gl": "one"},
+      {"zh": "堆", "py": "duī", "gl": "pile"},
+      {"zh": "小菜", "py": "xiǎocài", "gl": "side dishes"},
+      {"zh": "，"},
+      {"zh": "聊", "py": "liáo", "gl": "chat"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "两", "py": "liǎng", "gl": "two"},
+      {"zh": "个", "py": "ge", "gl": "(measure word)"},
+      {"zh": "多", "py": "duō", "gl": "more than"},
+      {"zh": "小时", "py": "xiǎoshí", "gl": "hours"},
+      {"zh": "。"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p32",
+   "type": "heading",
+   "sentences": [
+    {
+     "id": "s066",
+     "zh": "今日总结",
+     "en": "Today's summary",
+     "segments": [
+      {"zh": "今日", "py": "jīnrì", "gl": "today"},
+      {"zh": "总结", "py": "zǒngjié", "gl": "summary"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p33",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s067",
+     "zh": "AI 也许会抢走一些工作，政策也可能一夜之间改变，但经验依然很值钱。",
+     "en": "AI may take away some jobs, and policies can change overnight, but experience is still very valuable.",
+     "segments": [
+      {"zh": "AI"},
+      {"zh": " "},
+      {"zh": "也许", "py": "yěxǔ", "gl": "perhaps"},
+      {"zh": "会", "py": "huì", "gl": "will"},
+      {"zh": "抢走", "py": "qiǎngzǒu", "gl": "take away"},
+      {"zh": "一些", "py": "yìxiē", "gl": "some"},
+      {"zh": "工作", "py": "gōngzuò", "gl": "jobs"},
+      {"zh": "，"},
+      {"zh": "政策", "py": "zhèngcè", "gl": "policies"},
+      {"zh": "也", "py": "yě", "gl": "also"},
+      {"zh": "可能", "py": "kěnéng", "gl": "may"},
+      {"zh": "一夜之间", "py": "yíyèzhījiān", "gl": "overnight"},
+      {"zh": "改变", "py": "gǎibiàn", "gl": "change"},
+      {"zh": "，"},
+      {"zh": "但", "py": "dàn", "gl": "but"},
+      {"zh": "经验", "py": "jīngyàn", "gl": "experience"},
+      {"zh": "依然", "py": "yīrán", "gl": "still"},
+      {"zh": "很", "py": "hěn", "gl": "very"},
+      {"zh": "值钱", "py": "zhíqián", "gl": "valuable"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s068",
+     "zh": "目前，AI 给史蒂文带来的是更多工作，而不是自由。",
+     "en": "For now, what AI has brought Steven is more work, not freedom.",
+     "segments": [
+      {"zh": "目前", "py": "mùqián", "gl": "at present"},
+      {"zh": "，"},
+      {"zh": "AI"},
+      {"zh": " "},
+      {"zh": "给", "py": "gěi", "gl": "to"},
+      {"zh": "史蒂文", "py": "Shǐdìwén", "gl": "Steven"},
+      {"zh": "带来", "py": "dàilái", "gl": "bring"},
+      {"zh": "的", "py": "de", "gl": "(nominalizer)"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "更多", "py": "gèngduō", "gl": "more"},
+      {"zh": "工作", "py": "gōngzuò", "gl": "work"},
+      {"zh": "，"},
+      {"zh": "而", "py": "ér", "gl": "rather"},
+      {"zh": "不是", "py": "búshì", "gl": "not"},
+      {"zh": "自由", "py": "zìyóu", "gl": "freedom"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s069",
+     "zh": "冬至快乐，从今天起，白天会越来越长。",
+     "en": "Happy winter solstice! From today on, the days will get longer and longer.",
+     "segments": [
+      {"zh": "冬至", "py": "Dōngzhì", "gl": "winter solstice"},
+      {"zh": "快乐", "py": "kuàilè", "gl": "happy"},
+      {"zh": "，"},
+      {"zh": "从", "py": "cóng", "gl": "from"},
+      {"zh": "今天", "py": "jīntiān", "gl": "today"},
+      {"zh": "起", "py": "qǐ", "gl": "(starting) on"},
+      {"zh": "，"},
+      {"zh": "白天", "py": "báitiān", "gl": "daytime"},
+      {"zh": "会", "py": "huì", "gl": "will"},
+      {"zh": "越来越", "py": "yuèláiyuè", "gl": "more and more"},
+      {"zh": "长", "py": "cháng", "gl": "long"},
+      {"zh": "。"}
+     ]
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {"zh": "冬至", "py": "dōngzhì", "en": "winter solstice"},
+  {"zh": "罗宋汤", "py": "luósòngtāng", "en": "borscht, beet soup"},
+  {"zh": "丰收", "py": "fēngshōu", "en": "bumper harvest"},
+  {"zh": "划算", "py": "huásuàn", "en": "worthwhile, good value"},
+  {"zh": "尴尬", "py": "gāngà", "en": "awkward, embarrassed"},
+  {"zh": "约谈", "py": "yuētán", "en": "to be summoned for a talk (by officials)"},
+  {"zh": "百花齐放", "py": "bǎi huā qí fàng", "en": "let a hundred flowers bloom"},
+  {"zh": "饭碗", "py": "fànwǎn", "en": "livelihood, job (lit. rice bowl)"},
+  {"zh": "双减", "py": "shuāngjiǎn", "en": "the \"double reduction\" education policy"},
+  {"zh": "实习生", "py": "shíxíshēng", "en": "intern"}
+ ]
+}
