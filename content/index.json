@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:21",
+ "updated": "2026-12-22T19:23",
  "episodes": [
   {
    "id": "ssab-2026-12-21",
@@ -14,12 +14,12 @@
   {
    "id": "ssab-2026-12-18",
    "date": "2026-12-18",
-   "title": "Cutting Subscriptions, Sore Calves, and AI Taking Jobs",
-   "titleZh": "砍订阅、跑步伤腿与AI抢饭碗",
-   "description": "Steven runs through a windy Beijing jog that left his calf sore, heads back to his old gym for two Canadian dollars, and adds up four years of spending on software and AI tools for his channel. He also talks about what AI agents could mean for video editors, IELTS outreach and English-teaching jobs in China, and ends with Nvidia's big rebound and a possible Christmas rally.",
-   "duration": null,
+   "title": "AI Cuts Costs, but Is the Job Still Safe?",
+   "titleZh": "AI砍成本，饭碗还稳吗？",
+   "description": "Steven runs through a windy run that left his calf aching, a $2 return to his old Beijing gym and four years of spending on software and AI. He then talks about what AI agents mean for video editors, IELTS outreach and English teaching jobs in China, and ends with Nvidia's big rebound before Christmas.",
+   "duration": 478,
    "chars": 1416,
-   "hasAudio": false
+   "hasAudio": true
   },
   {
    "id": "ssab-2026-12-17",
