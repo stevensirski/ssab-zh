@@ -1,0 +1,1814 @@
+{
+ "id": "ssab-2026-12-22",
+ "date": "2026-12-22",
+ "title": "Is China Really Unlivable?",
+ "titleZh": "中国真的不宜居吗？",
+ "description": "Steven pushes back on a finance podcast guest's claim that China is \"unlivable,\" comparing Canada and China on delivery speed, healthcare, wages, coffee prices, and investing. He also talks about being offered a two-year teaching contract, reviews Blue Frog's new Peking duck burger, and mentions Claude's double usage promotion.",
+ "duration": null,
+ "audio": null,
+ "paragraphs": [
+  {
+   "id": "p1",
+   "type": "heading",
+   "sentences": [
+    {
+     "id": "s001",
+     "zh": "内容速览",
+     "en": "Content Overview",
+     "segments": [
+      {"zh": "内容", "py": "nèiróng", "gl": "content"},
+      {"zh": "速览", "py": "sùlǎn", "gl": "quick overview"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s002",
+     "zh": "今天这期节目，史蒂文聊了聊中国到底是不是“不宜居”。",
+     "en": "In today's episode, Steven talks about whether China is really \"unlivable.\"",
+     "segments": [
+      {"zh": "今天", "py": "jīntiān", "gl": "today"},
+      {"zh": "这", "py": "zhè", "gl": "this"},
+      {"zh": "期", "py": "qī", "gl": "(measure word: episode)"},
+      {"zh": "节目", "py": "jiémù", "gl": "show, episode"},
+      {"zh": "，"},
+      {"zh": "史蒂文", "py": "Shǐdìwén", "gl": "Steven"},
+      {"zh": "聊了聊", "py": "liáoleliáo", "gl": "chatted about"},
+      {"zh": "中国", "py": "Zhōngguó", "gl": "China"},
+      {"zh": "到底", "py": "dàodǐ", "gl": "really, after all"},
+      {"zh": "是不是", "py": "shìbushì", "gl": "whether or not"},
+      {"zh": "“"},
+      {"zh": "不宜居", "py": "bùyíjū", "gl": "unlivable"},
+      {"zh": "”"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s003",
+     "zh": "这个说法来自他关注多年的一档财经播客。",
+     "en": "This claim came from a finance podcast he has followed for years.",
+     "segments": [
+      {"zh": "这个", "py": "zhège", "gl": "this"},
+      {"zh": "说法", "py": "shuōfǎ", "gl": "claim, statement"},
+      {"zh": "来自", "py": "láizì", "gl": "comes from"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "关注", "py": "guānzhù", "gl": "follow"},
+      {"zh": "多年", "py": "duōnián", "gl": "for many years"},
+      {"zh": "的", "py": "de", "gl": "(modifier particle)"},
+      {"zh": "一", "py": "yí", "gl": "one"},
+      {"zh": "档", "py": "dàng", "gl": "(measure word: show)"},
+      {"zh": "财经", "py": "cáijīng", "gl": "finance"},
+      {"zh": "播客", "py": "bōkè", "gl": "podcast"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s004",
+     "zh": "同一天，他在领英（LinkedIn）上看到一条讲中国发展有多快的帖子，于是顺势比较了加拿大和中国在快递、医疗、工资、咖啡和投资上的差别。",
+     "en": "On the same day, he saw a post on LinkedIn about how fast China is developing, so he took the opportunity to compare the differences between Canada and China in delivery, healthcare, wages, coffee and investing.",
+     "segments": [
+      {"zh": "同一天", "py": "tóngyìtiān", "gl": "the same day"},
+      {"zh": "，"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "在", "py": "zài", "gl": "on"},
+      {"zh": "领英", "py": "Lǐngyīng", "gl": "LinkedIn"},
+      {"zh": "（"},
+      {"zh": "LinkedIn"},
+      {"zh": "）"},
+      {"zh": "上", "py": "shang", "gl": "on"},
+      {"zh": "看到", "py": "kàndào", "gl": "saw"},
+      {"zh": "一", "py": "yì", "gl": "one"},
+      {"zh": "条", "py": "tiáo", "gl": "(measure word: post)"},
+      {"zh": "讲", "py": "jiǎng", "gl": "about"},
+      {"zh": "中国", "py": "Zhōngguó", "gl": "China"},
+      {"zh": "发展", "py": "fāzhǎn", "gl": "develop"},
+      {"zh": "有", "py": "yǒu", "gl": "(how) is"},
+      {"zh": "多", "py": "duō", "gl": "how"},
+      {"zh": "快", "py": "kuài", "gl": "fast"},
+      {"zh": "的", "py": "de", "gl": "(modifier particle)"},
+      {"zh": "帖子", "py": "tiězi", "gl": "post"},
+      {"zh": "，"},
+      {"zh": "于是", "py": "yúshì", "gl": "so, thereupon"},
+      {"zh": "顺势", "py": "shùnshì", "gl": "took the opportunity"},
+      {"zh": "比较", "py": "bǐjiào", "gl": "compare"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "加拿大", "py": "Jiānádà", "gl": "Canada"},
+      {"zh": "和", "py": "hé", "gl": "and"},
+      {"zh": "中国", "py": "Zhōngguó", "gl": "China"},
+      {"zh": "在", "py": "zài", "gl": "in (terms of)"},
+      {"zh": "快递", "py": "kuàidì", "gl": "delivery"},
+      {"zh": "、"},
+      {"zh": "医疗", "py": "yīliáo", "gl": "healthcare"},
+      {"zh": "、"},
+      {"zh": "工资", "py": "gōngzī", "gl": "wages"},
+      {"zh": "、"},
+      {"zh": "咖啡", "py": "kāfēi", "gl": "coffee"},
+      {"zh": "和", "py": "hé", "gl": "and"},
+      {"zh": "投资", "py": "tóuzī", "gl": "investing"},
+      {"zh": "上", "py": "shang", "gl": "(in terms of)"},
+      {"zh": "的", "py": "de", "gl": "(modifier particle)"},
+      {"zh": "差别", "py": "chābié", "gl": "differences"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s005",
+     "zh": "他还讲了今天早上的合同谈话，点评了 Blue Frog 新出的烤鸭汉堡，最后说了说 Claude 双倍额度的事。",
+     "en": "He also talks about this morning's contract discussion, reviews Blue Frog's new roast duck burger, and finally talks about Claude's double usage limits.",
+     "segments": [
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "还", "py": "hái", "gl": "also"},
+      {"zh": "讲", "py": "jiǎng", "gl": "talk about"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "今天", "py": "jīntiān", "gl": "today"},
+      {"zh": "早上", "py": "zǎoshang", "gl": "morning"},
+      {"zh": "的", "py": "de", "gl": "(possessive particle)"},
+      {"zh": "合同", "py": "hétong", "gl": "contract"},
+      {"zh": "谈话", "py": "tánhuà", "gl": "discussion"},
+      {"zh": "，"},
+      {"zh": "点评", "py": "diǎnpíng", "gl": "review"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": " "},
+      {"zh": "Blue Frog"},
+      {"zh": " "},
+      {"zh": "新", "py": "xīn", "gl": "newly"},
+      {"zh": "出", "py": "chū", "gl": "released"},
+      {"zh": "的", "py": "de", "gl": "(modifier particle)"},
+      {"zh": "烤鸭", "py": "kǎoyā", "gl": "roast duck"},
+      {"zh": "汉堡", "py": "hànbǎo", "gl": "burger"},
+      {"zh": "，"},
+      {"zh": "最后", "py": "zuìhòu", "gl": "finally"},
+      {"zh": "说了说", "py": "shuōleshuō", "gl": "talked about"},
+      {"zh": " "},
+      {"zh": "Claude"},
+      {"zh": " "},
+      {"zh": "双倍", "py": "shuāngbèi", "gl": "double"},
+      {"zh": "额度", "py": "édù", "gl": "usage limit"},
+      {"zh": "的", "py": "de", "gl": "(modifier particle)"},
+      {"zh": "事", "py": "shì", "gl": "matter"},
+      {"zh": "。"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "type": "heading",
+   "sentences": [
+    {
+     "id": "s006",
+     "zh": "财经播客与“鬼城”",
+     "en": "Finance Podcasts and \"Ghost Cities\"",
+     "segments": [
+      {"zh": "财经", "py": "cáijīng", "gl": "finance"},
+      {"zh": "播客", "py": "bōkè", "gl": "podcast"},
+      {"zh": "与", "py": "yǔ", "gl": "and"},
+      {"zh": "“"},
+      {"zh": "鬼城", "py": "guǐchéng", "gl": "ghost city"},
+      {"zh": "”"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s007",
+     "zh": "《The Disciplined Investor》第 1004 期有位嘉宾说中国“不宜居”，可这位嘉宾从没来过中国。",
+     "en": "A guest on episode 1004 of The Disciplined Investor said China is \"not livable,\" yet this guest has never been to China.",
+     "segments": [
+      {"zh": "《"},
+      {"zh": "The Disciplined Investor"},
+      {"zh": "》"},
+      {"zh": "第", "py": "dì", "gl": "(ordinal prefix)"},
+      {"zh": " "},
+      {"zh": "1004"},
+      {"zh": " "},
+      {"zh": "期", "py": "qī", "gl": "issue; episode"},
+      {"zh": "有", "py": "yǒu", "gl": "there is"},
+      {"zh": "位", "py": "wèi", "gl": "(measure word for people)"},
+      {"zh": "嘉宾", "py": "jiābīn", "gl": "guest"},
+      {"zh": "说", "py": "shuō", "gl": "say"},
+      {"zh": "中国", "py": "Zhōngguó", "gl": "China"},
+      {"zh": "“"},
+      {"zh": "不宜居", "py": "bùyíjū", "gl": "not livable"},
+      {"zh": "”"},
+      {"zh": "，"},
+      {"zh": "可", "py": "kě", "gl": "but"},
+      {"zh": "这", "py": "zhè", "gl": "this"},
+      {"zh": "位", "py": "wèi", "gl": "(measure word for people)"},
+      {"zh": "嘉宾", "py": "jiābīn", "gl": "guest"},
+      {"zh": "从没", "py": "cóngméi", "gl": "never"},
+      {"zh": "来", "py": "lái", "gl": "come"},
+      {"zh": "过", "py": "guo", "gl": "(past experience)"},
+      {"zh": "中国", "py": "Zhōngguó", "gl": "China"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s008",
+     "zh": "主持人安德鲁·霍洛维茨来过几次，但总爱提“鬼城”。",
+     "en": "The host, Andrew Horowitz, has been a few times, but he always brings up \"ghost cities.\"",
+     "segments": [
+      {"zh": "主持人", "py": "zhǔchírén", "gl": "host"},
+      {"zh": "安德鲁·霍洛维茨", "py": "Āndélǔ·Huòluòwéicí", "gl": "Andrew Horowitz"},
+      {"zh": "来", "py": "lái", "gl": "come"},
+      {"zh": "过", "py": "guo", "gl": "(past experience)"},
+      {"zh": "几", "py": "jǐ", "gl": "a few"},
+      {"zh": "次", "py": "cì", "gl": "times"},
+      {"zh": "，"},
+      {"zh": "但", "py": "dàn", "gl": "but"},
+      {"zh": "总", "py": "zǒng", "gl": "always"},
+      {"zh": "爱", "py": "ài", "gl": "like to; tend to"},
+      {"zh": "提", "py": "tí", "gl": "mention"},
+      {"zh": "“"},
+      {"zh": "鬼城", "py": "guǐchéng", "gl": "ghost city"},
+      {"zh": "”"},
+      {"zh": "。"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s009",
+     "zh": "鬼城确实存在。",
+     "en": "Ghost cities do exist.",
+     "segments": [
+      {"zh": "鬼城", "py": "guǐchéng", "gl": "ghost city"},
+      {"zh": "确实", "py": "quèshí", "gl": "indeed"},
+      {"zh": "存在", "py": "cúnzài", "gl": "exist"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s010",
+     "zh": "坐上时速 305 公里的高铁，就能看见窗外灰色的楼群。",
+     "en": "Ride a high-speed train going 305 kilometers per hour, and you can see gray clusters of buildings outside the window.",
+     "segments": [
+      {"zh": "坐上", "py": "zuòshang", "gl": "get on; ride"},
+      {"zh": "时速", "py": "shísù", "gl": "speed per hour"},
+      {"zh": " "},
+      {"zh": "305"},
+      {"zh": " "},
+      {"zh": "公里", "py": "gōnglǐ", "gl": "kilometer"},
+      {"zh": "的", "py": "de", "gl": "(modifier particle)"},
+      {"zh": "高铁", "py": "gāotiě", "gl": "high-speed rail"},
+      {"zh": "，"},
+      {"zh": "就", "py": "jiù", "gl": "then"},
+      {"zh": "能", "py": "néng", "gl": "can"},
+      {"zh": "看见", "py": "kànjiàn", "gl": "see"},
+      {"zh": "窗外", "py": "chuāngwài", "gl": "outside the window"},
+      {"zh": "灰色", "py": "huīsè", "gl": "gray"},
+      {"zh": "的", "py": "de", "gl": "(modifier particle)"},
+      {"zh": "楼群", "py": "lóuqún", "gl": "cluster of buildings"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s011",
+     "zh": "不过它们建在农田和小镇周围，外人很难进去。",
+     "en": "But they're built around farmland and small towns, and it's hard for outsiders to get in.",
+     "segments": [
+      {"zh": "不过", "py": "búguò", "gl": "but; however"},
+      {"zh": "它们", "py": "tāmen", "gl": "they"},
+      {"zh": "建", "py": "jiàn", "gl": "build"},
+      {"zh": "在", "py": "zài", "gl": "at; in"},
+      {"zh": "农田", "py": "nóngtián", "gl": "farmland"},
+      {"zh": "和", "py": "hé", "gl": "and"},
+      {"zh": "小镇", "py": "xiǎozhèn", "gl": "small town"},
+      {"zh": "周围", "py": "zhōuwéi", "gl": "around"},
+      {"zh": "，"},
+      {"zh": "外人", "py": "wàirén", "gl": "outsider"},
+      {"zh": "很", "py": "hěn", "gl": "very"},
+      {"zh": "难", "py": "nán", "gl": "difficult"},
+      {"zh": "进去", "py": "jìnqu", "gl": "go in"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s012",
+     "zh": "所以鬼城是有的，但史蒂文想问：“你对中国就只记得这个吗？中国可丰富多了。”",
+     "en": "So ghost cities do exist, but Steven wants to ask: \"Is this the only thing you remember about China? China is so much richer than that.\"",
+     "segments": [
+      {"zh": "所以", "py": "suǒyǐ", "gl": "so"},
+      {"zh": "鬼城", "py": "guǐchéng", "gl": "ghost city"},
+      {"zh": "是", "py": "shì", "gl": "(emphasis)"},
+      {"zh": "有", "py": "yǒu", "gl": "exist"},
+      {"zh": "的", "py": "de", "gl": "(affirmative particle)"},
+      {"zh": "，"},
+      {"zh": "但", "py": "dàn", "gl": "but"},
+      {"zh": "史蒂文", "py": "Shǐdìwén", "gl": "Steven"},
+      {"zh": "想", "py": "xiǎng", "gl": "want to"},
+      {"zh": "问", "py": "wèn", "gl": "ask"},
+      {"zh": "："},
+      {"zh": "“"},
+      {"zh": "你", "py": "nǐ", "gl": "you"},
+      {"zh": "对", "py": "duì", "gl": "about; regarding"},
+      {"zh": "中国", "py": "Zhōngguó", "gl": "China"},
+      {"zh": "就", "py": "jiù", "gl": "just; only"},
+      {"zh": "只", "py": "zhǐ", "gl": "only"},
+      {"zh": "记得", "py": "jìde", "gl": "remember"},
+      {"zh": "这个", "py": "zhège", "gl": "this"},
+      {"zh": "吗", "py": "ma", "gl": "(question particle)"},
+      {"zh": "？"},
+      {"zh": "中国", "py": "Zhōngguó", "gl": "China"},
+      {"zh": "可", "py": "kě", "gl": "(emphasis) really"},
+      {"zh": "丰富", "py": "fēngfù", "gl": "rich; diverse"},
+      {"zh": "多", "py": "duō", "gl": "much more"},
+      {"zh": "了", "py": "le", "gl": "(change/emphasis)"},
+      {"zh": "。"},
+      {"zh": "”"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p6",
+   "type": "heading",
+   "sentences": [
+    {
+     "id": "s013",
+     "zh": "领英、乐天巧克力派与中国快递",
+     "en": "LinkedIn, Lotte Choco Pies, and Chinese Express Delivery",
+     "segments": [
+      {"zh": "领英", "py": "Lǐngyīng", "gl": "LinkedIn"},
+      {"zh": "、"},
+      {"zh": "乐天", "py": "Lètiān", "gl": "Lotte"},
+      {"zh": "巧克力派", "py": "qiǎokèlìpài", "gl": "choco pie"},
+      {"zh": "与", "py": "yǔ", "gl": "and"},
+      {"zh": "中国", "py": "Zhōngguó", "gl": "China"},
+      {"zh": "快递", "py": "kuàidì", "gl": "express delivery"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s014",
+     "zh": "随后在领英上，一位住在上海的加拿大人问：中国是不是把他变成了一个没耐心的加拿大人？",
+     "en": "Later, on LinkedIn, a Canadian living in Shanghai asked: has China turned him into an impatient Canadian?",
+     "segments": [
+      {"zh": "随后", "py": "suíhòu", "gl": "later"},
+      {"zh": "在", "py": "zài", "gl": "on"},
+      {"zh": "领英", "py": "Lǐngyīng", "gl": "LinkedIn"},
+      {"zh": "上", "py": "shang", "gl": "on"},
+      {"zh": "，"},
+      {"zh": "一", "py": "yí", "gl": "one"},
+      {"zh": "位", "py": "wèi", "gl": "(measure word, people)"},
+      {"zh": "住", "py": "zhù", "gl": "live"},
+      {"zh": "在", "py": "zài", "gl": "in"},
+      {"zh": "上海", "py": "Shànghǎi", "gl": "Shanghai"},
+      {"zh": "的", "py": "de", "gl": "(links modifier)"},
+      {"zh": "加拿大人", "py": "Jiānádàrén", "gl": "Canadian"},
+      {"zh": "问", "py": "wèn", "gl": "ask"},
+      {"zh": "："},
+      {"zh": "中国", "py": "Zhōngguó", "gl": "China"},
+      {"zh": "是不是", "py": "shìbushì", "gl": "is it that"},
+      {"zh": "把", "py": "bǎ", "gl": "(object marker)"},
+      {"zh": "他", "py": "tā", "gl": "him"},
+      {"zh": "变成", "py": "biànchéng", "gl": "turn into"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "一", "py": "yí", "gl": "a"},
+      {"zh": "个", "py": "ge", "gl": "(measure word)"},
+      {"zh": "没", "py": "méi", "gl": "without"},
+      {"zh": "耐心", "py": "nàixīn", "gl": "patience"},
+      {"zh": "的", "py": "de", "gl": "(links modifier)"},
+      {"zh": "加拿大人", "py": "Jiānádàrén", "gl": "Canadian"},
+      {"zh": "？"}
+     ]
+    },
+    {
+     "id": "s015",
+     "zh": "史蒂文深有同感。",
+     "en": "Steven could really relate.",
+     "segments": [
+      {"zh": "史蒂文", "py": "Shǐdìwén", "gl": "Steven"},
+      {"zh": "深有同感", "py": "shēnyǒutónggǎn", "gl": "deeply relate"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s016",
+     "zh": "12月25日（周五）是他给学生上的最后一节课，他想送大家乐天巧克力派，作为期末小礼物，跟圣诞节无关。",
+     "en": "December 25th (Friday) was the last class he'd teach his students, and he wanted to give everyone Lotte Choco Pies as a small end-of-term gift, nothing to do with Christmas.",
+     "segments": [
+      {"zh": "12"},
+      {"zh": "月", "py": "yuè", "gl": "month"},
+      {"zh": "25"},
+      {"zh": "日", "py": "rì", "gl": "day"},
+      {"zh": "（"},
+      {"zh": "周五", "py": "zhōuwǔ", "gl": "Friday"},
+      {"zh": "）"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "给", "py": "gěi", "gl": "for"},
+      {"zh": "学生", "py": "xuésheng", "gl": "students"},
+      {"zh": "上", "py": "shàng", "gl": "teach (a class)"},
+      {"zh": "的", "py": "de", "gl": "(links modifier)"},
+      {"zh": "最后", "py": "zuìhòu", "gl": "last"},
+      {"zh": "一", "py": "yì", "gl": "one"},
+      {"zh": "节", "py": "jié", "gl": "(measure word, class)"},
+      {"zh": "课", "py": "kè", "gl": "class"},
+      {"zh": "，"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "想", "py": "xiǎng", "gl": "want"},
+      {"zh": "送", "py": "sòng", "gl": "give"},
+      {"zh": "大家", "py": "dàjiā", "gl": "everyone"},
+      {"zh": "乐天", "py": "Lètiān", "gl": "Lotte"},
+      {"zh": "巧克力派", "py": "qiǎokèlìpài", "gl": "choco pie"},
+      {"zh": "，"},
+      {"zh": "作为", "py": "zuòwéi", "gl": "as"},
+      {"zh": "期末", "py": "qīmò", "gl": "end of term"},
+      {"zh": "小", "py": "xiǎo", "gl": "small"},
+      {"zh": "礼物", "py": "lǐwù", "gl": "gift"},
+      {"zh": "，"},
+      {"zh": "跟", "py": "gēn", "gl": "with"},
+      {"zh": "圣诞节", "py": "Shèngdànjié", "gl": "Christmas"},
+      {"zh": "无关", "py": "wúguān", "gl": "unrelated"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s017",
+     "zh": "他在京东上找到了，一块大约一块钱，买了 60 个。",
+     "en": "He found them on JD.com, about one yuan each, and bought 60.",
+     "segments": [
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "在", "py": "zài", "gl": "on"},
+      {"zh": "京东", "py": "Jīngdōng", "gl": "JD.com"},
+      {"zh": "上", "py": "shang", "gl": "on"},
+      {"zh": "找到", "py": "zhǎodào", "gl": "find"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "，"},
+      {"zh": "一", "py": "yí", "gl": "one"},
+      {"zh": "块", "py": "kuài", "gl": "piece"},
+      {"zh": "大约", "py": "dàyuē", "gl": "about"},
+      {"zh": "一", "py": "yí", "gl": "one"},
+      {"zh": "块", "py": "kuài", "gl": "yuan"},
+      {"zh": "钱", "py": "qián", "gl": "money"},
+      {"zh": "，"},
+      {"zh": "买", "py": "mǎi", "gl": "buy"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": " "},
+      {"zh": "60"},
+      {"zh": " "},
+      {"zh": "个", "py": "ge", "gl": "(measure word)"},
+      {"zh": "。"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p8",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s018",
+     "zh": "他的第一反应是：怎么不能 30 分钟送到？",
+     "en": "His first reaction was: why can't they be delivered in 30 minutes?",
+     "segments": [
+      {"zh": "他", "py": "tā", "gl": "his"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "第一", "py": "dìyī", "gl": "first"},
+      {"zh": "反应", "py": "fǎnyìng", "gl": "reaction"},
+      {"zh": "是", "py": "shì", "gl": "was"},
+      {"zh": "："},
+      {"zh": "怎么", "py": "zěnme", "gl": "why"},
+      {"zh": "不能", "py": "bùnéng", "gl": "can't"},
+      {"zh": " "},
+      {"zh": "30"},
+      {"zh": " "},
+      {"zh": "分钟", "py": "fēnzhōng", "gl": "minutes"},
+      {"zh": "送到", "py": "sòngdào", "gl": "deliver"},
+      {"zh": "？"}
+     ]
+    },
+    {
+     "id": "s019",
+     "zh": "周四或周五才到，简直遥遥无期。",
+     "en": "Not arriving until Thursday or Friday felt like forever.",
+     "segments": [
+      {"zh": "周四", "py": "zhōusì", "gl": "Thursday"},
+      {"zh": "或", "py": "huò", "gl": "or"},
+      {"zh": "周五", "py": "zhōuwǔ", "gl": "Friday"},
+      {"zh": "才", "py": "cái", "gl": "not until"},
+      {"zh": "到", "py": "dào", "gl": "arrive"},
+      {"zh": "，"},
+      {"zh": "简直", "py": "jiǎnzhí", "gl": "simply"},
+      {"zh": "遥遥无期", "py": "yáoyáowúqī", "gl": "endlessly far off"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s020",
+     "zh": "说实话，学生们写作考试还没考完，也许不配吃零食。",
+     "en": "To be honest, the students hadn't finished their writing exam yet, so maybe they didn't deserve snacks.",
+     "segments": [
+      {"zh": "说实话", "py": "shuōshíhuà", "gl": "to be honest"},
+      {"zh": "，"},
+      {"zh": "学生们", "py": "xuéshengmen", "gl": "students"},
+      {"zh": "写作", "py": "xiězuò", "gl": "writing"},
+      {"zh": "考试", "py": "kǎoshì", "gl": "exam"},
+      {"zh": "还", "py": "hái", "gl": "still"},
+      {"zh": "没", "py": "méi", "gl": "not"},
+      {"zh": "考完", "py": "kǎowán", "gl": "finish (exam)"},
+      {"zh": "，"},
+      {"zh": "也许", "py": "yěxǔ", "gl": "maybe"},
+      {"zh": "不配", "py": "búpèi", "gl": "not deserve"},
+      {"zh": "吃", "py": "chī", "gl": "eat"},
+      {"zh": "零食", "py": "língshí", "gl": "snacks"},
+      {"zh": "。"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p9",
+   "type": "heading",
+   "sentences": [
+    {
+     "id": "s021",
+     "zh": "医疗、规章与“键盘侠”",
+     "en": "Healthcare, Regulations and \"Keyboard Warriors\"",
+     "segments": [
+      {"zh": "医疗", "py": "yīliáo", "gl": "healthcare"},
+      {"zh": "、"},
+      {"zh": "规章", "py": "guīzhāng", "gl": "regulations"},
+      {"zh": "与", "py": "yǔ", "gl": "and"},
+      {"zh": "“"},
+      {"zh": "键盘侠", "py": "jiànpánxiá", "gl": "keyboard warrior"},
+      {"zh": "”"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p10",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s022",
+     "zh": "《华尔街日报》既登过夸加拿大医疗的文章，也登过骂它一团糟的评论。",
+     "en": "The Wall Street Journal has run articles praising Canadian healthcare, and also opinion pieces calling it a mess.",
+     "segments": [
+      {"zh": "《"},
+      {"zh": "华尔街日报", "py": "Huá'ěrjiē Rìbào", "gl": "Wall Street Journal"},
+      {"zh": "》"},
+      {"zh": "既", "py": "jì", "gl": "both"},
+      {"zh": "登", "py": "dēng", "gl": "publish"},
+      {"zh": "过", "py": "guo", "gl": "(past experience)"},
+      {"zh": "夸", "py": "kuā", "gl": "praise"},
+      {"zh": "加拿大", "py": "Jiānádà", "gl": "Canada"},
+      {"zh": "医疗", "py": "yīliáo", "gl": "healthcare"},
+      {"zh": "的", "py": "de", "gl": "(modifier marker)"},
+      {"zh": "文章", "py": "wénzhāng", "gl": "article"},
+      {"zh": "，"},
+      {"zh": "也", "py": "yě", "gl": "also"},
+      {"zh": "登", "py": "dēng", "gl": "publish"},
+      {"zh": "过", "py": "guo", "gl": "(past experience)"},
+      {"zh": "骂", "py": "mà", "gl": "criticize harshly"},
+      {"zh": "它", "py": "tā", "gl": "it"},
+      {"zh": "一团糟", "py": "yìtuánzāo", "gl": "a total mess"},
+      {"zh": "的", "py": "de", "gl": "(modifier marker)"},
+      {"zh": "评论", "py": "pínglùn", "gl": "opinion piece"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s023",
+     "zh": "史蒂文认识的人，有的等手术等了几个月甚至几年，最后只好自费。",
+     "en": "Some people Steven knows waited months or even years for surgery and ended up having to pay for it themselves.",
+     "segments": [
+      {"zh": "史蒂文", "py": "Shǐdìwén", "gl": "Steven"},
+      {"zh": "认识", "py": "rènshi", "gl": "know"},
+      {"zh": "的", "py": "de", "gl": "(modifier marker)"},
+      {"zh": "人", "py": "rén", "gl": "people"},
+      {"zh": "，"},
+      {"zh": "有的", "py": "yǒude", "gl": "some"},
+      {"zh": "等", "py": "děng", "gl": "wait for"},
+      {"zh": "手术", "py": "shǒushù", "gl": "surgery"},
+      {"zh": "等", "py": "děng", "gl": "wait"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "几", "py": "jǐ", "gl": "several"},
+      {"zh": "个", "py": "ge", "gl": "(measure word)"},
+      {"zh": "月", "py": "yuè", "gl": "month"},
+      {"zh": "甚至", "py": "shènzhì", "gl": "even"},
+      {"zh": "几", "py": "jǐ", "gl": "several"},
+      {"zh": "年", "py": "nián", "gl": "year"},
+      {"zh": "，"},
+      {"zh": "最后", "py": "zuìhòu", "gl": "in the end"},
+      {"zh": "只好", "py": "zhǐhǎo", "gl": "had no choice but"},
+      {"zh": "自费", "py": "zìfèi", "gl": "pay oneself"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s024",
+     "zh": "在中国，看病样样要付钱，但再加上飞快的快递、便宜的牙科和三年建成的高铁，中国看起来一路领先。",
+     "en": "In China, you pay for everything when you see a doctor, but add lightning-fast deliveries, cheap dentistry and high-speed rail built in three years, and China seems to be way ahead.",
+     "segments": [
+      {"zh": "在", "py": "zài", "gl": "in"},
+      {"zh": "中国", "py": "Zhōngguó", "gl": "China"},
+      {"zh": "，"},
+      {"zh": "看病", "py": "kànbìng", "gl": "see a doctor"},
+      {"zh": "样样", "py": "yàngyàng", "gl": "everything"},
+      {"zh": "要", "py": "yào", "gl": "need to"},
+      {"zh": "付钱", "py": "fùqián", "gl": "pay"},
+      {"zh": "，"},
+      {"zh": "但", "py": "dàn", "gl": "but"},
+      {"zh": "再", "py": "zài", "gl": "further"},
+      {"zh": "加上", "py": "jiāshang", "gl": "add"},
+      {"zh": "飞快", "py": "fēikuài", "gl": "lightning-fast"},
+      {"zh": "的", "py": "de", "gl": "(modifier marker)"},
+      {"zh": "快递", "py": "kuàidì", "gl": "delivery"},
+      {"zh": "、"},
+      {"zh": "便宜", "py": "piányi", "gl": "cheap"},
+      {"zh": "的", "py": "de", "gl": "(modifier marker)"},
+      {"zh": "牙科", "py": "yákē", "gl": "dentistry"},
+      {"zh": "和", "py": "hé", "gl": "and"},
+      {"zh": "三", "py": "sān", "gl": "three"},
+      {"zh": "年", "py": "nián", "gl": "year"},
+      {"zh": "建成", "py": "jiànchéng", "gl": "be built"},
+      {"zh": "的", "py": "de", "gl": "(modifier marker)"},
+      {"zh": "高铁", "py": "gāotiě", "gl": "high-speed rail"},
+      {"zh": "，"},
+      {"zh": "中国", "py": "Zhōngguó", "gl": "China"},
+      {"zh": "看起来", "py": "kànqilai", "gl": "seem"},
+      {"zh": "一路", "py": "yílù", "gl": "all the way"},
+      {"zh": "领先", "py": "lǐngxiān", "gl": "lead"},
+      {"zh": "。"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p11",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s025",
+     "zh": "那条领英帖子把原因归结为“不同的法规、征地程序、环保要求和政治体制”。",
+     "en": "That LinkedIn post put it down to \"different regulations, land acquisition processes, environmental requirements and political systems.\"",
+     "segments": [
+      {"zh": "那", "py": "nà", "gl": "that"},
+      {"zh": "条", "py": "tiáo", "gl": "(measure word for posts)"},
+      {"zh": "领英", "py": "Lǐngyīng", "gl": "LinkedIn"},
+      {"zh": "帖子", "py": "tiězi", "gl": "post"},
+      {"zh": "把", "py": "bǎ", "gl": "(marks object)"},
+      {"zh": "原因", "py": "yuányīn", "gl": "reason"},
+      {"zh": "归结", "py": "guījié", "gl": "attribute"},
+      {"zh": "为", "py": "wéi", "gl": "as"},
+      {"zh": "“"},
+      {"zh": "不同", "py": "bùtóng", "gl": "different"},
+      {"zh": "的", "py": "de", "gl": "(modifier marker)"},
+      {"zh": "法规", "py": "fǎguī", "gl": "regulations"},
+      {"zh": "、"},
+      {"zh": "征地", "py": "zhēngdì", "gl": "land acquisition"},
+      {"zh": "程序", "py": "chéngxù", "gl": "process"},
+      {"zh": "、"},
+      {"zh": "环保", "py": "huánbǎo", "gl": "environmental protection"},
+      {"zh": "要求", "py": "yāoqiú", "gl": "requirement"},
+      {"zh": "和", "py": "hé", "gl": "and"},
+      {"zh": "政治", "py": "zhèngzhì", "gl": "political"},
+      {"zh": "体制", "py": "tǐzhì", "gl": "system"},
+      {"zh": "”"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s026",
+     "zh": "史蒂文回复说，这一句话就全解释了。",
+     "en": "Steven replied that this one sentence explains it all.",
+     "segments": [
+      {"zh": "史蒂文", "py": "Shǐdìwén", "gl": "Steven"},
+      {"zh": "回复", "py": "huífù", "gl": "reply"},
+      {"zh": "说", "py": "shuō", "gl": "say"},
+      {"zh": "，"},
+      {"zh": "这", "py": "zhè", "gl": "this"},
+      {"zh": "一", "py": "yí", "gl": "one"},
+      {"zh": "句", "py": "jù", "gl": "(measure word for sentences)"},
+      {"zh": "话", "py": "huà", "gl": "sentence"},
+      {"zh": "就", "py": "jiù", "gl": "just"},
+      {"zh": "全", "py": "quán", "gl": "completely"},
+      {"zh": "解释", "py": "jiěshì", "gl": "explain"},
+      {"zh": "了", "py": "le", "gl": "(change of state)"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s027",
+     "zh": "加拿大什么事都要公开辩论。",
+     "en": "In Canada, everything has to be debated publicly.",
+     "segments": [
+      {"zh": "加拿大", "py": "Jiānádà", "gl": "Canada"},
+      {"zh": "什么", "py": "shénme", "gl": "any"},
+      {"zh": "事", "py": "shì", "gl": "matter"},
+      {"zh": "都", "py": "dōu", "gl": "all"},
+      {"zh": "要", "py": "yào", "gl": "must"},
+      {"zh": "公开", "py": "gōngkāi", "gl": "publicly"},
+      {"zh": "辩论", "py": "biànlùn", "gl": "debate"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s028",
+     "zh": "他的一位表哥八年来一直转发“特鲁多被发现还活着”的梗图。",
+     "en": "One of his cousins has been sharing \"Trudeau found alive\" memes for eight years.",
+     "segments": [
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "一", "py": "yí", "gl": "one"},
+      {"zh": "位", "py": "wèi", "gl": "(polite measure word)"},
+      {"zh": "表哥", "py": "biǎogē", "gl": "cousin"},
+      {"zh": "八", "py": "bā", "gl": "eight"},
+      {"zh": "年", "py": "nián", "gl": "year"},
+      {"zh": "来", "py": "lái", "gl": "for (the past)"},
+      {"zh": "一直", "py": "yìzhí", "gl": "continuously"},
+      {"zh": "转发", "py": "zhuǎnfā", "gl": "share"},
+      {"zh": "“"},
+      {"zh": "特鲁多", "py": "Tèlǔduō", "gl": "Trudeau"},
+      {"zh": "被", "py": "bèi", "gl": "(passive marker)"},
+      {"zh": "发现", "py": "fāxiàn", "gl": "discover"},
+      {"zh": "还", "py": "hái", "gl": "still"},
+      {"zh": "活着", "py": "huózhe", "gl": "alive"},
+      {"zh": "”"},
+      {"zh": "的", "py": "de", "gl": "(modifier marker)"},
+      {"zh": "梗图", "py": "gěngtú", "gl": "meme"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s029",
+     "zh": "“在这儿可不行。”",
+     "en": "\"That wouldn't fly here.\"",
+     "segments": [
+      {"zh": "“"},
+      {"zh": "在", "py": "zài", "gl": "in"},
+      {"zh": "这儿", "py": "zhèr", "gl": "here"},
+      {"zh": "可", "py": "kě", "gl": "(emphasis)"},
+      {"zh": "不行", "py": "bùxíng", "gl": "not okay"},
+      {"zh": "。"},
+      {"zh": "”"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p12",
+   "type": "heading",
+   "sentences": [
+    {
+     "id": "s030",
+     "zh": "工作、竞争与海外华人",
+     "en": "Work, Competition, and Overseas Chinese",
+     "segments": [
+      {"zh": "工作", "py": "gōngzuò", "gl": "work"},
+      {"zh": "、"},
+      {"zh": "竞争", "py": "jìngzhēng", "gl": "competition"},
+      {"zh": "与", "py": "yǔ", "gl": "and"},
+      {"zh": "海外", "py": "hǎiwài", "gl": "overseas"},
+      {"zh": "华人", "py": "Huárén", "gl": "ethnic Chinese"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p13",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s031",
+     "zh": "你想要职场保障和失业保险，还是愿意随时被取代？",
+     "en": "Do you want job security and unemployment insurance, or are you willing to be replaced at any moment?",
+     "segments": [
+      {"zh": "你", "py": "nǐ", "gl": "you"},
+      {"zh": "想要", "py": "xiǎngyào", "gl": "want"},
+      {"zh": "职场", "py": "zhíchǎng", "gl": "workplace"},
+      {"zh": "保障", "py": "bǎozhàng", "gl": "security"},
+      {"zh": "和", "py": "hé", "gl": "and"},
+      {"zh": "失业", "py": "shīyè", "gl": "unemployment"},
+      {"zh": "保险", "py": "bǎoxiǎn", "gl": "insurance"},
+      {"zh": "，"},
+      {"zh": "还是", "py": "háishi", "gl": "or"},
+      {"zh": "愿意", "py": "yuànyì", "gl": "be willing"},
+      {"zh": "随时", "py": "suíshí", "gl": "at any time"},
+      {"zh": "被", "py": "bèi", "gl": "(passive marker)"},
+      {"zh": "取代", "py": "qǔdài", "gl": "replace"},
+      {"zh": "？"}
+     ]
+    },
+    {
+     "id": "s032",
+     "zh": "在中国，如果建筑工人撒手不干，表哥或邻居马上就顶上来。",
+     "en": "In China, if a construction worker walks off the job, a cousin or neighbor immediately steps in to take their place.",
+     "segments": [
+      {"zh": "在", "py": "zài", "gl": "in"},
+      {"zh": "中国", "py": "Zhōngguó", "gl": "China"},
+      {"zh": "，"},
+      {"zh": "如果", "py": "rúguǒ", "gl": "if"},
+      {"zh": "建筑", "py": "jiànzhù", "gl": "construction"},
+      {"zh": "工人", "py": "gōngrén", "gl": "worker"},
+      {"zh": "撒手不干", "py": "sāshǒubúgàn", "gl": "quit; walk away"},
+      {"zh": "，"},
+      {"zh": "表哥", "py": "biǎogē", "gl": "older cousin"},
+      {"zh": "或", "py": "huò", "gl": "or"},
+      {"zh": "邻居", "py": "línjū", "gl": "neighbor"},
+      {"zh": "马上", "py": "mǎshàng", "gl": "immediately"},
+      {"zh": "就", "py": "jiù", "gl": "then"},
+      {"zh": "顶上来", "py": "dǐngshànglai", "gl": "step in; fill in"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s033",
+     "zh": "而在加拿大碰到中国大陆的留学生，基本可以断定他们家境富裕。",
+     "en": "Whereas in Canada, if you meet international students from mainland China, you can basically conclude that their families are wealthy.",
+     "segments": [
+      {"zh": "而", "py": "ér", "gl": "whereas"},
+      {"zh": "在", "py": "zài", "gl": "in"},
+      {"zh": "加拿大", "py": "Jiānádà", "gl": "Canada"},
+      {"zh": "碰到", "py": "pèngdào", "gl": "run into"},
+      {"zh": "中国大陆", "py": "Zhōngguó Dàlù", "gl": "mainland China"},
+      {"zh": "的", "py": "de", "gl": "(possessive particle)"},
+      {"zh": "留学生", "py": "liúxuéshēng", "gl": "international students"},
+      {"zh": "，"},
+      {"zh": "基本", "py": "jīběn", "gl": "basically"},
+      {"zh": "可以", "py": "kěyǐ", "gl": "can"},
+      {"zh": "断定", "py": "duàndìng", "gl": "conclude"},
+      {"zh": "他们", "py": "tāmen", "gl": "they"},
+      {"zh": "家境", "py": "jiājìng", "gl": "family circumstances"},
+      {"zh": "富裕", "py": "fùyù", "gl": "wealthy"},
+      {"zh": "。"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p14",
+   "type": "heading",
+   "sentences": [
+    {
+     "id": "s034",
+     "zh": "麦当劳、星巴克与利润空间",
+     "en": "McDonald's, Starbucks and Profit Margins",
+     "segments": [
+      {"zh": "麦当劳", "py": "Màidāngláo", "gl": "McDonald's"},
+      {"zh": "、"},
+      {"zh": "星巴克", "py": "Xīngbākè", "gl": "Starbucks"},
+      {"zh": "与", "py": "yǔ", "gl": "and"},
+      {"zh": "利润", "py": "lìrùn", "gl": "profit"},
+      {"zh": "空间", "py": "kōngjiān", "gl": "margin; room"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p15",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s035",
+     "zh": "在中国，星巴克员工时薪大约 30 元。",
+     "en": "In China, Starbucks employees earn about 30 yuan an hour.",
+     "segments": [
+      {"zh": "在", "py": "zài", "gl": "in"},
+      {"zh": "中国", "py": "Zhōngguó", "gl": "China"},
+      {"zh": "，"},
+      {"zh": "星巴克", "py": "Xīngbākè", "gl": "Starbucks"},
+      {"zh": "员工", "py": "yuángōng", "gl": "employees"},
+      {"zh": "时薪", "py": "shíxīn", "gl": "hourly wage"},
+      {"zh": "大约", "py": "dàyuē", "gl": "about"},
+      {"zh": " "},
+      {"zh": "30"},
+      {"zh": " "},
+      {"zh": "元", "py": "yuán", "gl": "yuan"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s036",
+     "zh": "纸面上每周工作 40 小时，实际排班却从四小时到十二小时不等。",
+     "en": "On paper it's 40 hours a week, but actual shifts range anywhere from four to twelve hours.",
+     "segments": [
+      {"zh": "纸面上", "py": "zhǐmiàn shang", "gl": "on paper"},
+      {"zh": "每周", "py": "měi zhōu", "gl": "every week"},
+      {"zh": "工作", "py": "gōngzuò", "gl": "work"},
+      {"zh": " "},
+      {"zh": "40"},
+      {"zh": " "},
+      {"zh": "小时", "py": "xiǎoshí", "gl": "hours"},
+      {"zh": "，"},
+      {"zh": "实际", "py": "shíjì", "gl": "actual"},
+      {"zh": "排班", "py": "páibān", "gl": "shift scheduling"},
+      {"zh": "却", "py": "què", "gl": "but"},
+      {"zh": "从", "py": "cóng", "gl": "from"},
+      {"zh": "四", "py": "sì", "gl": "four"},
+      {"zh": "小时", "py": "xiǎoshí", "gl": "hours"},
+      {"zh": "到", "py": "dào", "gl": "to"},
+      {"zh": "十二", "py": "shí'èr", "gl": "twelve"},
+      {"zh": "小时", "py": "xiǎoshí", "gl": "hours"},
+      {"zh": "不等", "py": "bùděng", "gl": "varying"},
+      {"zh": "。"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p16",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s037",
+     "zh": "在加拿大，一杯大杯滴滤咖啡 3 到 3.5 加元，还能免费续杯，员工时薪约 17 到 20 加元。",
+     "en": "In Canada, a large drip coffee costs 3 to 3.5 Canadian dollars with free refills, and employees earn about 17 to 20 Canadian dollars an hour.",
+     "segments": [
+      {"zh": "在", "py": "zài", "gl": "in"},
+      {"zh": "加拿大", "py": "Jiānádà", "gl": "Canada"},
+      {"zh": "，"},
+      {"zh": "一", "py": "yì", "gl": "one"},
+      {"zh": "杯", "py": "bēi", "gl": "cup (measure word)"},
+      {"zh": "大杯", "py": "dàbēi", "gl": "large (cup size)"},
+      {"zh": "滴滤", "py": "dīlǜ", "gl": "drip-filtered"},
+      {"zh": "咖啡", "py": "kāfēi", "gl": "coffee"},
+      {"zh": " "},
+      {"zh": "3"},
+      {"zh": " "},
+      {"zh": "到", "py": "dào", "gl": "to"},
+      {"zh": " "},
+      {"zh": "3.5"},
+      {"zh": " "},
+      {"zh": "加元", "py": "jiāyuán", "gl": "Canadian dollars"},
+      {"zh": "，"},
+      {"zh": "还", "py": "hái", "gl": "also"},
+      {"zh": "能", "py": "néng", "gl": "can"},
+      {"zh": "免费", "py": "miǎnfèi", "gl": "free of charge"},
+      {"zh": "续杯", "py": "xùbēi", "gl": "refill"},
+      {"zh": "，"},
+      {"zh": "员工", "py": "yuángōng", "gl": "employees"},
+      {"zh": "时薪", "py": "shíxīn", "gl": "hourly wage"},
+      {"zh": "约", "py": "yuē", "gl": "about"},
+      {"zh": " "},
+      {"zh": "17"},
+      {"zh": " "},
+      {"zh": "到", "py": "dào", "gl": "to"},
+      {"zh": " "},
+      {"zh": "20"},
+      {"zh": " "},
+      {"zh": "加元", "py": "jiāyuán", "gl": "Canadian dollars"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s038",
+     "zh": "在这里，一杯大杯美式要 30 元，差不多是一个员工一小时的工资。",
+     "en": "Here, a large Americano costs 30 yuan, roughly an employee's wage for one hour.",
+     "segments": [
+      {"zh": "在", "py": "zài", "gl": "in"},
+      {"zh": "这里", "py": "zhèlǐ", "gl": "here"},
+      {"zh": "，"},
+      {"zh": "一", "py": "yì", "gl": "one"},
+      {"zh": "杯", "py": "bēi", "gl": "cup (measure word)"},
+      {"zh": "大杯", "py": "dàbēi", "gl": "large (cup size)"},
+      {"zh": "美式", "py": "měishì", "gl": "Americano"},
+      {"zh": "要", "py": "yào", "gl": "costs"},
+      {"zh": " "},
+      {"zh": "30"},
+      {"zh": " "},
+      {"zh": "元", "py": "yuán", "gl": "yuan"},
+      {"zh": "，"},
+      {"zh": "差不多", "py": "chàbuduō", "gl": "almost; roughly"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "一", "py": "yí", "gl": "one"},
+      {"zh": "个", "py": "ge", "gl": "(measure word)"},
+      {"zh": "员工", "py": "yuángōng", "gl": "employee"},
+      {"zh": "一", "py": "yì", "gl": "one"},
+      {"zh": "小时", "py": "xiǎoshí", "gl": "hour"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "工资", "py": "gōngzī", "gl": "wage"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s039",
+     "zh": "“他们能按西方的价格卖，却只付中国的最低工资。”",
+     "en": "\"They can sell at Western prices but only pay China's minimum wage.\"",
+     "segments": [
+      {"zh": "“"},
+      {"zh": "他们", "py": "tāmen", "gl": "they"},
+      {"zh": "能", "py": "néng", "gl": "can"},
+      {"zh": "按", "py": "àn", "gl": "according to"},
+      {"zh": "西方", "py": "Xīfāng", "gl": "Western"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "价格", "py": "jiàgé", "gl": "prices"},
+      {"zh": "卖", "py": "mài", "gl": "sell"},
+      {"zh": "，"},
+      {"zh": "却", "py": "què", "gl": "but"},
+      {"zh": "只", "py": "zhǐ", "gl": "only"},
+      {"zh": "付", "py": "fù", "gl": "pay"},
+      {"zh": "中国", "py": "Zhōngguó", "gl": "China"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "最低", "py": "zuìdī", "gl": "minimum"},
+      {"zh": "工资", "py": "gōngzī", "gl": "wage"},
+      {"zh": "。"},
+      {"zh": "”"}
+     ]
+    },
+    {
+     "id": "s040",
+     "zh": "不过史蒂文还是爱喝他们的咖啡。",
+     "en": "Still, Steven loves their coffee.",
+     "segments": [
+      {"zh": "不过", "py": "búguò", "gl": "however"},
+      {"zh": "史蒂文", "py": "Shǐdìwén", "gl": "Steven"},
+      {"zh": "还是", "py": "háishi", "gl": "still"},
+      {"zh": "爱", "py": "ài", "gl": "love"},
+      {"zh": "喝", "py": "hē", "gl": "drink"},
+      {"zh": "他们", "py": "tāmen", "gl": "their"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "咖啡", "py": "kāfēi", "gl": "coffee"},
+      {"zh": "。"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p17",
+   "type": "heading",
+   "sentences": [
+    {
+     "id": "s041",
+     "zh": "生活成本与网上赚钱",
+     "en": "Cost of Living and Making Money Online",
+     "segments": [
+      {"zh": "生活", "py": "shēnghuó", "gl": "living"},
+      {"zh": "成本", "py": "chéngběn", "gl": "cost"},
+      {"zh": "与", "py": "yǔ", "gl": "and"},
+      {"zh": "网上", "py": "wǎngshàng", "gl": "online"},
+      {"zh": "赚钱", "py": "zhuànqián", "gl": "make money"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p18",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s042",
+     "zh": "加拿大贵，一部分是因为它提供的东西多，工会也包括在内。",
+     "en": "Canada is expensive partly because it provides a lot, and that includes labor unions.",
+     "segments": [
+      {"zh": "加拿大", "py": "Jiānádà", "gl": "Canada"},
+      {"zh": "贵", "py": "guì", "gl": "expensive"},
+      {"zh": "，"},
+      {"zh": "一部分", "py": "yí bùfen", "gl": "partly"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "因为", "py": "yīnwèi", "gl": "because"},
+      {"zh": "它", "py": "tā", "gl": "it"},
+      {"zh": "提供", "py": "tígōng", "gl": "provide"},
+      {"zh": "的", "py": "de", "gl": "(modifier particle)"},
+      {"zh": "东西", "py": "dōngxi", "gl": "things"},
+      {"zh": "多", "py": "duō", "gl": "many"},
+      {"zh": "，"},
+      {"zh": "工会", "py": "gōnghuì", "gl": "labor unions"},
+      {"zh": "也", "py": "yě", "gl": "also"},
+      {"zh": "包括在内", "py": "bāokuò zài nèi", "gl": "included"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s043",
+     "zh": "对史蒂文来说，最大的不同是：在加拿大，靠 YouTube、TikTok 和品牌合作就能在网上谋生；而在中国，普通人很难做到。",
+     "en": "For Steven, the biggest difference is this: in Canada, you can make a living online through YouTube, TikTok, and brand deals, while in China it's very hard for ordinary people to do that.",
+     "segments": [
+      {"zh": "对", "py": "duì", "gl": "for"},
+      {"zh": "史蒂文", "py": "Shǐdìwén", "gl": "Steven"},
+      {"zh": "来说", "py": "láishuō", "gl": "(as for)"},
+      {"zh": "，"},
+      {"zh": "最大", "py": "zuìdà", "gl": "biggest"},
+      {"zh": "的", "py": "de", "gl": "(modifier particle)"},
+      {"zh": "不同", "py": "bùtóng", "gl": "difference"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "："},
+      {"zh": "在", "py": "zài", "gl": "in"},
+      {"zh": "加拿大", "py": "Jiānádà", "gl": "Canada"},
+      {"zh": "，"},
+      {"zh": "靠", "py": "kào", "gl": "rely on"},
+      {"zh": " "},
+      {"zh": "YouTube"},
+      {"zh": "、"},
+      {"zh": "TikTok"},
+      {"zh": " "},
+      {"zh": "和", "py": "hé", "gl": "and"},
+      {"zh": "品牌", "py": "pǐnpái", "gl": "brand"},
+      {"zh": "合作", "py": "hézuò", "gl": "partnership"},
+      {"zh": "就", "py": "jiù", "gl": "then"},
+      {"zh": "能", "py": "néng", "gl": "can"},
+      {"zh": "在", "py": "zài", "gl": "on"},
+      {"zh": "网上", "py": "wǎngshàng", "gl": "online"},
+      {"zh": "谋生", "py": "móushēng", "gl": "make a living"},
+      {"zh": "；"},
+      {"zh": "而", "py": "ér", "gl": "whereas"},
+      {"zh": "在", "py": "zài", "gl": "in"},
+      {"zh": "中国", "py": "Zhōngguó", "gl": "China"},
+      {"zh": "，"},
+      {"zh": "普通人", "py": "pǔtōngrén", "gl": "ordinary people"},
+      {"zh": "很", "py": "hěn", "gl": "very"},
+      {"zh": "难", "py": "nán", "gl": "difficult"},
+      {"zh": "做到", "py": "zuòdào", "gl": "achieve"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s044",
+     "zh": "所以中国并非不宜居，只是便宜自有便宜的道理。",
+     "en": "So it's not that China isn't a good place to live; it's just that cheap things are cheap for a reason.",
+     "segments": [
+      {"zh": "所以", "py": "suǒyǐ", "gl": "so"},
+      {"zh": "中国", "py": "Zhōngguó", "gl": "China"},
+      {"zh": "并非", "py": "bìngfēi", "gl": "is not"},
+      {"zh": "不", "py": "bù", "gl": "not"},
+      {"zh": "宜居", "py": "yíjū", "gl": "livable"},
+      {"zh": "，"},
+      {"zh": "只是", "py": "zhǐshì", "gl": "it's just"},
+      {"zh": "便宜", "py": "piányi", "gl": "cheapness"},
+      {"zh": "自有", "py": "zìyǒu", "gl": "naturally has"},
+      {"zh": "便宜", "py": "piányi", "gl": "cheap"},
+      {"zh": "的", "py": "de", "gl": "(modifier particle)"},
+      {"zh": "道理", "py": "dàolǐ", "gl": "reason"},
+      {"zh": "。"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p19",
+   "type": "heading",
+   "sentences": [
+    {
+     "id": "s045",
+     "zh": "人民币与汇款回国",
+     "en": "RMB and Sending Money Home",
+     "segments": [
+      {"zh": "人民币", "py": "rénmínbì", "gl": "RMB"},
+      {"zh": "与", "py": "yǔ", "gl": "and"},
+      {"zh": "汇款", "py": "huìkuǎn", "gl": "remitting money"},
+      {"zh": "回国", "py": "huíguó", "gl": "back home"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p20",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s046",
+     "zh": "以前史蒂文把人民币除以五就是加元，现在是 4.67，他正犹豫现在是不是汇钱回国的好时机。",
+     "en": "Steven used to divide RMB by five to get Canadian dollars, but now it's 4.67, and he's wondering whether now is a good time to send money home.",
+     "segments": [
+      {"zh": "以前", "py": "yǐqián", "gl": "before"},
+      {"zh": "史蒂文", "py": "Shǐdìwén", "gl": "Steven"},
+      {"zh": "把", "py": "bǎ", "gl": "(object marker)"},
+      {"zh": "人民币", "py": "rénmínbì", "gl": "RMB"},
+      {"zh": "除以", "py": "chúyǐ", "gl": "divided by"},
+      {"zh": "五", "py": "wǔ", "gl": "five"},
+      {"zh": "就是", "py": "jiùshì", "gl": "then is"},
+      {"zh": "加元", "py": "jiāyuán", "gl": "Canadian dollars"},
+      {"zh": "，"},
+      {"zh": "现在", "py": "xiànzài", "gl": "now"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": " "},
+      {"zh": "4.67"},
+      {"zh": "，"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "正", "py": "zhèng", "gl": "(in progress)"},
+      {"zh": "犹豫", "py": "yóuyù", "gl": "hesitating"},
+      {"zh": "现在", "py": "xiànzài", "gl": "now"},
+      {"zh": "是不是", "py": "shìbushì", "gl": "whether or not"},
+      {"zh": "汇钱", "py": "huìqián", "gl": "send money"},
+      {"zh": "回国", "py": "huíguó", "gl": "back home"},
+      {"zh": "的", "py": "de", "gl": "(modifier marker)"},
+      {"zh": "好", "py": "hǎo", "gl": "good"},
+      {"zh": "时机", "py": "shíjī", "gl": "timing"},
+      {"zh": "。"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p21",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s047",
+     "zh": "加拿大有免税储蓄账户（TFSA）、注册退休储蓄计划（RRSP）和养老金，而这里很少有人信任股市。",
+     "en": "Canada has the Tax-Free Savings Account (TFSA), the Registered Retirement Savings Plan (RRSP), and pensions, while here few people trust the stock market.",
+     "segments": [
+      {"zh": "加拿大", "py": "Jiānádà", "gl": "Canada"},
+      {"zh": "有", "py": "yǒu", "gl": "has"},
+      {"zh": "免税", "py": "miǎnshuì", "gl": "tax-free"},
+      {"zh": "储蓄", "py": "chǔxù", "gl": "savings"},
+      {"zh": "账户", "py": "zhànghù", "gl": "account"},
+      {"zh": "（"},
+      {"zh": "TFSA"},
+      {"zh": "）"},
+      {"zh": "、"},
+      {"zh": "注册", "py": "zhùcè", "gl": "registered"},
+      {"zh": "退休", "py": "tuìxiū", "gl": "retirement"},
+      {"zh": "储蓄", "py": "chǔxù", "gl": "savings"},
+      {"zh": "计划", "py": "jìhuà", "gl": "plan"},
+      {"zh": "（"},
+      {"zh": "RRSP"},
+      {"zh": "）"},
+      {"zh": "和", "py": "hé", "gl": "and"},
+      {"zh": "养老金", "py": "yǎnglǎojīn", "gl": "pension"},
+      {"zh": "，"},
+      {"zh": "而", "py": "ér", "gl": "whereas"},
+      {"zh": "这里", "py": "zhèlǐ", "gl": "here"},
+      {"zh": "很少", "py": "hěn shǎo", "gl": "very few"},
+      {"zh": "有人", "py": "yǒurén", "gl": "people"},
+      {"zh": "信任", "py": "xìnrèn", "gl": "trust"},
+      {"zh": "股市", "py": "gǔshì", "gl": "stock market"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s048",
+     "zh": "这不算投资建议，但他会在国内持有派息的银行股。",
+     "en": "This isn't investment advice, but back home he would hold dividend-paying bank stocks.",
+     "segments": [
+      {"zh": "这", "py": "zhè", "gl": "this"},
+      {"zh": "不算", "py": "búsuàn", "gl": "doesn't count as"},
+      {"zh": "投资", "py": "tóuzī", "gl": "investment"},
+      {"zh": "建议", "py": "jiànyì", "gl": "advice"},
+      {"zh": "，"},
+      {"zh": "但", "py": "dàn", "gl": "but"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "会", "py": "huì", "gl": "would"},
+      {"zh": "在", "py": "zài", "gl": "in"},
+      {"zh": "国内", "py": "guónèi", "gl": "his home country"},
+      {"zh": "持有", "py": "chíyǒu", "gl": "hold"},
+      {"zh": "派息", "py": "pàixī", "gl": "dividend-paying"},
+      {"zh": "的", "py": "de", "gl": "(modifier marker)"},
+      {"zh": "银行股", "py": "yínhánggǔ", "gl": "bank stocks"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s049",
+     "zh": "还要记住：“你永远不会成为中国人。”",
+     "en": "Also remember: \"You will never become Chinese.\"",
+     "segments": [
+      {"zh": "还要", "py": "hái yào", "gl": "also must"},
+      {"zh": "记住", "py": "jìzhu", "gl": "remember"},
+      {"zh": "："},
+      {"zh": "“"},
+      {"zh": "你", "py": "nǐ", "gl": "you"},
+      {"zh": "永远", "py": "yǒngyuǎn", "gl": "forever"},
+      {"zh": "不会", "py": "búhuì", "gl": "will not"},
+      {"zh": "成为", "py": "chéngwéi", "gl": "become"},
+      {"zh": "中国人", "py": "Zhōngguórén", "gl": "Chinese person"},
+      {"zh": "。"},
+      {"zh": "”"}
+     ]
+    },
+    {
+     "id": "s050",
+     "zh": "就算两个外国人在这儿生下孩子，孩子也拿不到中国护照。",
+     "en": "Even if two foreigners have a child here, the child can't get a Chinese passport.",
+     "segments": [
+      {"zh": "就算", "py": "jiùsuàn", "gl": "even if"},
+      {"zh": "两个", "py": "liǎng ge", "gl": "two"},
+      {"zh": "外国人", "py": "wàiguórén", "gl": "foreigners"},
+      {"zh": "在", "py": "zài", "gl": "at"},
+      {"zh": "这儿", "py": "zhèr", "gl": "here"},
+      {"zh": "生下", "py": "shēngxià", "gl": "give birth to"},
+      {"zh": "孩子", "py": "háizi", "gl": "child"},
+      {"zh": "，"},
+      {"zh": "孩子", "py": "háizi", "gl": "child"},
+      {"zh": "也", "py": "yě", "gl": "still"},
+      {"zh": "拿不到", "py": "nábudào", "gl": "can't get"},
+      {"zh": "中国", "py": "Zhōngguó", "gl": "Chinese"},
+      {"zh": "护照", "py": "hùzhào", "gl": "passport"},
+      {"zh": "。"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p22",
+   "type": "heading",
+   "sentences": [
+    {
+     "id": "s051",
+     "zh": "合同谈话",
+     "en": "Contract Talk",
+     "segments": [
+      {"zh": "合同", "py": "hétong", "gl": "contract"},
+      {"zh": "谈话", "py": "tánhuà", "gl": "talk"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p23",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s052",
+     "zh": "今天早上，史蒂文的一位系主任问起他 2027 到 2028 年的打算，问他愿不愿意签两年合同。",
+     "en": "This morning, one of Steven's department heads asked about his plans for 2027 to 2028 and whether he would be willing to sign a two-year contract.",
+     "segments": [
+      {"zh": "今天", "py": "jīntiān", "gl": "today"},
+      {"zh": "早上", "py": "zǎoshang", "gl": "morning"},
+      {"zh": "，"},
+      {"zh": "史蒂文", "py": "Shǐdìwén", "gl": "Steven"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "一位", "py": "yíwèi", "gl": "one (polite)"},
+      {"zh": "系主任", "py": "xìzhǔrèn", "gl": "department head"},
+      {"zh": "问起", "py": "wènqǐ", "gl": "ask about"},
+      {"zh": "他", "py": "tā", "gl": "his"},
+      {"zh": " "},
+      {"zh": "2027"},
+      {"zh": " "},
+      {"zh": "到", "py": "dào", "gl": "to"},
+      {"zh": " "},
+      {"zh": "2028"},
+      {"zh": " "},
+      {"zh": "年", "py": "nián", "gl": "year"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "打算", "py": "dǎsuàn", "gl": "plans"},
+      {"zh": "，"},
+      {"zh": "问", "py": "wèn", "gl": "ask"},
+      {"zh": "他", "py": "tā", "gl": "him"},
+      {"zh": "愿不愿意", "py": "yuàn bu yuànyì", "gl": "whether willing"},
+      {"zh": "签", "py": "qiān", "gl": "sign"},
+      {"zh": "两年", "py": "liǎng nián", "gl": "two-year"},
+      {"zh": "合同", "py": "hétong", "gl": "contract"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s053",
+     "zh": "薪水不涨。",
+     "en": "No raise in salary.",
+     "segments": [
+      {"zh": "薪水", "py": "xīnshui", "gl": "salary"},
+      {"zh": "不", "py": "bù", "gl": "not"},
+      {"zh": "涨", "py": "zhǎng", "gl": "rise"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s054",
+     "zh": "签了这么多年一年合同，突然要两年，实在有点久。",
+     "en": "After signing one-year contracts for so many years, suddenly going for two years feels really long.",
+     "segments": [
+      {"zh": "签", "py": "qiān", "gl": "sign"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "这么", "py": "zhème", "gl": "so"},
+      {"zh": "多", "py": "duō", "gl": "many"},
+      {"zh": "年", "py": "nián", "gl": "years"},
+      {"zh": "一年", "py": "yì nián", "gl": "one-year"},
+      {"zh": "合同", "py": "hétong", "gl": "contract"},
+      {"zh": "，"},
+      {"zh": "突然", "py": "tūrán", "gl": "suddenly"},
+      {"zh": "要", "py": "yào", "gl": "want; need"},
+      {"zh": "两年", "py": "liǎng nián", "gl": "two years"},
+      {"zh": "，"},
+      {"zh": "实在", "py": "shízài", "gl": "really"},
+      {"zh": "有点", "py": "yǒudiǎn", "gl": "a bit"},
+      {"zh": "久", "py": "jiǔ", "gl": "long"},
+      {"zh": "。"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p24",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s055",
+     "zh": "学生不错，薪水也不错，女朋友的合同也刚续上。",
+     "en": "The students are good, the salary is good too, and his girlfriend's contract was just renewed as well.",
+     "segments": [
+      {"zh": "学生", "py": "xuésheng", "gl": "students"},
+      {"zh": "不错", "py": "búcuò", "gl": "pretty good"},
+      {"zh": "，"},
+      {"zh": "薪水", "py": "xīnshui", "gl": "salary"},
+      {"zh": "也", "py": "yě", "gl": "also"},
+      {"zh": "不错", "py": "búcuò", "gl": "pretty good"},
+      {"zh": "，"},
+      {"zh": "女朋友", "py": "nǚpéngyou", "gl": "girlfriend"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "合同", "py": "hétong", "gl": "contract"},
+      {"zh": "也", "py": "yě", "gl": "also"},
+      {"zh": "刚", "py": "gāng", "gl": "just"},
+      {"zh": "续上", "py": "xùshang", "gl": "renewed"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s056",
+     "zh": "他打算在新年前告诉学校：大概率再留一年。",
+     "en": "He plans to tell the school before the New Year: most likely he'll stay one more year.",
+     "segments": [
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "打算", "py": "dǎsuàn", "gl": "plan"},
+      {"zh": "在", "py": "zài", "gl": "at"},
+      {"zh": "新年", "py": "xīnnián", "gl": "New Year"},
+      {"zh": "前", "py": "qián", "gl": "before"},
+      {"zh": "告诉", "py": "gàosu", "gl": "tell"},
+      {"zh": "学校", "py": "xuéxiào", "gl": "school"},
+      {"zh": "："},
+      {"zh": "大概率", "py": "dàgàilǜ", "gl": "most likely"},
+      {"zh": "再", "py": "zài", "gl": "again"},
+      {"zh": "留", "py": "liú", "gl": "stay"},
+      {"zh": "一年", "py": "yì nián", "gl": "one year"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s057",
+     "zh": "网上的工作是他的保险，万一以后过不了这道关，还有退路。",
+     "en": "His online work is his insurance: if he can't get past this hurdle someday, he still has a fallback.",
+     "segments": [
+      {"zh": "网上", "py": "wǎngshàng", "gl": "online"},
+      {"zh": "的", "py": "de", "gl": "(attributive)"},
+      {"zh": "工作", "py": "gōngzuò", "gl": "work"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "他", "py": "tā", "gl": "his"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "保险", "py": "bǎoxiǎn", "gl": "insurance"},
+      {"zh": "，"},
+      {"zh": "万一", "py": "wànyī", "gl": "in case"},
+      {"zh": "以后", "py": "yǐhòu", "gl": "in the future"},
+      {"zh": "过不了", "py": "guòbuliǎo", "gl": "can't get past"},
+      {"zh": "这", "py": "zhè", "gl": "this"},
+      {"zh": "道", "py": "dào", "gl": "(measure word)"},
+      {"zh": "关", "py": "guān", "gl": "hurdle"},
+      {"zh": "，"},
+      {"zh": "还有", "py": "háiyǒu", "gl": "still have"},
+      {"zh": "退路", "py": "tuìlù", "gl": "fallback"},
+      {"zh": "。"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p25",
+   "type": "heading",
+   "sentences": [
+    {
+     "id": "s058",
+     "zh": "北京外教的生活",
+     "en": "The life of a foreign English teacher in Beijing",
+     "segments": [
+      {"zh": "北京", "py": "Běijīng", "gl": "Beijing"},
+      {"zh": "外教", "py": "wàijiào", "gl": "foreign teacher"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "生活", "py": "shēnghuó", "gl": "life"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p26",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s059",
+     "zh": "大多数英语外教每隔几年就换工作。",
+     "en": "Most foreign English teachers change jobs every few years.",
+     "segments": [
+      {"zh": "大多数", "py": "dàduōshù", "gl": "most"},
+      {"zh": "英语", "py": "Yīngyǔ", "gl": "English"},
+      {"zh": "外教", "py": "wàijiào", "gl": "foreign teachers"},
+      {"zh": "每隔", "py": "měigé", "gl": "every (interval)"},
+      {"zh": "几", "py": "jǐ", "gl": "a few"},
+      {"zh": "年", "py": "nián", "gl": "years"},
+      {"zh": "就", "py": "jiù", "gl": "(then)"},
+      {"zh": "换", "py": "huàn", "gl": "change"},
+      {"zh": "工作", "py": "gōngzuò", "gl": "jobs"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s060",
+     "zh": "史蒂文在北京待了 12 年，生活相当规律：骑同一条路线，去健身房，回家做播客。",
+     "en": "Steven has been in Beijing for 12 years, and his life is quite regular: he rides the same route, goes to the gym, and comes home to make podcasts.",
+     "segments": [
+      {"zh": "史蒂文", "py": "Shǐdìwén", "gl": "Steven"},
+      {"zh": "在", "py": "zài", "gl": "in"},
+      {"zh": "北京", "py": "Běijīng", "gl": "Beijing"},
+      {"zh": "待", "py": "dāi", "gl": "stay"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": " "},
+      {"zh": "12"},
+      {"zh": " "},
+      {"zh": "年", "py": "nián", "gl": "years"},
+      {"zh": "，"},
+      {"zh": "生活", "py": "shēnghuó", "gl": "life"},
+      {"zh": "相当", "py": "xiāngdāng", "gl": "quite"},
+      {"zh": "规律", "py": "guīlǜ", "gl": "regular"},
+      {"zh": "："},
+      {"zh": "骑", "py": "qí", "gl": "ride"},
+      {"zh": "同一", "py": "tóngyī", "gl": "the same"},
+      {"zh": "条", "py": "tiáo", "gl": "(measure word)"},
+      {"zh": "路线", "py": "lùxiàn", "gl": "route"},
+      {"zh": "，"},
+      {"zh": "去", "py": "qù", "gl": "go to"},
+      {"zh": "健身房", "py": "jiànshēnfáng", "gl": "gym"},
+      {"zh": "，"},
+      {"zh": "回家", "py": "huíjiā", "gl": "go home"},
+      {"zh": "做", "py": "zuò", "gl": "make"},
+      {"zh": "播客", "py": "bōkè", "gl": "podcasts"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s061",
+     "zh": "他也在想，自己还能回加拿大几趟。",
+     "en": "He also wonders how many more times he'll be able to go back to Canada.",
+     "segments": [
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "也", "py": "yě", "gl": "also"},
+      {"zh": "在", "py": "zài", "gl": "(ongoing action)"},
+      {"zh": "想", "py": "xiǎng", "gl": "think; wonder"},
+      {"zh": "，"},
+      {"zh": "自己", "py": "zìjǐ", "gl": "oneself"},
+      {"zh": "还", "py": "hái", "gl": "still"},
+      {"zh": "能", "py": "néng", "gl": "can"},
+      {"zh": "回", "py": "huí", "gl": "return to"},
+      {"zh": "加拿大", "py": "Jiānádà", "gl": "Canada"},
+      {"zh": "几", "py": "jǐ", "gl": "how many"},
+      {"zh": "趟", "py": "tàng", "gl": "trips"},
+      {"zh": "。"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p27",
+   "type": "heading",
+   "sentences": [
+    {
+     "id": "s062",
+     "zh": "Blue Frog 烤鸭汉堡与 Claude 额度",
+     "en": "Blue Frog's Roast Duck Burger and Claude Usage Limits",
+     "segments": [
+      {"zh": "Blue Frog"},
+      {"zh": " "},
+      {"zh": "烤鸭", "py": "kǎoyā", "gl": "roast duck"},
+      {"zh": "汉堡", "py": "hànbǎo", "gl": "burger"},
+      {"zh": "与", "py": "yǔ", "gl": "and"},
+      {"zh": " "},
+      {"zh": "Claude"},
+      {"zh": " "},
+      {"zh": "额度", "py": "édù", "gl": "usage limit"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p28",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s063",
+     "zh": "昨晚史蒂文和女朋友去 Blue Frog，赶上周一买一送一。",
+     "en": "Last night Steven and his girlfriend went to Blue Frog and caught their Monday buy-one-get-one-free deal.",
+     "segments": [
+      {"zh": "昨晚", "py": "zuówǎn", "gl": "last night"},
+      {"zh": "史蒂文", "py": "Shǐdìwén", "gl": "Steven"},
+      {"zh": "和", "py": "hé", "gl": "and"},
+      {"zh": "女朋友", "py": "nǚpéngyou", "gl": "girlfriend"},
+      {"zh": "去", "py": "qù", "gl": "went to"},
+      {"zh": " "},
+      {"zh": "Blue Frog"},
+      {"zh": "，"},
+      {"zh": "赶上", "py": "gǎnshàng", "gl": "happened to catch"},
+      {"zh": "周一", "py": "zhōuyī", "gl": "Monday"},
+      {"zh": "买一送一", "py": "mǎiyīsòngyī", "gl": "buy one get one"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s064",
+     "zh": "新出的北京烤鸭汉堡 98 元，约合 20 加元。",
+     "en": "The new Peking duck burger costs 98 yuan, about 20 Canadian dollars.",
+     "segments": [
+      {"zh": "新", "py": "xīn", "gl": "newly"},
+      {"zh": "出", "py": "chū", "gl": "released"},
+      {"zh": "的", "py": "de", "gl": "(attributive particle)"},
+      {"zh": "北京", "py": "Běijīng", "gl": "Beijing"},
+      {"zh": "烤鸭", "py": "kǎoyā", "gl": "roast duck"},
+      {"zh": "汉堡", "py": "hànbǎo", "gl": "burger"},
+      {"zh": " "},
+      {"zh": "98"},
+      {"zh": " "},
+      {"zh": "元", "py": "yuán", "gl": "yuan"},
+      {"zh": "，"},
+      {"zh": "约合", "py": "yuēhé", "gl": "roughly equals"},
+      {"zh": " "},
+      {"zh": "20"},
+      {"zh": " "},
+      {"zh": "加元", "py": "jiāyuán", "gl": "Canadian dollars"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s065",
+     "zh": "味道好极了，就是吃起来一团糟：一口咬下去整块鸭肉被拽出来，“弄得满胡子都是”。",
+     "en": "It tasted amazing, but it was a total mess to eat: with one bite the whole piece of duck got pulled out, \"getting it all over my beard.\"",
+     "segments": [
+      {"zh": "味道", "py": "wèidao", "gl": "taste"},
+      {"zh": "好极了", "py": "hǎojíle", "gl": "extremely good"},
+      {"zh": "，"},
+      {"zh": "就是", "py": "jiùshì", "gl": "it's just that"},
+      {"zh": "吃起来", "py": "chīqilai", "gl": "when eating it"},
+      {"zh": "一团糟", "py": "yìtuánzāo", "gl": "a total mess"},
+      {"zh": "："},
+      {"zh": "一口", "py": "yìkǒu", "gl": "one bite"},
+      {"zh": "咬", "py": "yǎo", "gl": "bite"},
+      {"zh": "下去", "py": "xiàqu", "gl": "down into"},
+      {"zh": "整块", "py": "zhěngkuài", "gl": "whole piece"},
+      {"zh": "鸭肉", "py": "yāròu", "gl": "duck meat"},
+      {"zh": "被", "py": "bèi", "gl": "(passive marker)"},
+      {"zh": "拽", "py": "zhuài", "gl": "yanked"},
+      {"zh": "出来", "py": "chūlai", "gl": "out"},
+      {"zh": "，"},
+      {"zh": "“"},
+      {"zh": "弄得", "py": "nòngde", "gl": "making it"},
+      {"zh": "满", "py": "mǎn", "gl": "all over"},
+      {"zh": "胡子", "py": "húzi", "gl": "beard"},
+      {"zh": "都是", "py": "dōushì", "gl": "covered everywhere"},
+      {"zh": "”"},
+      {"zh": "。"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p29",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s066",
+     "zh": "Anthropic 在接下来的一周半里给 Claude 双倍额度，12月24日午夜还会免费重置用量。",
+     "en": "For the next week and a half, Anthropic is giving Claude double usage limits, and at midnight on December 24 usage will also be reset for free.",
+     "segments": [
+      {"zh": "Anthropic"},
+      {"zh": " "},
+      {"zh": "在", "py": "zài", "gl": "during"},
+      {"zh": "接下来", "py": "jiēxiàlai", "gl": "coming"},
+      {"zh": "的", "py": "de", "gl": "(attributive particle)"},
+      {"zh": "一周", "py": "yìzhōu", "gl": "one week"},
+      {"zh": "半", "py": "bàn", "gl": "and a half"},
+      {"zh": "里", "py": "lǐ", "gl": "within"},
+      {"zh": "给", "py": "gěi", "gl": "gives"},
+      {"zh": " "},
+      {"zh": "Claude"},
+      {"zh": " "},
+      {"zh": "双倍", "py": "shuāngbèi", "gl": "double"},
+      {"zh": "额度", "py": "édù", "gl": "usage limit"},
+      {"zh": "，"},
+      {"zh": "12"},
+      {"zh": "月", "py": "yuè", "gl": "month"},
+      {"zh": "24"},
+      {"zh": "日", "py": "rì", "gl": "day"},
+      {"zh": "午夜", "py": "wǔyè", "gl": "midnight"},
+      {"zh": "还", "py": "hái", "gl": "also"},
+      {"zh": "会", "py": "huì", "gl": "will"},
+      {"zh": "免费", "py": "miǎnfèi", "gl": "for free"},
+      {"zh": "重置", "py": "chóngzhì", "gl": "reset"},
+      {"zh": "用量", "py": "yòngliàng", "gl": "usage"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s067",
+     "zh": "史蒂文今天已经用掉了五小时额度的 48%。",
+     "en": "Today Steven has already used up 48% of his five-hour limit.",
+     "segments": [
+      {"zh": "史蒂文", "py": "Shǐdìwén", "gl": "Steven"},
+      {"zh": "今天", "py": "jīntiān", "gl": "today"},
+      {"zh": "已经", "py": "yǐjīng", "gl": "already"},
+      {"zh": "用掉", "py": "yòngdiào", "gl": "used up"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "五", "py": "wǔ", "gl": "five"},
+      {"zh": "小时", "py": "xiǎoshí", "gl": "hour"},
+      {"zh": "额度", "py": "édù", "gl": "usage limit"},
+      {"zh": "的", "py": "de", "gl": "(possessive particle)"},
+      {"zh": " "},
+      {"zh": "48"},
+      {"zh": "%"},
+      {"zh": "。"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p30",
+   "type": "heading",
+   "sentences": [
+    {
+     "id": "s068",
+     "zh": "今日总结",
+     "en": "Today's Summary",
+     "segments": [
+      {"zh": "今日", "py": "jīnrì", "gl": "today"},
+      {"zh": "总结", "py": "zǒngjié", "gl": "summary"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p31",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s069",
+     "zh": "中国并非不宜居，加拿大也没有一团糟，各有所予，也各有所取。",
+     "en": "China isn't unlivable, and Canada isn't a total mess either; each has something to give and something to take.",
+     "segments": [
+      {"zh": "中国", "py": "Zhōngguó", "gl": "China"},
+      {"zh": "并非", "py": "bìngfēi", "gl": "is not really"},
+      {"zh": "不", "py": "bù", "gl": "not"},
+      {"zh": "宜居", "py": "yíjū", "gl": "livable"},
+      {"zh": "，"},
+      {"zh": "加拿大", "py": "Jiānádà", "gl": "Canada"},
+      {"zh": "也", "py": "yě", "gl": "also"},
+      {"zh": "没有", "py": "méiyǒu", "gl": "is not"},
+      {"zh": "一团糟", "py": "yìtuánzāo", "gl": "a total mess"},
+      {"zh": "，"},
+      {"zh": "各", "py": "gè", "gl": "each"},
+      {"zh": "有", "py": "yǒu", "gl": "has"},
+      {"zh": "所", "py": "suǒ", "gl": "(that which)"},
+      {"zh": "予", "py": "yǔ", "gl": "give"},
+      {"zh": "，"},
+      {"zh": "也", "py": "yě", "gl": "also"},
+      {"zh": "各", "py": "gè", "gl": "each"},
+      {"zh": "有", "py": "yǒu", "gl": "has"},
+      {"zh": "所", "py": "suǒ", "gl": "(that which)"},
+      {"zh": "取", "py": "qǔ", "gl": "take"},
+      {"zh": "。"}
+     ]
+    },
+    {
+     "id": "s070",
+     "zh": "眼下，史蒂文打算在北京再留一年，并继续经营网上的工作作为后路。",
+     "en": "For now, Steven plans to stay in Beijing for another year, while continuing to run his online work as a fallback.",
+     "segments": [
+      {"zh": "眼下", "py": "yǎnxià", "gl": "for now"},
+      {"zh": "，"},
+      {"zh": "史蒂文", "py": "Shǐdìwén", "gl": "Steven"},
+      {"zh": "打算", "py": "dǎsuan", "gl": "plans"},
+      {"zh": "在", "py": "zài", "gl": "in"},
+      {"zh": "北京", "py": "Běijīng", "gl": "Beijing"},
+      {"zh": "再", "py": "zài", "gl": "another"},
+      {"zh": "留", "py": "liú", "gl": "stay"},
+      {"zh": "一年", "py": "yì nián", "gl": "one year"},
+      {"zh": "，"},
+      {"zh": "并", "py": "bìng", "gl": "and also"},
+      {"zh": "继续", "py": "jìxù", "gl": "continue"},
+      {"zh": "经营", "py": "jīngyíng", "gl": "run, manage"},
+      {"zh": "网上", "py": "wǎngshàng", "gl": "online"},
+      {"zh": "的", "py": "de", "gl": "(possessive/attributive)"},
+      {"zh": "工作", "py": "gōngzuò", "gl": "work"},
+      {"zh": "作为", "py": "zuòwéi", "gl": "as"},
+      {"zh": "后路", "py": "hòulù", "gl": "fallback, backup"},
+      {"zh": "。"}
+     ]
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {"zh": "不宜居", "py": "bù yí jū", "en": "unlivable, not suitable to live in"},
+  {"zh": "鬼城", "py": "guǐ chéng", "en": "ghost city"},
+  {"zh": "深有同感", "py": "shēn yǒu tóng gǎn", "en": "to strongly relate, to feel the same"},
+  {"zh": "遥遥无期", "py": "yáo yáo wú qī", "en": "seemingly endless, with no end in sight"},
+  {"zh": "一团糟", "py": "yì tuán zāo", "en": "a total mess"},
+  {"zh": "键盘侠", "py": "jiàn pán xiá", "en": "keyboard warrior"},
+  {"zh": "征地", "py": "zhēng dì", "en": "land acquisition"},
+  {"zh": "顶上来", "py": "dǐng shàng lái", "en": "to step in and take someone's place"},
+  {"zh": "后路", "py": "hòu lù", "en": "fallback, safety net"},
+  {"zh": "派息", "py": "pài xī", "en": "to pay dividends"}
+ ]
+}
