@@ -1,0 +1,2115 @@
+{
+ "id": "ssab-2026-12-24",
+ "date": "2026-12-24",
+ "title": "A Christmas Eve of Borscht and Dumplings",
+ "titleZh": "罗宋汤煮饺子的平安夜",
+ "description": "Steven talks about a low-key Christmas Eve in Beijing with a Santa hat from his students, quiet curbs on Western holidays, and a new family tradition of dumplings cooked in Ukrainian borscht. He also covers a last video assignment for his students, whether Claude's double credits are taking time away from family, gold, the US dollar and the yuan, and NORAD's disappointing Santa tracker.",
+ "duration": 489,
+ "audio": {
+  "src": "audio/ssab-2026-12-24.m4a"
+ },
+ "paragraphs": [
+  {
+   "id": "p1",
+   "type": "heading",
+   "sentences": [
+    {
+     "id": "s001",
+     "zh": "内容速览",
+     "en": "Quick overview",
+     "segments": [
+      {"zh": "内容", "py": "nèiróng", "gl": "content"},
+      {"zh": "速览", "py": "sùlǎn", "gl": "quick overview"}
+     ],
+     "start": 16.14,
+     "end": 17.09
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s002",
+     "zh": "今天的节目聊聊北京的平安夜：学生送给史蒂文一顶圣诞帽，他敢不敢戴去上课？",
+     "en": "Today's episode is about Christmas Eve in Beijing: a student gave Steven a Santa hat. Will he dare to wear it to class?",
+     "segments": [
+      {"zh": "今天", "py": "jīntiān", "gl": "today"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "节目", "py": "jiémù", "gl": "show, episode"},
+      {"zh": "聊聊", "py": "liáoliao", "gl": "chat about"},
+      {"zh": "北京", "py": "Běijīng", "gl": "Beijing"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "平安夜", "py": "píng'ānyè", "gl": "Christmas Eve"},
+      {"zh": "："},
+      {"zh": "学生", "py": "xuésheng", "gl": "student"},
+      {"zh": "送给", "py": "sònggěi", "gl": "give to"},
+      {"zh": "史蒂文", "py": "Shǐdìwén", "gl": "Steven"},
+      {"zh": "一", "py": "yì", "gl": "one"},
+      {"zh": "顶", "py": "dǐng", "gl": "(measure word for hats)"},
+      {"zh": "圣诞帽", "py": "shèngdànmào", "gl": "Santa hat"},
+      {"zh": "，"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "敢不敢", "py": "gǎnbugǎn", "gl": "dare or not"},
+      {"zh": "戴", "py": "dài", "gl": "wear"},
+      {"zh": "去", "py": "qù", "gl": "go"},
+      {"zh": "上课", "py": "shàngkè", "gl": "attend class"},
+      {"zh": "？"}
+     ],
+     "start": 18.3,
+     "end": 26.83
+    },
+    {
+     "id": "s003",
+     "zh": "今年西方节日悄悄“降温”又是怎么回事？",
+     "en": "And why have Western holidays quietly \"cooled down\" this year?",
+     "segments": [
+      {"zh": "今年", "py": "jīnnián", "gl": "this year"},
+      {"zh": "西方", "py": "xīfāng", "gl": "Western"},
+      {"zh": "节日", "py": "jiérì", "gl": "holidays"},
+      {"zh": "悄悄", "py": "qiāoqiāo", "gl": "quietly"},
+      {"zh": "“"},
+      {"zh": "降温", "py": "jiàngwēn", "gl": "cool down"},
+      {"zh": "”"},
+      {"zh": "又", "py": "yòu", "gl": "(emphasis) and"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "怎么回事", "py": "zěnme huí shì", "gl": "what's going on"},
+      {"zh": "？"}
+     ],
+     "start": 27.36,
+     "end": 31.17
+    },
+    {
+     "id": "s004",
+     "zh": "家里还多了一项新传统——乌克兰罗宋汤里煮饺子。",
+     "en": "There's also a new tradition at home: dumplings boiled in Ukrainian borscht.",
+     "segments": [
+      {"zh": "家里", "py": "jiāli", "gl": "at home"},
+      {"zh": "还", "py": "hái", "gl": "also"},
+      {"zh": "多", "py": "duō", "gl": "have more"},
+      {"zh": "了", "py": "le", "gl": "(change of state)"},
+      {"zh": "一", "py": "yí", "gl": "one"},
+      {"zh": "项", "py": "xiàng", "gl": "(measure word for items)"},
+      {"zh": "新", "py": "xīn", "gl": "new"},
+      {"zh": "传统", "py": "chuántǒng", "gl": "tradition"},
+      {"zh": "——"},
+      {"zh": "乌克兰", "py": "Wūkèlán", "gl": "Ukraine"},
+      {"zh": "罗宋汤", "py": "luósòngtāng", "gl": "borscht"},
+      {"zh": "里", "py": "li", "gl": "in"},
+      {"zh": "煮", "py": "zhǔ", "gl": "boil"},
+      {"zh": "饺子", "py": "jiǎozi", "gl": "dumplings"},
+      {"zh": "。"}
+     ],
+     "start": 31.88,
+     "end": 36.89
+    },
+    {
+     "id": "s005",
+     "zh": "此外还有给学生的最后一次作业、Claude 是不是“毁了”圣诞节，以及黄金、美元和人民币，最后是两段圣诞文字和那场没能兑现的 NORAD 直播。",
+     "en": "We also cover the last homework assignment for the students, whether Claude \"ruined\" Christmas, and gold, the US dollar and the renminbi. To finish, there are two Christmas pieces of writing and the NORAD livestream that never happened.",
+     "segments": [
+      {"zh": "此外", "py": "cǐwài", "gl": "in addition"},
+      {"zh": "还有", "py": "háiyǒu", "gl": "there's also"},
+      {"zh": "给", "py": "gěi", "gl": "for"},
+      {"zh": "学生", "py": "xuésheng", "gl": "students"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "最后", "py": "zuìhòu", "gl": "last"},
+      {"zh": "一", "py": "yí", "gl": "one"},
+      {"zh": "次", "py": "cì", "gl": "(measure word for occurrences)"},
+      {"zh": "作业", "py": "zuòyè", "gl": "homework"},
+      {"zh": "、"},
+      {"zh": "Claude"},
+      {"zh": " "},
+      {"zh": "是不是", "py": "shìbushì", "gl": "whether or not"},
+      {"zh": "“"},
+      {"zh": "毁", "py": "huǐ", "gl": "ruin"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "”"},
+      {"zh": "圣诞节", "py": "Shèngdànjié", "gl": "Christmas"},
+      {"zh": "，"},
+      {"zh": "以及", "py": "yǐjí", "gl": "as well as"},
+      {"zh": "黄金", "py": "huángjīn", "gl": "gold"},
+      {"zh": "、"},
+      {"zh": "美元", "py": "měiyuán", "gl": "US dollar"},
+      {"zh": "和", "py": "hé", "gl": "and"},
+      {"zh": "人民币", "py": "rénmínbì", "gl": "renminbi"},
+      {"zh": "，"},
+      {"zh": "最后", "py": "zuìhòu", "gl": "finally"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "两", "py": "liǎng", "gl": "two"},
+      {"zh": "段", "py": "duàn", "gl": "(measure word for passages)"},
+      {"zh": "圣诞", "py": "Shèngdàn", "gl": "Christmas"},
+      {"zh": "文字", "py": "wénzì", "gl": "writing, text"},
+      {"zh": "和", "py": "hé", "gl": "and"},
+      {"zh": "那", "py": "nà", "gl": "that"},
+      {"zh": "场", "py": "chǎng", "gl": "(measure word for events)"},
+      {"zh": "没能", "py": "méi néng", "gl": "failed to"},
+      {"zh": "兑现", "py": "duìxiàn", "gl": "come true"},
+      {"zh": "的", "py": "de", "gl": "(attributive)"},
+      {"zh": " "},
+      {"zh": "NORAD"},
+      {"zh": " "},
+      {"zh": "直播", "py": "zhíbō", "gl": "livestream"},
+      {"zh": "。"}
+     ],
+     "start": 37.34,
+     "end": 52.8
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "type": "heading",
+   "sentences": [
+    {
+     "id": "s006",
+     "zh": "平安夜与中国的宗教",
+     "en": "Christmas Eve and religion in China",
+     "segments": [
+      {"zh": "平安夜", "py": "píng'ānyè", "gl": "Christmas Eve"},
+      {"zh": "与", "py": "yǔ", "gl": "and"},
+      {"zh": "中国", "py": "Zhōngguó", "gl": "China"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "宗教", "py": "zōngjiào", "gl": "religion"}
+     ],
+     "start": 52.8,
+     "end": 56.17
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s007",
+     "zh": "昨天，学生送了史蒂文一顶圣诞老人帽，他正犹豫明天敢不敢戴去上课。",
+     "en": "Yesterday a student gave Steven a Santa hat, and he's still deciding whether he dares to wear it to class tomorrow.",
+     "segments": [
+      {"zh": "昨天", "py": "zuótiān", "gl": "yesterday"},
+      {"zh": "，"},
+      {"zh": "学生", "py": "xuésheng", "gl": "student"},
+      {"zh": "送", "py": "sòng", "gl": "give (as gift)"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "史蒂文", "py": "Shǐdìwén", "gl": "Steven"},
+      {"zh": "一", "py": "yì", "gl": "one"},
+      {"zh": "顶", "py": "dǐng", "gl": "(measure word: hats)"},
+      {"zh": "圣诞老人", "py": "Shèngdàn Lǎorén", "gl": "Santa Claus"},
+      {"zh": "帽", "py": "mào", "gl": "hat"},
+      {"zh": "，"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "正", "py": "zhèng", "gl": "right now"},
+      {"zh": "犹豫", "py": "yóuyù", "gl": "hesitate"},
+      {"zh": "明天", "py": "míngtiān", "gl": "tomorrow"},
+      {"zh": "敢不敢", "py": "gǎnbugǎn", "gl": "whether to dare"},
+      {"zh": "戴", "py": "dài", "gl": "wear"},
+      {"zh": "去", "py": "qù", "gl": "go"},
+      {"zh": "上课", "py": "shàngkè", "gl": "attend class"},
+      {"zh": "。"}
+     ],
+     "start": 57.24,
+     "end": 65.23
+    },
+    {
+     "id": "s008",
+     "zh": "他说“圣诞节”，不说“Xmas”，因为在他看来，“这才是这个节日的本意”。",
+     "en": "He says \"Christmas,\" not \"Xmas,\" because as he sees it, \"that's what the holiday is really about.\"",
+     "segments": [
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "说", "py": "shuō", "gl": "say"},
+      {"zh": "“"},
+      {"zh": "圣诞节", "py": "Shèngdànjié", "gl": "Christmas"},
+      {"zh": "”"},
+      {"zh": "，"},
+      {"zh": "不", "py": "bù", "gl": "not"},
+      {"zh": "说", "py": "shuō", "gl": "say"},
+      {"zh": "“"},
+      {"zh": "Xmas"},
+      {"zh": "”"},
+      {"zh": "，"},
+      {"zh": "因为", "py": "yīnwèi", "gl": "because"},
+      {"zh": "在", "py": "zài", "gl": "in"},
+      {"zh": "他", "py": "tā", "gl": "his"},
+      {"zh": "看来", "py": "kànlái", "gl": "view; opinion"},
+      {"zh": "，"},
+      {"zh": "“"},
+      {"zh": "这", "py": "zhè", "gl": "this"},
+      {"zh": "才", "py": "cái", "gl": "really; only then"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "这个", "py": "zhège", "gl": "this"},
+      {"zh": "节日", "py": "jiérì", "gl": "holiday"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "本意", "py": "běnyì", "gl": "original meaning"},
+      {"zh": "”"},
+      {"zh": "。"}
+     ],
+     "start": 65.5,
+     "end": 73.27
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s009",
+     "zh": "中国并非没有宗教。",
+     "en": "It's not as if China has no religion.",
+     "segments": [
+      {"zh": "中国", "py": "Zhōngguó", "gl": "China"},
+      {"zh": "并非", "py": "bìngfēi", "gl": "is by no means"},
+      {"zh": "没有", "py": "méiyǒu", "gl": "not have"},
+      {"zh": "宗教", "py": "zōngjiào", "gl": "religion"},
+      {"zh": "。"}
+     ],
+     "start": 74.6,
+     "end": 76.66
+    },
+    {
+     "id": "s010",
+     "zh": "没有哪一种信仰一家独大，政教也是分开的，“当然，对国家的信仰除外”。",
+     "en": "No single faith dominates, and religion and state are separate, \"except, of course, for faith in the state.\"",
+     "segments": [
+      {"zh": "没有", "py": "méiyǒu", "gl": "there is no"},
+      {"zh": "哪", "py": "nǎ", "gl": "any; which"},
+      {"zh": "一", "py": "yì", "gl": "one"},
+      {"zh": "种", "py": "zhǒng", "gl": "kind"},
+      {"zh": "信仰", "py": "xìnyǎng", "gl": "faith; belief"},
+      {"zh": "一家独大", "py": "yìjiādúdà", "gl": "dominate alone"},
+      {"zh": "，"},
+      {"zh": "政教", "py": "zhèngjiào", "gl": "state and religion"},
+      {"zh": "也", "py": "yě", "gl": "also"},
+      {"zh": "是", "py": "shì", "gl": "(emphasis)"},
+      {"zh": "分开", "py": "fēnkāi", "gl": "separate"},
+      {"zh": "的", "py": "de", "gl": "(emphasis)"},
+      {"zh": "，"},
+      {"zh": "“"},
+      {"zh": "当然", "py": "dāngrán", "gl": "of course"},
+      {"zh": "，"},
+      {"zh": "对", "py": "duì", "gl": "toward; in"},
+      {"zh": "国家", "py": "guójiā", "gl": "the state"},
+      {"zh": "的", "py": "de", "gl": "(attributive)"},
+      {"zh": "信仰", "py": "xìnyǎng", "gl": "faith"},
+      {"zh": "除外", "py": "chúwài", "gl": "excepted"},
+      {"zh": "”"},
+      {"zh": "。"}
+     ],
+     "start": 76.66,
+     "end": 84.81
+    },
+    {
+     "id": "s011",
+     "zh": "北京和天津都有教堂，但礼拜时间很难查到。",
+     "en": "Beijing and Tianjin both have churches, but service times are hard to find.",
+     "segments": [
+      {"zh": "北京", "py": "Běijīng", "gl": "Beijing"},
+      {"zh": "和", "py": "hé", "gl": "and"},
+      {"zh": "天津", "py": "Tiānjīn", "gl": "Tianjin"},
+      {"zh": "都", "py": "dōu", "gl": "both"},
+      {"zh": "有", "py": "yǒu", "gl": "have"},
+      {"zh": "教堂", "py": "jiàotáng", "gl": "church"},
+      {"zh": "，"},
+      {"zh": "但", "py": "dàn", "gl": "but"},
+      {"zh": "礼拜", "py": "lǐbài", "gl": "church service"},
+      {"zh": "时间", "py": "shíjiān", "gl": "time"},
+      {"zh": "很", "py": "hěn", "gl": "very"},
+      {"zh": "难", "py": "nán", "gl": "hard"},
+      {"zh": "查到", "py": "chádào", "gl": "find out"},
+      {"zh": "。"}
+     ],
+     "start": 85.48,
+     "end": 90.87
+    },
+    {
+     "id": "s012",
+     "zh": "他和女朋友以前去过王府井的午夜弥撒，可今年两人明天都要上班，只好不去了。",
+     "en": "He and his girlfriend used to go to midnight Mass at Wangfujing, but this year they both have to work tomorrow, so they'll have to skip it.",
+     "segments": [
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "和", "py": "hé", "gl": "and"},
+      {"zh": "女朋友", "py": "nǚpéngyou", "gl": "girlfriend"},
+      {"zh": "以前", "py": "yǐqián", "gl": "before; previously"},
+      {"zh": "去过", "py": "qùguo", "gl": "have been to"},
+      {"zh": "王府井", "py": "Wángfǔjǐng", "gl": "Wangfujing"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "午夜", "py": "wǔyè", "gl": "midnight"},
+      {"zh": "弥撒", "py": "mísa", "gl": "Mass"},
+      {"zh": "，"},
+      {"zh": "可", "py": "kě", "gl": "but"},
+      {"zh": "今年", "py": "jīnnián", "gl": "this year"},
+      {"zh": "两", "py": "liǎng", "gl": "two"},
+      {"zh": "人", "py": "rén", "gl": "people"},
+      {"zh": "明天", "py": "míngtiān", "gl": "tomorrow"},
+      {"zh": "都", "py": "dōu", "gl": "both"},
+      {"zh": "要", "py": "yào", "gl": "have to"},
+      {"zh": "上班", "py": "shàngbān", "gl": "go to work"},
+      {"zh": "，"},
+      {"zh": "只好", "py": "zhǐhǎo", "gl": "have no choice but"},
+      {"zh": "不", "py": "bú", "gl": "not"},
+      {"zh": "去", "py": "qù", "gl": "go"},
+      {"zh": "了", "py": "le", "gl": "(change of situation)"},
+      {"zh": "。"}
+     ],
+     "start": 91.12,
+     "end": 99.76
+    }
+   ]
+  },
+  {
+   "id": "p6",
+   "type": "heading",
+   "sentences": [
+    {
+     "id": "s013",
+     "zh": "圣诞节被“管”了？",
+     "en": "Christmas gets \"managed\"?",
+     "segments": [
+      {"zh": "圣诞节", "py": "shèngdànjié", "gl": "Christmas"},
+      {"zh": "被", "py": "bèi", "gl": "(passive marker)"},
+      {"zh": "“"},
+      {"zh": "管", "py": "guǎn", "gl": "controlled"},
+      {"zh": "”"},
+      {"zh": "了", "py": "le", "gl": "(change of state)"},
+      {"zh": "？"}
+     ],
+     "start": 99.76,
+     "end": 102.75
+    }
+   ]
+  },
+  {
+   "id": "p7",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s014",
+     "zh": "和万圣节一样，今年公共场所似乎被提醒不要庆祝西方节日。",
+     "en": "As with Halloween, public places this year seem to have been told not to celebrate Western holidays.",
+     "segments": [
+      {"zh": "和", "py": "hé", "gl": "like"},
+      {"zh": "万圣节", "py": "wànshèngjié", "gl": "Halloween"},
+      {"zh": "一样", "py": "yíyàng", "gl": "the same"},
+      {"zh": "，"},
+      {"zh": "今年", "py": "jīnnián", "gl": "this year"},
+      {"zh": "公共场所", "py": "gōnggòngchǎngsuǒ", "gl": "public places"},
+      {"zh": "似乎", "py": "sìhū", "gl": "seemingly"},
+      {"zh": "被", "py": "bèi", "gl": "(passive marker)"},
+      {"zh": "提醒", "py": "tíxǐng", "gl": "reminded"},
+      {"zh": "不要", "py": "búyào", "gl": "not to"},
+      {"zh": "庆祝", "py": "qìngzhù", "gl": "celebrate"},
+      {"zh": "西方", "py": "xīfāng", "gl": "Western"},
+      {"zh": "节日", "py": "jiérì", "gl": "holidays"},
+      {"zh": "。"}
+     ],
+     "start": 103.8,
+     "end": 109.98
+    },
+    {
+     "id": "s015",
+     "zh": "微信群里有张截图，说警察拿走了加拿大使馆旁边爱尔兰酒吧的圣诞树。",
+     "en": "A screenshot in a WeChat group says the police took away the Christmas tree from an Irish bar next to the Canadian embassy.",
+     "segments": [
+      {"zh": "微信群", "py": "Wēixìnqún", "gl": "WeChat group"},
+      {"zh": "里", "py": "li", "gl": "in"},
+      {"zh": "有", "py": "yǒu", "gl": "there is"},
+      {"zh": "张", "py": "zhāng", "gl": "(flat measure word)"},
+      {"zh": "截图", "py": "jiétú", "gl": "screenshot"},
+      {"zh": "，"},
+      {"zh": "说", "py": "shuō", "gl": "saying"},
+      {"zh": "警察", "py": "jǐngchá", "gl": "police"},
+      {"zh": "拿走", "py": "názǒu", "gl": "take away"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "加拿大", "py": "Jiānádà", "gl": "Canada"},
+      {"zh": "使馆", "py": "shǐguǎn", "gl": "embassy"},
+      {"zh": "旁边", "py": "pángbiān", "gl": "next to"},
+      {"zh": "爱尔兰", "py": "Ài'ěrlán", "gl": "Irish"},
+      {"zh": "酒吧", "py": "jiǔbā", "gl": "bar"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "圣诞树", "py": "shèngdànshù", "gl": "Christmas tree"},
+      {"zh": "。"}
+     ],
+     "start": 109.98,
+     "end": 116.91
+    },
+    {
+     "id": "s016",
+     "zh": "史蒂文无法证实，不过他说：“你在中国试过拍警察吗？通常结果不太妙。”",
+     "en": "Steven can't verify it, but he says: \"Have you ever tried filming the police in China? It usually doesn't end well.\"",
+     "segments": [
+      {"zh": "史蒂文", "py": "Shǐdìwén", "gl": "Steven"},
+      {"zh": "无法", "py": "wúfǎ", "gl": "unable to"},
+      {"zh": "证实", "py": "zhèngshí", "gl": "verify"},
+      {"zh": "，"},
+      {"zh": "不过", "py": "búguò", "gl": "but"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "说", "py": "shuō", "gl": "says"},
+      {"zh": "："},
+      {"zh": "“"},
+      {"zh": "你", "py": "nǐ", "gl": "you"},
+      {"zh": "在", "py": "zài", "gl": "in"},
+      {"zh": "中国", "py": "Zhōngguó", "gl": "China"},
+      {"zh": "试过", "py": "shìguo", "gl": "have tried"},
+      {"zh": "拍", "py": "pāi", "gl": "film"},
+      {"zh": "警察", "py": "jǐngchá", "gl": "police"},
+      {"zh": "吗", "py": "ma", "gl": "(question particle)"},
+      {"zh": "？"},
+      {"zh": "通常", "py": "tōngcháng", "gl": "usually"},
+      {"zh": "结果", "py": "jiéguǒ", "gl": "the outcome"},
+      {"zh": "不太", "py": "bútài", "gl": "not very"},
+      {"zh": "妙", "py": "miào", "gl": "good"},
+      {"zh": "。"},
+      {"zh": "”"}
+     ],
+     "start": 117.6,
+     "end": 125.61
+    }
+   ]
+  },
+  {
+   "id": "p8",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s017",
+     "zh": "北京的12月25日是工作日，学校里没有圣诞树，也没有任何庆祝活动。",
+     "en": "In Beijing, December 25th is a workday; there's no Christmas tree at school and no celebrations of any kind.",
+     "segments": [
+      {"zh": "北京", "py": "Běijīng", "gl": "Beijing"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "12"},
+      {"zh": "月", "py": "yuè", "gl": "month"},
+      {"zh": "25"},
+      {"zh": "日", "py": "rì", "gl": "day"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "工作日", "py": "gōngzuòrì", "gl": "workday"},
+      {"zh": "，"},
+      {"zh": "学校", "py": "xuéxiào", "gl": "school"},
+      {"zh": "里", "py": "li", "gl": "in"},
+      {"zh": "没有", "py": "méiyǒu", "gl": "there's no"},
+      {"zh": "圣诞树", "py": "shèngdànshù", "gl": "Christmas tree"},
+      {"zh": "，"},
+      {"zh": "也", "py": "yě", "gl": "also"},
+      {"zh": "没有", "py": "méiyǒu", "gl": "there's no"},
+      {"zh": "任何", "py": "rènhé", "gl": "any"},
+      {"zh": "庆祝", "py": "qìngzhù", "gl": "celebration"},
+      {"zh": "活动", "py": "huódòng", "gl": "activities"},
+      {"zh": "。"}
+     ],
+     "start": 126.46,
+     "end": 133.27
+    },
+    {
+     "id": "s018",
+     "zh": "所以史蒂文打算穿上平时那件红外套，再戴上圣诞帽。",
+     "en": "So Steven plans to wear his usual red jacket and put on a Santa hat too.",
+     "segments": [
+      {"zh": "所以", "py": "suǒyǐ", "gl": "so"},
+      {"zh": "史蒂文", "py": "Shǐdìwén", "gl": "Steven"},
+      {"zh": "打算", "py": "dǎsuàn", "gl": "plans to"},
+      {"zh": "穿上", "py": "chuānshang", "gl": "put on"},
+      {"zh": "平时", "py": "píngshí", "gl": "usual"},
+      {"zh": "那", "py": "nà", "gl": "that"},
+      {"zh": "件", "py": "jiàn", "gl": "(clothing measure word)"},
+      {"zh": "红", "py": "hóng", "gl": "red"},
+      {"zh": "外套", "py": "wàitào", "gl": "jacket"},
+      {"zh": "，"},
+      {"zh": "再", "py": "zài", "gl": "and also"},
+      {"zh": "戴上", "py": "dàishang", "gl": "put on (hat)"},
+      {"zh": "圣诞帽", "py": "shèngdànmào", "gl": "Santa hat"},
+      {"zh": "。"}
+     ],
+     "start": 134.08,
+     "end": 139.69
+    },
+    {
+     "id": "s019",
+     "zh": "要是有人问起，就说头冷，而毛线帽正好在洗。",
+     "en": "If anyone asks, he'll say his head is cold and his wool hat just happens to be in the wash.",
+     "segments": [
+      {"zh": "要是", "py": "yàoshi", "gl": "if"},
+      {"zh": "有人", "py": "yǒurén", "gl": "someone"},
+      {"zh": "问起", "py": "wènqǐ", "gl": "asks about it"},
+      {"zh": "，"},
+      {"zh": "就", "py": "jiù", "gl": "then"},
+      {"zh": "说", "py": "shuō", "gl": "say"},
+      {"zh": "头", "py": "tóu", "gl": "head"},
+      {"zh": "冷", "py": "lěng", "gl": "is cold"},
+      {"zh": "，"},
+      {"zh": "而", "py": "ér", "gl": "and"},
+      {"zh": "毛线帽", "py": "máoxiànmào", "gl": "wool hat"},
+      {"zh": "正好", "py": "zhènghǎo", "gl": "happens to"},
+      {"zh": "在", "py": "zài", "gl": "(in progress)"},
+      {"zh": "洗", "py": "xǐ", "gl": "be washed"},
+      {"zh": "。"}
+     ],
+     "start": 140.0,
+     "end": 145.0
+    }
+   ]
+  },
+  {
+   "id": "p9",
+   "type": "heading",
+   "sentences": [
+    {
+     "id": "s020",
+     "zh": "罗宋汤遇上饺子",
+     "en": "Borscht Meets Dumplings",
+     "segments": [
+      {"zh": "罗宋汤", "py": "luósòngtāng", "gl": "borscht"},
+      {"zh": "遇上", "py": "yùshàng", "gl": "meets"},
+      {"zh": "饺子", "py": "jiǎozi", "gl": "dumplings"}
+     ],
+     "start": 145.0,
+     "end": 147.93
+    }
+   ]
+  },
+  {
+   "id": "p10",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s021",
+     "zh": "昨晚女朋友煮了罗宋汤，也就是乌克兰的甜菜汤，史蒂文说她“做得太棒了”。",
+     "en": "Last night his girlfriend made borscht, the Ukrainian beet soup, and Steven says she \"did an amazing job.\"",
+     "segments": [
+      {"zh": "昨晚", "py": "zuówǎn", "gl": "last night"},
+      {"zh": "女朋友", "py": "nǚpéngyou", "gl": "girlfriend"},
+      {"zh": "煮", "py": "zhǔ", "gl": "cook"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "罗宋汤", "py": "luósòngtāng", "gl": "borscht"},
+      {"zh": "，"},
+      {"zh": "也就是", "py": "yějiùshì", "gl": "that is"},
+      {"zh": "乌克兰", "py": "Wūkèlán", "gl": "Ukraine"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "甜菜汤", "py": "tiáncàitāng", "gl": "beet soup"},
+      {"zh": "，"},
+      {"zh": "史蒂文", "py": "Shǐdìwén", "gl": "Steven"},
+      {"zh": "说", "py": "shuō", "gl": "say"},
+      {"zh": "她", "py": "tā", "gl": "she"},
+      {"zh": "“"},
+      {"zh": "做", "py": "zuò", "gl": "make"},
+      {"zh": "得", "py": "de", "gl": "(complement marker)"},
+      {"zh": "太", "py": "tài", "gl": "so"},
+      {"zh": "棒", "py": "bàng", "gl": "great"},
+      {"zh": "了", "py": "le", "gl": "(emphasis)"},
+      {"zh": "”"},
+      {"zh": "。"}
+     ],
+     "start": 149.04,
+     "end": 156.26
+    },
+    {
+     "id": "s022",
+     "zh": "她用一把让他心里发怵的大刀，切了整整两个小时。",
+     "en": "She chopped for two whole hours with a big knife that made him nervous.",
+     "segments": [
+      {"zh": "她", "py": "tā", "gl": "she"},
+      {"zh": "用", "py": "yòng", "gl": "use"},
+      {"zh": "一", "py": "yì", "gl": "one"},
+      {"zh": "把", "py": "bǎ", "gl": "(measure word: tools)"},
+      {"zh": "让", "py": "ràng", "gl": "make"},
+      {"zh": "他", "py": "tā", "gl": "him"},
+      {"zh": "心里", "py": "xīnli", "gl": "inside"},
+      {"zh": "发怵", "py": "fāchù", "gl": "feel uneasy"},
+      {"zh": "的", "py": "de", "gl": "(attributive)"},
+      {"zh": "大刀", "py": "dàdāo", "gl": "big knife"},
+      {"zh": "，"},
+      {"zh": "切", "py": "qiē", "gl": "chop"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "整整", "py": "zhěngzhěng", "gl": "a full"},
+      {"zh": "两", "py": "liǎng", "gl": "two"},
+      {"zh": "个", "py": "ge", "gl": "(measure word)"},
+      {"zh": "小时", "py": "xiǎoshí", "gl": "hours"},
+      {"zh": "。"}
+     ],
+     "start": 156.26,
+     "end": 162.25
+    }
+   ]
+  },
+  {
+   "id": "p11",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s023",
+     "zh": "几天前是冬至，女朋友的妈妈给他们包了一盒饺子。",
+     "en": "A few days ago was the winter solstice, and his girlfriend's mom made them a box of dumplings.",
+     "segments": [
+      {"zh": "几", "py": "jǐ", "gl": "a few"},
+      {"zh": "天", "py": "tiān", "gl": "days"},
+      {"zh": "前", "py": "qián", "gl": "ago"},
+      {"zh": "是", "py": "shì", "gl": "was"},
+      {"zh": "冬至", "py": "Dōngzhì", "gl": "winter solstice"},
+      {"zh": "，"},
+      {"zh": "女朋友", "py": "nǚpéngyou", "gl": "girlfriend"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "妈妈", "py": "māma", "gl": "mom"},
+      {"zh": "给", "py": "gěi", "gl": "for"},
+      {"zh": "他们", "py": "tāmen", "gl": "them"},
+      {"zh": "包", "py": "bāo", "gl": "wrap"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "一", "py": "yì", "gl": "one"},
+      {"zh": "盒", "py": "hé", "gl": "box"},
+      {"zh": "饺子", "py": "jiǎozi", "gl": "dumplings"},
+      {"zh": "。"}
+     ],
+     "start": 163.12,
+     "end": 168.02
+    },
+    {
+     "id": "s024",
+     "zh": "于是他们把饺子扔进了罗宋汤。",
+     "en": "So they tossed the dumplings into the borscht.",
+     "segments": [
+      {"zh": "于是", "py": "yúshì", "gl": "so"},
+      {"zh": "他们", "py": "tāmen", "gl": "they"},
+      {"zh": "把", "py": "bǎ", "gl": "(object marker)"},
+      {"zh": "饺子", "py": "jiǎozi", "gl": "dumplings"},
+      {"zh": "扔进", "py": "rēngjìn", "gl": "toss into"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "罗宋汤", "py": "luósòngtāng", "gl": "borscht"},
+      {"zh": "。"}
+     ],
+     "start": 168.02,
+     "end": 171.99
+    },
+    {
+     "id": "s025",
+     "zh": "“传统，难道就是这样诞生的？”",
+     "en": "\"Is this how traditions are born?\"",
+     "segments": [
+      {"zh": "“"},
+      {"zh": "传统", "py": "chuántǒng", "gl": "tradition"},
+      {"zh": "，"},
+      {"zh": "难道", "py": "nándào", "gl": "could it be"},
+      {"zh": "就是", "py": "jiùshì", "gl": "exactly"},
+      {"zh": "这样", "py": "zhèyàng", "gl": "this way"},
+      {"zh": "诞生", "py": "dànshēng", "gl": "be born"},
+      {"zh": "的", "py": "de", "gl": "(emphasis)"},
+      {"zh": "？"},
+      {"zh": "”"}
+     ],
+     "start": 172.5,
+     "end": 176.01
+    },
+    {
+     "id": "s026",
+     "zh": "两种味道出奇地搭，现在它已经成了家里的新传统。",
+     "en": "The two flavors go surprisingly well together, and now it's become a new tradition at home.",
+     "segments": [
+      {"zh": "两", "py": "liǎng", "gl": "two"},
+      {"zh": "种", "py": "zhǒng", "gl": "kinds"},
+      {"zh": "味道", "py": "wèidao", "gl": "flavors"},
+      {"zh": "出奇", "py": "chūqí", "gl": "surprisingly"},
+      {"zh": "地", "py": "de", "gl": "(adverbial)"},
+      {"zh": "搭", "py": "dā", "gl": "go together"},
+      {"zh": "，"},
+      {"zh": "现在", "py": "xiànzài", "gl": "now"},
+      {"zh": "它", "py": "tā", "gl": "it"},
+      {"zh": "已经", "py": "yǐjīng", "gl": "already"},
+      {"zh": "成", "py": "chéng", "gl": "become"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "家里", "py": "jiāli", "gl": "at home"},
+      {"zh": "的", "py": "de", "gl": "(attributive)"},
+      {"zh": "新", "py": "xīn", "gl": "new"},
+      {"zh": "传统", "py": "chuántǒng", "gl": "tradition"},
+      {"zh": "。"}
+     ],
+     "start": 176.8,
+     "end": 182.59
+    },
+    {
+     "id": "s027",
+     "zh": "关于甜菜，他要提醒一句：它会把搅拌机染红，第二天还会让你虚惊一场，以为自己在流血。",
+     "en": "A word of warning about beets: they'll stain your blender red, and the next day they'll give you a scare, making you think you're bleeding.",
+     "segments": [
+      {"zh": "关于", "py": "guānyú", "gl": "about"},
+      {"zh": "甜菜", "py": "tiáncài", "gl": "beets"},
+      {"zh": "，"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "要", "py": "yào", "gl": "want to"},
+      {"zh": "提醒", "py": "tíxǐng", "gl": "warn"},
+      {"zh": "一", "py": "yí", "gl": "one"},
+      {"zh": "句", "py": "jù", "gl": "sentence"},
+      {"zh": "："},
+      {"zh": "它", "py": "tā", "gl": "it"},
+      {"zh": "会", "py": "huì", "gl": "will"},
+      {"zh": "把", "py": "bǎ", "gl": "(object marker)"},
+      {"zh": "搅拌机", "py": "jiǎobànjī", "gl": "blender"},
+      {"zh": "染红", "py": "rǎnhóng", "gl": "dye red"},
+      {"zh": "，"},
+      {"zh": "第二天", "py": "dì'èrtiān", "gl": "next day"},
+      {"zh": "还", "py": "hái", "gl": "also"},
+      {"zh": "会", "py": "huì", "gl": "will"},
+      {"zh": "让", "py": "ràng", "gl": "make"},
+      {"zh": "你", "py": "nǐ", "gl": "you"},
+      {"zh": "虚惊一场", "py": "xūjīngyìchǎng", "gl": "false alarm"},
+      {"zh": "，"},
+      {"zh": "以为", "py": "yǐwéi", "gl": "wrongly think"},
+      {"zh": "自己", "py": "zìjǐ", "gl": "oneself"},
+      {"zh": "在", "py": "zài", "gl": "(in progress)"},
+      {"zh": "流血", "py": "liúxuè", "gl": "bleed"},
+      {"zh": "。"}
+     ],
+     "start": 183.16,
+     "end": 192.65
+    }
+   ]
+  },
+  {
+   "id": "p12",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s028",
+     "zh": "接下来的菜单：",
+     "en": "Next on the menu:",
+     "segments": [
+      {"zh": "接下来", "py": "jiēxiàlái", "gl": "next"},
+      {"zh": "的", "py": "de", "gl": "(attributive)"},
+      {"zh": "菜单", "py": "càidān", "gl": "menu"},
+      {"zh": "："}
+     ],
+     "start": 193.46,
+     "end": 195.15
+    }
+   ]
+  },
+  {
+   "id": "p13",
+   "type": "item",
+   "sentences": [
+    {
+     "id": "s029",
+     "zh": "波兰饺子（pierogi）：大概周日做。",
+     "en": "Polish dumplings (pierogi): probably on Sunday.",
+     "segments": [
+      {"zh": "波兰", "py": "Bōlán", "gl": "Polish"},
+      {"zh": "饺子", "py": "jiǎozi", "gl": "dumplings"},
+      {"zh": "（"},
+      {"zh": "pierogi"},
+      {"zh": "）"},
+      {"zh": "："},
+      {"zh": "大概", "py": "dàgài", "gl": "probably"},
+      {"zh": "周日", "py": "zhōurì", "gl": "Sunday"},
+      {"zh": "做", "py": "zuò", "gl": "make"},
+      {"zh": "。"}
+     ],
+     "start": 195.54,
+     "end": 200.35
+    }
+   ]
+  },
+  {
+   "id": "p14",
+   "type": "item",
+   "sentences": [
+    {
+     "id": "s030",
+     "zh": "库蒂亚（kutia）：等订到小麦就做。",
+     "en": "Kutia: as soon as the wheat he ordered arrives.",
+     "segments": [
+      {"zh": "库蒂亚", "py": "Kùdìyà", "gl": "kutia"},
+      {"zh": "（"},
+      {"zh": "kutia"},
+      {"zh": "）"},
+      {"zh": "："},
+      {"zh": "等", "py": "děng", "gl": "once"},
+      {"zh": "订到", "py": "dìngdào", "gl": "get by ordering"},
+      {"zh": "小麦", "py": "xiǎomài", "gl": "wheat"},
+      {"zh": "就", "py": "jiù", "gl": "then"},
+      {"zh": "做", "py": "zuò", "gl": "make"},
+      {"zh": "。"}
+     ],
+     "start": 202.44,
+     "end": 205.35
+    }
+   ]
+  },
+  {
+   "id": "p15",
+   "type": "item",
+   "sentences": [
+    {
+     "id": "s031",
+     "zh": "把波兰饺子带来中国：没戏。",
+     "en": "Bringing pierogi to China: no chance.",
+     "segments": [
+      {"zh": "把", "py": "bǎ", "gl": "(object marker)"},
+      {"zh": "波兰", "py": "Bōlán", "gl": "Polish"},
+      {"zh": "饺子", "py": "jiǎozi", "gl": "dumplings"},
+      {"zh": "带来", "py": "dàilái", "gl": "bring"},
+      {"zh": "中国", "py": "Zhōngguó", "gl": "China"},
+      {"zh": "："},
+      {"zh": "没戏", "py": "méixì", "gl": "no chance"},
+      {"zh": "。"}
+     ],
+     "start": 206.06,
+     "end": 209.67
+    },
+    {
+     "id": "s032",
+     "zh": "加拿大连他的鸭腿都不让带，中国多半也不欢迎国宝饺子的“对手”。",
+     "en": "Canada wouldn't even let him bring his duck legs, and China probably won't welcome a \"rival\" to its national-treasure dumplings either.",
+     "segments": [
+      {"zh": "加拿大", "py": "Jiānádà", "gl": "Canada"},
+      {"zh": "连", "py": "lián", "gl": "even"},
+      {"zh": "他", "py": "tā", "gl": "his"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "鸭腿", "py": "yātuǐ", "gl": "duck legs"},
+      {"zh": "都", "py": "dōu", "gl": "(with 连: even)"},
+      {"zh": "不", "py": "bú", "gl": "not"},
+      {"zh": "让", "py": "ràng", "gl": "allow"},
+      {"zh": "带", "py": "dài", "gl": "bring"},
+      {"zh": "，"},
+      {"zh": "中国", "py": "Zhōngguó", "gl": "China"},
+      {"zh": "多半", "py": "duōbàn", "gl": "probably"},
+      {"zh": "也", "py": "yě", "gl": "also"},
+      {"zh": "不", "py": "bù", "gl": "not"},
+      {"zh": "欢迎", "py": "huānyíng", "gl": "welcome"},
+      {"zh": "国宝", "py": "guóbǎo", "gl": "national treasure"},
+      {"zh": "饺子", "py": "jiǎozi", "gl": "dumplings"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "“"},
+      {"zh": "对手", "py": "duìshǒu", "gl": "rival"},
+      {"zh": "”"},
+      {"zh": "。"}
+     ],
+     "start": 209.88,
+     "end": 216.29
+    }
+   ]
+  },
+  {
+   "id": "p16",
+   "type": "heading",
+   "sentences": [
+    {
+     "id": "s033",
+     "zh": "最后一次作业",
+     "en": "The Last Assignment",
+     "segments": [
+      {"zh": "最后", "py": "zuìhòu", "gl": "last"},
+      {"zh": "一次", "py": "yícì", "gl": "one time"},
+      {"zh": "作业", "py": "zuòyè", "gl": "homework"}
+     ],
+     "start": 216.48,
+     "end": 218.31
+    }
+   ]
+  },
+  {
+   "id": "p17",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s034",
+     "zh": "明天就是圣诞节，史蒂文送给学生的最后一份“礼物”是……再来一次作业。",
+     "en": "Tomorrow is Christmas, and Steven's last \"gift\" to his students is... one more assignment.",
+     "segments": [
+      {"zh": "明天", "py": "míngtiān", "gl": "tomorrow"},
+      {"zh": "就是", "py": "jiùshì", "gl": "is (precisely)"},
+      {"zh": "圣诞节", "py": "Shèngdànjié", "gl": "Christmas"},
+      {"zh": "，"},
+      {"zh": "史蒂文", "py": "Shǐdìwén", "gl": "Steven"},
+      {"zh": "送给", "py": "sònggěi", "gl": "give to"},
+      {"zh": "学生", "py": "xuésheng", "gl": "students"},
+      {"zh": "的", "py": "de", "gl": "(possessive particle)"},
+      {"zh": "最后", "py": "zuìhòu", "gl": "last"},
+      {"zh": "一份", "py": "yífèn", "gl": "one (portion)"},
+      {"zh": "“"},
+      {"zh": "礼物", "py": "lǐwù", "gl": "gift"},
+      {"zh": "”"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "……"},
+      {"zh": "再", "py": "zài", "gl": "again"},
+      {"zh": "来", "py": "lái", "gl": "have (another)"},
+      {"zh": "一次", "py": "yícì", "gl": "one time"},
+      {"zh": "作业", "py": "zuòyè", "gl": "assignment"},
+      {"zh": "。"}
+     ],
+     "start": 218.96,
+     "end": 228.03
+    },
+    {
+     "id": "s035",
+     "zh": "成绩这样分配：",
+     "en": "The grade is broken down like this:",
+     "segments": [
+      {"zh": "成绩", "py": "chéngjì", "gl": "grade"},
+      {"zh": "这样", "py": "zhèyàng", "gl": "like this"},
+      {"zh": "分配", "py": "fēnpèi", "gl": "be allocated"},
+      {"zh": "："}
+     ],
+     "start": 228.6,
+     "end": 230.43
+    }
+   ]
+  },
+  {
+   "id": "p18",
+   "type": "item",
+   "sentences": [
+    {
+     "id": "s036",
+     "zh": "课堂参与和期中： 4分",
+     "en": "Class participation and midterm: 4 points",
+     "segments": [
+      {"zh": "课堂", "py": "kètáng", "gl": "classroom"},
+      {"zh": "参与", "py": "cānyù", "gl": "participation"},
+      {"zh": "和", "py": "hé", "gl": "and"},
+      {"zh": "期中", "py": "qīzhōng", "gl": "midterm"},
+      {"zh": "："},
+      {"zh": " "},
+      {"zh": "4"},
+      {"zh": "分", "py": "fēn", "gl": "points"}
+     ],
+     "start": 231.0,
+     "end": 234.41
+    }
+   ]
+  },
+  {
+   "id": "p19",
+   "type": "item",
+   "sentences": [
+    {
+     "id": "s037",
+     "zh": "个人PPT： 3分。",
+     "en": "Individual PPT: 3 points.",
+     "segments": [
+      {"zh": "个人", "py": "gèrén", "gl": "individual"},
+      {"zh": "PPT"},
+      {"zh": "："},
+      {"zh": " "},
+      {"zh": "3"},
+      {"zh": "分", "py": "fēn", "gl": "points"},
+      {"zh": "。"}
+     ],
+     "start": 234.92,
+     "end": 237.52
+    },
+    {
+     "id": "s038",
+     "zh": "明天当面检查，没做就没分。",
+     "en": "It will be checked in person tomorrow; if you didn't do it, you get no points.",
+     "segments": [
+      {"zh": "明天", "py": "míngtiān", "gl": "tomorrow"},
+      {"zh": "当面", "py": "dāngmiàn", "gl": "in person"},
+      {"zh": "检查", "py": "jiǎnchá", "gl": "check"},
+      {"zh": "，"},
+      {"zh": "没", "py": "méi", "gl": "not (done)"},
+      {"zh": "做", "py": "zuò", "gl": "do"},
+      {"zh": "就", "py": "jiù", "gl": "then"},
+      {"zh": "没", "py": "méi", "gl": "have no"},
+      {"zh": "分", "py": "fēn", "gl": "points"},
+      {"zh": "。"}
+     ],
+     "start": 237.52,
+     "end": 241.71
+    }
+   ]
+  },
+  {
+   "id": "p20",
+   "type": "item",
+   "sentences": [
+    {
+     "id": "s039",
+     "zh": "学期总结视频： 3分。",
+     "en": "End-of-semester summary video: 3 points.",
+     "segments": [
+      {"zh": "学期", "py": "xuéqī", "gl": "semester"},
+      {"zh": "总结", "py": "zǒngjié", "gl": "summary"},
+      {"zh": "视频", "py": "shìpín", "gl": "video"},
+      {"zh": "："},
+      {"zh": " "},
+      {"zh": "3"},
+      {"zh": "分", "py": "fēn", "gl": "points"},
+      {"zh": "。"}
+     ],
+     "start": 242.5,
+     "end": 245.46
+    },
+    {
+     "id": "s040",
+     "zh": "时长两分钟，必须是学生自己的声音。",
+     "en": "It should be two minutes long and must be in the student's own voice.",
+     "segments": [
+      {"zh": "时长", "py": "shícháng", "gl": "duration"},
+      {"zh": "两", "py": "liǎng", "gl": "two"},
+      {"zh": "分钟", "py": "fēnzhōng", "gl": "minutes"},
+      {"zh": "，"},
+      {"zh": "必须", "py": "bìxū", "gl": "must"},
+      {"zh": "是", "py": "shì", "gl": "be"},
+      {"zh": "学生", "py": "xuésheng", "gl": "student"},
+      {"zh": "自己", "py": "zìjǐ", "gl": "own"},
+      {"zh": "的", "py": "de", "gl": "(possessive particle)"},
+      {"zh": "声音", "py": "shēngyīn", "gl": "voice"},
+      {"zh": "。"}
+     ],
+     "start": 245.46,
+     "end": 249.62
+    },
+    {
+     "id": "s041",
+     "zh": "脚本和剪辑可以用AI。",
+     "en": "AI can be used for the script and editing.",
+     "segments": [
+      {"zh": "脚本", "py": "jiǎoběn", "gl": "script"},
+      {"zh": "和", "py": "hé", "gl": "and"},
+      {"zh": "剪辑", "py": "jiǎnjí", "gl": "editing"},
+      {"zh": "可以", "py": "kěyǐ", "gl": "can"},
+      {"zh": "用", "py": "yòng", "gl": "use"},
+      {"zh": "AI"},
+      {"zh": "。"}
+     ],
+     "start": 249.62,
+     "end": 252.55
+    }
+   ]
+  },
+  {
+   "id": "p21",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s042",
+     "zh": "视频可以是学期回顾，也可以讲讲第一学期的个人故事，比如一起堆的雪人、食堂的饭菜、新交的朋友。",
+     "en": "The video can be a review of the semester, or tell a personal story from their first semester, like a snowman they built together, the cafeteria food, or new friends they've made.",
+     "segments": [
+      {"zh": "视频", "py": "shìpín", "gl": "video"},
+      {"zh": "可以", "py": "kěyǐ", "gl": "can"},
+      {"zh": "是", "py": "shì", "gl": "be"},
+      {"zh": "学期", "py": "xuéqī", "gl": "semester"},
+      {"zh": "回顾", "py": "huígù", "gl": "review"},
+      {"zh": "，"},
+      {"zh": "也", "py": "yě", "gl": "also"},
+      {"zh": "可以", "py": "kěyǐ", "gl": "can"},
+      {"zh": "讲讲", "py": "jiǎngjiang", "gl": "talk about"},
+      {"zh": "第一", "py": "dìyī", "gl": "first"},
+      {"zh": "学期", "py": "xuéqī", "gl": "semester"},
+      {"zh": "的", "py": "de", "gl": "(possessive particle)"},
+      {"zh": "个人", "py": "gèrén", "gl": "personal"},
+      {"zh": "故事", "py": "gùshi", "gl": "story"},
+      {"zh": "，"},
+      {"zh": "比如", "py": "bǐrú", "gl": "for example"},
+      {"zh": "一起", "py": "yìqǐ", "gl": "together"},
+      {"zh": "堆", "py": "duī", "gl": "build (pile)"},
+      {"zh": "的", "py": "de", "gl": "(attributive particle)"},
+      {"zh": "雪人", "py": "xuěrén", "gl": "snowman"},
+      {"zh": "、"},
+      {"zh": "食堂", "py": "shítáng", "gl": "cafeteria"},
+      {"zh": "的", "py": "de", "gl": "(possessive particle)"},
+      {"zh": "饭菜", "py": "fàncài", "gl": "food"},
+      {"zh": "、"},
+      {"zh": "新", "py": "xīn", "gl": "newly"},
+      {"zh": "交", "py": "jiāo", "gl": "make (friends)"},
+      {"zh": "的", "py": "de", "gl": "(attributive particle)"},
+      {"zh": "朋友", "py": "péngyou", "gl": "friends"},
+      {"zh": "。"}
+     ],
+     "start": 253.36,
+     "end": 265.37
+    },
+    {
+     "id": "s043",
+     "zh": "评分他会手下留情。",
+     "en": "He'll go easy on the grading.",
+     "segments": [
+      {"zh": "评分", "py": "píngfēn", "gl": "grading"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "会", "py": "huì", "gl": "will"},
+      {"zh": "手下留情", "py": "shǒuxiàliúqíng", "gl": "go easy"},
+      {"zh": "。"}
+     ],
+     "start": 265.96,
+     "end": 268.31
+    },
+    {
+     "id": "s044",
+     "zh": "真正头疼的是提交方式：学校用 Brightspace 和 Google Drive，他两个都不会用，多半只能课上用 AirDrop。",
+     "en": "The real headache is how to submit: the school uses Brightspace and Google Drive, he can't use either, so they'll most likely have to use AirDrop in class.",
+     "segments": [
+      {"zh": "真正", "py": "zhēnzhèng", "gl": "real"},
+      {"zh": "头疼", "py": "tóuténg", "gl": "headache"},
+      {"zh": "的", "py": "de", "gl": "(nominalizer)"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "提交", "py": "tíjiāo", "gl": "submission"},
+      {"zh": "方式", "py": "fāngshì", "gl": "method"},
+      {"zh": "："},
+      {"zh": "学校", "py": "xuéxiào", "gl": "school"},
+      {"zh": "用", "py": "yòng", "gl": "uses"},
+      {"zh": " "},
+      {"zh": "Brightspace"},
+      {"zh": " "},
+      {"zh": "和", "py": "hé", "gl": "and"},
+      {"zh": " "},
+      {"zh": "Google Drive"},
+      {"zh": "，"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "两个", "py": "liǎngge", "gl": "both"},
+      {"zh": "都", "py": "dōu", "gl": "all"},
+      {"zh": "不会", "py": "búhuì", "gl": "can't"},
+      {"zh": "用", "py": "yòng", "gl": "use"},
+      {"zh": "，"},
+      {"zh": "多半", "py": "duōbàn", "gl": "most likely"},
+      {"zh": "只能", "py": "zhǐnéng", "gl": "can only"},
+      {"zh": "课上", "py": "kèshang", "gl": "in class"},
+      {"zh": "用", "py": "yòng", "gl": "use"},
+      {"zh": " "},
+      {"zh": "AirDrop"},
+      {"zh": "。"}
+     ],
+     "start": 268.84,
+     "end": 279.16
+    }
+   ]
+  },
+  {
+   "id": "p22",
+   "type": "heading",
+   "sentences": [
+    {
+     "id": "s045",
+     "zh": "作文答疑的疲劳",
+     "en": "Fatigue from answering essay questions",
+     "segments": [
+      {"zh": "作文", "py": "zuòwén", "gl": "essay"},
+      {"zh": "答疑", "py": "dáyí", "gl": "answering questions"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "疲劳", "py": "píláo", "gl": "fatigue"}
+     ],
+     "start": 279.16,
+     "end": 282.03
+    }
+   ]
+  },
+  {
+   "id": "p23",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s046",
+     "zh": "史蒂文不想再布置作文，不然一直到考试前都得批改。",
+     "en": "Steven doesn't want to assign any more essays, or else he'll have to mark them all the way up to the exam.",
+     "segments": [
+      {"zh": "史蒂文", "py": "Shǐdìwén", "gl": "Steven"},
+      {"zh": "不想", "py": "bùxiǎng", "gl": "doesn't want"},
+      {"zh": "再", "py": "zài", "gl": "again, anymore"},
+      {"zh": "布置", "py": "bùzhì", "gl": "assign"},
+      {"zh": "作文", "py": "zuòwén", "gl": "essays"},
+      {"zh": "，"},
+      {"zh": "不然", "py": "bùrán", "gl": "otherwise"},
+      {"zh": "一直", "py": "yìzhí", "gl": "all the way"},
+      {"zh": "到", "py": "dào", "gl": "until"},
+      {"zh": "考试", "py": "kǎoshì", "gl": "exam"},
+      {"zh": "前", "py": "qián", "gl": "before"},
+      {"zh": "都", "py": "dōu", "gl": "(emphasis) all"},
+      {"zh": "得", "py": "děi", "gl": "have to"},
+      {"zh": "批改", "py": "pīgǎi", "gl": "mark, correct"},
+      {"zh": "。"}
+     ],
+     "start": 283.58,
+     "end": 289.61
+    },
+    {
+     "id": "s047",
+     "zh": "他打算让学生对照评分标准去问 DeepSeek，自己则提供答疑时间。",
+     "en": "He plans to have students ask DeepSeek using the marking criteria, while he himself offers Q&A sessions.",
+     "segments": [
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "打算", "py": "dǎsuàn", "gl": "plans"},
+      {"zh": "让", "py": "ràng", "gl": "have, let"},
+      {"zh": "学生", "py": "xuésheng", "gl": "students"},
+      {"zh": "对照", "py": "duìzhào", "gl": "against, comparing with"},
+      {"zh": "评分", "py": "píngfēn", "gl": "marking"},
+      {"zh": "标准", "py": "biāozhǔn", "gl": "criteria"},
+      {"zh": "去", "py": "qù", "gl": "go (to do)"},
+      {"zh": "问", "py": "wèn", "gl": "ask"},
+      {"zh": " "},
+      {"zh": "DeepSeek"},
+      {"zh": "，"},
+      {"zh": "自己", "py": "zìjǐ", "gl": "himself"},
+      {"zh": "则", "py": "zé", "gl": "while, instead"},
+      {"zh": "提供", "py": "tígōng", "gl": "provide"},
+      {"zh": "答疑", "py": "dáyí", "gl": "Q&A"},
+      {"zh": "时间", "py": "shíjiān", "gl": "time, sessions"},
+      {"zh": "。"}
+     ],
+     "start": 290.28,
+     "end": 297.39
+    },
+    {
+     "id": "s048",
+     "zh": "两个月来，答疑多半是雅思口语练习，最近两周的作文问题更是耗尽脑力。",
+     "en": "Over the past two months, the Q&A sessions have mostly been IELTS speaking practice, and the essay questions of the last two weeks have been especially draining mentally.",
+     "segments": [
+      {"zh": "两", "py": "liǎng", "gl": "two"},
+      {"zh": "个", "py": "ge", "gl": "(measure word)"},
+      {"zh": "月", "py": "yuè", "gl": "months"},
+      {"zh": "来", "py": "lái", "gl": "over the past"},
+      {"zh": "，"},
+      {"zh": "答疑", "py": "dáyí", "gl": "Q&A sessions"},
+      {"zh": "多半", "py": "duōbàn", "gl": "mostly"},
+      {"zh": "是", "py": "shì", "gl": "are"},
+      {"zh": "雅思", "py": "Yǎsī", "gl": "IELTS"},
+      {"zh": "口语", "py": "kǒuyǔ", "gl": "speaking"},
+      {"zh": "练习", "py": "liànxí", "gl": "practice"},
+      {"zh": "，"},
+      {"zh": "最近", "py": "zuìjìn", "gl": "recent"},
+      {"zh": "两", "py": "liǎng", "gl": "two"},
+      {"zh": "周", "py": "zhōu", "gl": "weeks"},
+      {"zh": "的", "py": "de", "gl": "(modifier)"},
+      {"zh": "作文", "py": "zuòwén", "gl": "essay"},
+      {"zh": "问题", "py": "wèntí", "gl": "questions"},
+      {"zh": "更是", "py": "gèngshì", "gl": "even more so"},
+      {"zh": "耗尽", "py": "hàojìn", "gl": "exhaust"},
+      {"zh": "脑力", "py": "nǎolì", "gl": "mental energy"},
+      {"zh": "。"}
+     ],
+     "start": 298.68,
+     "end": 307.41
+    },
+    {
+     "id": "s049",
+     "zh": "他还不能敷衍，因为有些学生会录音。",
+     "en": "He also can't just go through the motions, because some students record the sessions.",
+     "segments": [
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "还", "py": "hái", "gl": "also"},
+      {"zh": "不能", "py": "bùnéng", "gl": "can't"},
+      {"zh": "敷衍", "py": "fūyǎn", "gl": "go through the motions"},
+      {"zh": "，"},
+      {"zh": "因为", "py": "yīnwèi", "gl": "because"},
+      {"zh": "有些", "py": "yǒuxiē", "gl": "some"},
+      {"zh": "学生", "py": "xuésheng", "gl": "students"},
+      {"zh": "会", "py": "huì", "gl": "will"},
+      {"zh": "录音", "py": "lùyīn", "gl": "record audio"},
+      {"zh": "。"}
+     ],
+     "start": 307.86,
+     "end": 311.36
+    }
+   ]
+  },
+  {
+   "id": "p24",
+   "type": "heading",
+   "sentences": [
+    {
+     "id": "s050",
+     "zh": "Claude 毁了圣诞节吗？",
+     "en": "Did Claude ruin Christmas?",
+     "segments": [
+      {"zh": "Claude"},
+      {"zh": " "},
+      {"zh": "毁", "py": "huǐ", "gl": "ruin"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "圣诞节", "py": "Shèngdànjié", "gl": "Christmas"},
+      {"zh": "吗", "py": "ma", "gl": "(question particle)"},
+      {"zh": "？"}
+     ],
+     "start": 311.36,
+     "end": 314.23
+    }
+   ]
+  },
+  {
+   "id": "p25",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s051",
+     "zh": "Claude 送了他一次免费额度重置，明天下午到期，而且到1月4日都是双倍额度。",
+     "en": "Claude gave him a free usage-limit reset that expires tomorrow afternoon, and on top of that, limits are doubled until January 4th.",
+     "segments": [
+      {"zh": "Claude"},
+      {"zh": " "},
+      {"zh": "送", "py": "sòng", "gl": "give (as gift)"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "他", "py": "tā", "gl": "him"},
+      {"zh": "一次", "py": "yí cì", "gl": "one (time)"},
+      {"zh": "免费", "py": "miǎnfèi", "gl": "free"},
+      {"zh": "额度", "py": "édù", "gl": "usage limit"},
+      {"zh": "重置", "py": "chóngzhì", "gl": "reset"},
+      {"zh": "，"},
+      {"zh": "明天", "py": "míngtiān", "gl": "tomorrow"},
+      {"zh": "下午", "py": "xiàwǔ", "gl": "afternoon"},
+      {"zh": "到期", "py": "dàoqī", "gl": "expire"},
+      {"zh": "，"},
+      {"zh": "而且", "py": "érqiě", "gl": "and also"},
+      {"zh": "到", "py": "dào", "gl": "until"},
+      {"zh": "1"},
+      {"zh": "月", "py": "yuè", "gl": "month"},
+      {"zh": "4"},
+      {"zh": "日", "py": "rì", "gl": "day"},
+      {"zh": "都", "py": "dōu", "gl": "all along"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "双倍", "py": "shuāngbèi", "gl": "double"},
+      {"zh": "额度", "py": "édù", "gl": "usage limit"},
+      {"zh": "。"}
+     ],
+     "start": 314.56,
+     "end": 323.22
+    },
+    {
+     "id": "s052",
+     "zh": "他理解这是节日促销，可这样一来，陪电脑的时间多了，陪家人的时间少了。",
+     "en": "He understands it's a holiday promotion, but this way he spends more time with the computer and less time with his family.",
+     "segments": [
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "理解", "py": "lǐjiě", "gl": "understand"},
+      {"zh": "这", "py": "zhè", "gl": "this"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "节日", "py": "jiérì", "gl": "holiday"},
+      {"zh": "促销", "py": "cùxiāo", "gl": "promotion"},
+      {"zh": "，"},
+      {"zh": "可", "py": "kě", "gl": "but"},
+      {"zh": "这样一来", "py": "zhèyàng yìlái", "gl": "as a result"},
+      {"zh": "，"},
+      {"zh": "陪", "py": "péi", "gl": "keep company"},
+      {"zh": "电脑", "py": "diànnǎo", "gl": "computer"},
+      {"zh": "的", "py": "de", "gl": "(modifier marker)"},
+      {"zh": "时间", "py": "shíjiān", "gl": "time"},
+      {"zh": "多", "py": "duō", "gl": "more"},
+      {"zh": "了", "py": "le", "gl": "(change of state)"},
+      {"zh": "，"},
+      {"zh": "陪", "py": "péi", "gl": "keep company"},
+      {"zh": "家人", "py": "jiārén", "gl": "family"},
+      {"zh": "的", "py": "de", "gl": "(modifier marker)"},
+      {"zh": "时间", "py": "shíjiān", "gl": "time"},
+      {"zh": "少", "py": "shǎo", "gl": "less"},
+      {"zh": "了", "py": "le", "gl": "(change of state)"},
+      {"zh": "。"}
+     ],
+     "start": 323.22,
+     "end": 331.97
+    },
+    {
+     "id": "s053",
+     "zh": "正如他所说：“你更看重机器人，还是身边的人？”",
+     "en": "As he put it: \"Do you value the robots more, or the people around you?\"",
+     "segments": [
+      {"zh": "正如", "py": "zhèngrú", "gl": "just as"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "所", "py": "suǒ", "gl": "(nominalizer)"},
+      {"zh": "说", "py": "shuō", "gl": "say"},
+      {"zh": "："},
+      {"zh": "“"},
+      {"zh": "你", "py": "nǐ", "gl": "you"},
+      {"zh": "更", "py": "gèng", "gl": "more"},
+      {"zh": "看重", "py": "kànzhòng", "gl": "value"},
+      {"zh": "机器人", "py": "jīqìrén", "gl": "robots"},
+      {"zh": "，"},
+      {"zh": "还是", "py": "háishi", "gl": "or"},
+      {"zh": "身边", "py": "shēnbiān", "gl": "around oneself"},
+      {"zh": "的", "py": "de", "gl": "(modifier marker)"},
+      {"zh": "人", "py": "rén", "gl": "people"},
+      {"zh": "？"},
+      {"zh": "”"}
+     ],
+     "start": 332.24,
+     "end": 337.87
+    }
+   ]
+  },
+  {
+   "id": "p26",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s054",
+     "zh": "话虽如此，他还是想用光额度，让Claude整理文件夹、视频和照片。",
+     "en": "That said, he still wants to use up the limit by having Claude organize his folders, videos and photos.",
+     "segments": [
+      {"zh": "话虽如此", "py": "huàsuīrúcǐ", "gl": "that being said"},
+      {"zh": "，"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "还是", "py": "háishi", "gl": "still"},
+      {"zh": "想", "py": "xiǎng", "gl": "want"},
+      {"zh": "用光", "py": "yòngguāng", "gl": "use up"},
+      {"zh": "额度", "py": "édù", "gl": "usage limit"},
+      {"zh": "，"},
+      {"zh": "让", "py": "ràng", "gl": "have (someone do)"},
+      {"zh": "Claude"},
+      {"zh": "整理", "py": "zhěnglǐ", "gl": "organize"},
+      {"zh": "文件夹", "py": "wénjiànjiā", "gl": "folders"},
+      {"zh": "、"},
+      {"zh": "视频", "py": "shìpín", "gl": "videos"},
+      {"zh": "和", "py": "hé", "gl": "and"},
+      {"zh": "照片", "py": "zhàopiàn", "gl": "photos"},
+      {"zh": "。"}
+     ],
+     "start": 338.58,
+     "end": 345.61
+    },
+    {
+     "id": "s055",
+     "zh": "写作考试在1月4日，正好是双倍额度结束那天。",
+     "en": "The writing exam is on January 4th, exactly the day the double limits end.",
+     "segments": [
+      {"zh": "写作", "py": "xiězuò", "gl": "writing"},
+      {"zh": "考试", "py": "kǎoshì", "gl": "exam"},
+      {"zh": "在", "py": "zài", "gl": "is on"},
+      {"zh": "1"},
+      {"zh": "月", "py": "yuè", "gl": "month"},
+      {"zh": "4"},
+      {"zh": "日", "py": "rì", "gl": "day"},
+      {"zh": "，"},
+      {"zh": "正好", "py": "zhènghǎo", "gl": "exactly"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "双倍", "py": "shuāngbèi", "gl": "double"},
+      {"zh": "额度", "py": "édù", "gl": "usage limit"},
+      {"zh": "结束", "py": "jiéshù", "gl": "end"},
+      {"zh": "那天", "py": "nàtiān", "gl": "that day"},
+      {"zh": "。"}
+     ],
+     "start": 345.88,
+     "end": 350.9
+    }
+   ]
+  },
+  {
+   "id": "p27",
+   "type": "heading",
+   "sentences": [
+    {
+     "id": "s056",
+     "zh": "健身与巧克力派",
+     "en": "Working Out and Chocolate Pies",
+     "segments": [
+      {"zh": "健身", "py": "jiànshēn", "gl": "working out"},
+      {"zh": "与", "py": "yǔ", "gl": "and"},
+      {"zh": "巧克力派", "py": "qiǎokèlìpài", "gl": "chocolate pie"}
+     ],
+     "start": 350.9,
+     "end": 354.19
+    }
+   ]
+  },
+  {
+   "id": "p28",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s057",
+     "zh": "今天没跑步，改练了CrossFit式的HIIT。",
+     "en": "He didn't go running today and did CrossFit-style HIIT instead.",
+     "segments": [
+      {"zh": "今天", "py": "jīntiān", "gl": "today"},
+      {"zh": "没", "py": "méi", "gl": "didn't"},
+      {"zh": "跑步", "py": "pǎobù", "gl": "run"},
+      {"zh": "，"},
+      {"zh": "改", "py": "gǎi", "gl": "instead"},
+      {"zh": "练", "py": "liàn", "gl": "practice; do"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "CrossFit"},
+      {"zh": "式", "py": "shì", "gl": "style"},
+      {"zh": "的", "py": "de", "gl": "(modifier particle)"},
+      {"zh": "HIIT"},
+      {"zh": "。"}
+     ],
+     "start": 354.86,
+     "end": 359.69
+    },
+    {
+     "id": "s058",
+     "zh": "在地下室健身房砸着一颗满是灰的球时，他不禁怀疑，自己的咳嗽是不是这里惹的祸。",
+     "en": "While slamming a dusty ball in the basement gym, he couldn't help wondering whether this place was to blame for his cough.",
+     "segments": [
+      {"zh": "在", "py": "zài", "gl": "at; while"},
+      {"zh": "地下室", "py": "dìxiàshì", "gl": "basement"},
+      {"zh": "健身房", "py": "jiànshēnfáng", "gl": "gym"},
+      {"zh": "砸", "py": "zá", "gl": "slam"},
+      {"zh": "着", "py": "zhe", "gl": "(ongoing action)"},
+      {"zh": "一", "py": "yì", "gl": "one"},
+      {"zh": "颗", "py": "kē", "gl": "(measure word)"},
+      {"zh": "满是", "py": "mǎnshì", "gl": "covered in"},
+      {"zh": "灰", "py": "huī", "gl": "dust"},
+      {"zh": "的", "py": "de", "gl": "(modifier particle)"},
+      {"zh": "球", "py": "qiú", "gl": "ball"},
+      {"zh": "时", "py": "shí", "gl": "when"},
+      {"zh": "，"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "不禁", "py": "bùjīn", "gl": "can't help"},
+      {"zh": "怀疑", "py": "huáiyí", "gl": "wonder; suspect"},
+      {"zh": "，"},
+      {"zh": "自己", "py": "zìjǐ", "gl": "his own"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "咳嗽", "py": "késou", "gl": "cough"},
+      {"zh": "是不是", "py": "shìbushì", "gl": "whether"},
+      {"zh": "这里", "py": "zhèlǐ", "gl": "this place"},
+      {"zh": "惹", "py": "rě", "gl": "cause"},
+      {"zh": "的", "py": "de", "gl": "(emphasis particle)"},
+      {"zh": "祸", "py": "huò", "gl": "trouble"},
+      {"zh": "。"}
+     ],
+     "start": 360.02,
+     "end": 369.61
+    },
+    {
+     "id": "s059",
+     "zh": "女朋友说：“那就别去健身房了。”",
+     "en": "His girlfriend said, \"Then don't go to the gym anymore.\"",
+     "segments": [
+      {"zh": "女朋友", "py": "nǚpéngyou", "gl": "girlfriend"},
+      {"zh": "说", "py": "shuō", "gl": "say"},
+      {"zh": "："},
+      {"zh": "“"},
+      {"zh": "那", "py": "nà", "gl": "then"},
+      {"zh": "就", "py": "jiù", "gl": "just"},
+      {"zh": "别", "py": "bié", "gl": "don't"},
+      {"zh": "去", "py": "qù", "gl": "go"},
+      {"zh": "健身房", "py": "jiànshēnfáng", "gl": "gym"},
+      {"zh": "了", "py": "le", "gl": "(change of state)"},
+      {"zh": "。"},
+      {"zh": "”"}
+     ],
+     "start": 370.04,
+     "end": 374.19
+    },
+    {
+     "id": "s060",
+     "zh": "史蒂文说：“天哪，亲爱的，我可不是想说这个！”",
+     "en": "Steven said, \"Oh my god, honey, that's not what I was trying to say!\"",
+     "segments": [
+      {"zh": "史蒂文", "py": "Shǐdìwén", "gl": "Steven"},
+      {"zh": "说", "py": "shuō", "gl": "say"},
+      {"zh": "："},
+      {"zh": "“"},
+      {"zh": "天哪", "py": "tiānna", "gl": "oh my god"},
+      {"zh": "，"},
+      {"zh": "亲爱的", "py": "qīn'àide", "gl": "honey"},
+      {"zh": "，"},
+      {"zh": "我", "py": "wǒ", "gl": "I"},
+      {"zh": "可", "py": "kě", "gl": "really (emphasis)"},
+      {"zh": "不是", "py": "búshì", "gl": "am not"},
+      {"zh": "想", "py": "xiǎng", "gl": "want"},
+      {"zh": "说", "py": "shuō", "gl": "say"},
+      {"zh": "这个", "py": "zhège", "gl": "this"},
+      {"zh": "！"},
+      {"zh": "”"}
+     ],
+     "start": 374.46,
+     "end": 379.29
+    }
+   ]
+  },
+  {
+   "id": "p29",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s061",
+     "zh": "巧克力派到了。",
+     "en": "The chocolate pies arrived.",
+     "segments": [
+      {"zh": "巧克力派", "py": "qiǎokèlìpài", "gl": "chocolate pie"},
+      {"zh": "到", "py": "dào", "gl": "arrive"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "。"}
+     ],
+     "start": 380.42,
+     "end": 381.98
+    },
+    {
+     "id": "s062",
+     "zh": "给50个学生，现在还剩57个，因为他给了女朋友一个，自己吃了两个。",
+     "en": "Fifty go to the students, and now there are 57 left, because he gave his girlfriend one and ate two himself.",
+     "segments": [
+      {"zh": "给", "py": "gěi", "gl": "give; for"},
+      {"zh": "50"},
+      {"zh": "个", "py": "ge", "gl": "(measure word)"},
+      {"zh": "学生", "py": "xuésheng", "gl": "students"},
+      {"zh": "，"},
+      {"zh": "现在", "py": "xiànzài", "gl": "now"},
+      {"zh": "还", "py": "hái", "gl": "still"},
+      {"zh": "剩", "py": "shèng", "gl": "remain"},
+      {"zh": "57"},
+      {"zh": "个", "py": "ge", "gl": "(measure word)"},
+      {"zh": "，"},
+      {"zh": "因为", "py": "yīnwèi", "gl": "because"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "给", "py": "gěi", "gl": "give"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "女朋友", "py": "nǚpéngyou", "gl": "girlfriend"},
+      {"zh": "一", "py": "yí", "gl": "one"},
+      {"zh": "个", "py": "ge", "gl": "(measure word)"},
+      {"zh": "，"},
+      {"zh": "自己", "py": "zìjǐ", "gl": "himself"},
+      {"zh": "吃", "py": "chī", "gl": "eat"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "两", "py": "liǎng", "gl": "two"},
+      {"zh": "个", "py": "ge", "gl": "(measure word)"},
+      {"zh": "。"}
+     ],
+     "start": 381.98,
+     "end": 389.34
+    }
+   ]
+  },
+  {
+   "id": "p30",
+   "type": "heading",
+   "sentences": [
+    {
+     "id": "s063",
+     "zh": "黄金、美元与人民币",
+     "en": "Gold, the US Dollar and the Renminbi",
+     "segments": [
+      {"zh": "黄金", "py": "huángjīn", "gl": "gold"},
+      {"zh": "、"},
+      {"zh": "美元", "py": "Měiyuán", "gl": "US dollar"},
+      {"zh": "与", "py": "yǔ", "gl": "and"},
+      {"zh": "人民币", "py": "Rénmínbì", "gl": "renminbi (RMB)"}
+     ],
+     "start": 389.34,
+     "end": 392.5
+    }
+   ]
+  },
+  {
+   "id": "p31",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s064",
+     "zh": "这不是投资建议。",
+     "en": "This is not investment advice.",
+     "segments": [
+      {"zh": "这", "py": "zhè", "gl": "this"},
+      {"zh": "不是", "py": "búshì", "gl": "is not"},
+      {"zh": "投资", "py": "tóuzī", "gl": "investment"},
+      {"zh": "建议", "py": "jiànyì", "gl": "advice"},
+      {"zh": "。"}
+     ],
+     "start": 392.5,
+     "end": 394.79
+    },
+    {
+     "id": "s065",
+     "zh": "眼下美元很强，黄金和比特币在下跌。",
+     "en": "Right now the US dollar is strong, while gold and Bitcoin are falling.",
+     "segments": [
+      {"zh": "眼下", "py": "yǎnxià", "gl": "right now"},
+      {"zh": "美元", "py": "Měiyuán", "gl": "US dollar"},
+      {"zh": "很", "py": "hěn", "gl": "very"},
+      {"zh": "强", "py": "qiáng", "gl": "strong"},
+      {"zh": "，"},
+      {"zh": "黄金", "py": "huángjīn", "gl": "gold"},
+      {"zh": "和", "py": "hé", "gl": "and"},
+      {"zh": "比特币", "py": "bǐtèbì", "gl": "Bitcoin"},
+      {"zh": "在", "py": "zài", "gl": "(ongoing action)"},
+      {"zh": "下跌", "py": "xiàdiē", "gl": "fall, drop"},
+      {"zh": "。"}
+     ],
+     "start": 395.42,
+     "end": 400.41
+    },
+    {
+     "id": "s066",
+     "zh": "黄金和美元通常此消彼长，大约每半年慢慢换一次位置。",
+     "en": "Gold and the dollar usually move in opposite directions, slowly trading places roughly every six months.",
+     "segments": [
+      {"zh": "黄金", "py": "huángjīn", "gl": "gold"},
+      {"zh": "和", "py": "hé", "gl": "and"},
+      {"zh": "美元", "py": "Měiyuán", "gl": "US dollar"},
+      {"zh": "通常", "py": "tōngcháng", "gl": "usually"},
+      {"zh": "此消彼长", "py": "cǐxiāobǐzhǎng", "gl": "one falls, other rises"},
+      {"zh": "，"},
+      {"zh": "大约", "py": "dàyuē", "gl": "roughly"},
+      {"zh": "每", "py": "měi", "gl": "every"},
+      {"zh": "半年", "py": "bànnián", "gl": "half a year"},
+      {"zh": "慢慢", "py": "mànmàn", "gl": "slowly"},
+      {"zh": "换", "py": "huàn", "gl": "swap"},
+      {"zh": "一次", "py": "yícì", "gl": "once"},
+      {"zh": "位置", "py": "wèizhi", "gl": "position, place"},
+      {"zh": "。"}
+     ],
+     "start": 400.76,
+     "end": 407.19
+    }
+   ]
+  },
+  {
+   "id": "p32",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s067",
+     "zh": "人民币偏强，现在正适合往家里汇钱，汇率约为1加元兑4.67元人民币。",
+     "en": "The renminbi is on the strong side, so now is a good time to send money home; the exchange rate is about 1 Canadian dollar to 4.67 yuan.",
+     "segments": [
+      {"zh": "人民币", "py": "Rénmínbì", "gl": "renminbi (RMB)"},
+      {"zh": "偏", "py": "piān", "gl": "leaning toward"},
+      {"zh": "强", "py": "qiáng", "gl": "strong"},
+      {"zh": "，"},
+      {"zh": "现在", "py": "xiànzài", "gl": "now"},
+      {"zh": "正", "py": "zhèng", "gl": "just, precisely"},
+      {"zh": "适合", "py": "shìhé", "gl": "suitable for"},
+      {"zh": "往", "py": "wǎng", "gl": "toward"},
+      {"zh": "家里", "py": "jiāli", "gl": "home, family"},
+      {"zh": "汇钱", "py": "huìqián", "gl": "send money"},
+      {"zh": "，"},
+      {"zh": "汇率", "py": "huìlǜ", "gl": "exchange rate"},
+      {"zh": "约为", "py": "yuēwéi", "gl": "is about"},
+      {"zh": "1"},
+      {"zh": "加元", "py": "Jiāyuán", "gl": "Canadian dollar"},
+      {"zh": "兑", "py": "duì", "gl": "exchange for"},
+      {"zh": "4.67"},
+      {"zh": "元", "py": "yuán", "gl": "yuan"},
+      {"zh": "人民币", "py": "Rénmínbì", "gl": "renminbi (RMB)"},
+      {"zh": "。"}
+     ],
+     "start": 407.72,
+     "end": 416.61
+    },
+    {
+     "id": "s068",
+     "zh": "央行是不是故意让它走强？",
+     "en": "Is the central bank deliberately letting it strengthen?",
+     "segments": [
+      {"zh": "央行", "py": "yāngháng", "gl": "central bank"},
+      {"zh": "是不是", "py": "shìbushì", "gl": "is it (that)"},
+      {"zh": "故意", "py": "gùyì", "gl": "deliberately"},
+      {"zh": "让", "py": "ràng", "gl": "let, allow"},
+      {"zh": "它", "py": "tā", "gl": "it"},
+      {"zh": "走强", "py": "zǒuqiáng", "gl": "strengthen"},
+      {"zh": "？"}
+     ],
+     "start": 416.96,
+     "end": 419.68
+    },
+    {
+     "id": "s069",
+     "zh": "年底会不会回落？",
+     "en": "Will it drop back by the end of the year?",
+     "segments": [
+      {"zh": "年底", "py": "niándǐ", "gl": "end of year"},
+      {"zh": "会不会", "py": "huìbuhuì", "gl": "will or won't"},
+      {"zh": "回落", "py": "huíluò", "gl": "fall back"},
+      {"zh": "？"}
+     ],
+     "start": 419.68,
+     "end": 421.71
+    }
+   ]
+  },
+  {
+   "id": "p33",
+   "type": "heading",
+   "sentences": [
+    {
+     "id": "s070",
+     "zh": "阅读与NORAD的小失望",
+     "en": "Readings and a small NORAD letdown",
+     "segments": [
+      {"zh": "阅读", "py": "yuèdú", "gl": "reading"},
+      {"zh": "与", "py": "yǔ", "gl": "and"},
+      {"zh": "NORAD"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "小", "py": "xiǎo", "gl": "small"},
+      {"zh": "失望", "py": "shīwàng", "gl": "disappointment"}
+     ],
+     "start": 422.12,
+     "end": 425.27
+    }
+   ]
+  },
+  {
+   "id": "p34",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s071",
+     "zh": "平安夜的收尾，他读了克莱门特·克拉克·摩尔的《圣尼古拉斯的来访》，又读了英王钦定本《路加福音》2:1–20。",
+     "en": "To round off Christmas Eve, he read Clement Clarke Moore's \"A Visit from St. Nicholas\" and then Luke 2:1–20 from the King James Version.",
+     "segments": [
+      {"zh": "平安夜", "py": "Píng'ānyè", "gl": "Christmas Eve"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "收尾", "py": "shōuwěi", "gl": "wrap-up"},
+      {"zh": "，"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "读", "py": "dú", "gl": "read"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "克莱门特", "py": "Kèláiméntè", "gl": "Clement"},
+      {"zh": "·"},
+      {"zh": "克拉克", "py": "Kèlākè", "gl": "Clarke"},
+      {"zh": "·"},
+      {"zh": "摩尔", "py": "Mó'ěr", "gl": "Moore"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "《"},
+      {"zh": "圣", "py": "Shèng", "gl": "Saint"},
+      {"zh": "尼古拉斯", "py": "Nígǔlāsī", "gl": "Nicholas"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "来访", "py": "láifǎng", "gl": "visit"},
+      {"zh": "》"},
+      {"zh": "，"},
+      {"zh": "又", "py": "yòu", "gl": "then also"},
+      {"zh": "读", "py": "dú", "gl": "read"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "英王", "py": "Yīngwáng", "gl": "English king"},
+      {"zh": "钦定本", "py": "qīndìngběn", "gl": "authorized version"},
+      {"zh": "《"},
+      {"zh": "路加福音", "py": "Lùjiā Fúyīn", "gl": "Gospel of Luke"},
+      {"zh": "》"},
+      {"zh": "2:1–20"},
+      {"zh": "。"}
+     ],
+     "start": 425.94,
+     "end": 437.57
+    }
+   ]
+  },
+  {
+   "id": "p35",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s072",
+     "zh": "同时他还开着NORAD追踪圣诞老人的倒计时。",
+     "en": "At the same time, he had NORAD's Santa Tracker countdown running.",
+     "segments": [
+      {"zh": "同时", "py": "tóngshí", "gl": "at the same time"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "还", "py": "hái", "gl": "also"},
+      {"zh": "开", "py": "kāi", "gl": "have open"},
+      {"zh": "着", "py": "zhe", "gl": "(ongoing state)"},
+      {"zh": "NORAD"},
+      {"zh": "追踪", "py": "zhuīzōng", "gl": "tracking"},
+      {"zh": "圣诞老人", "py": "Shèngdàn Lǎorén", "gl": "Santa Claus"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "倒计时", "py": "dàojìshí", "gl": "countdown"},
+      {"zh": "。"}
+     ],
+     "start": 440.68,
+     "end": 444.98
+    },
+    {
+     "id": "s073",
+     "zh": "起飞时间是北京时间下午5点。",
+     "en": "Takeoff was at 5 p.m. Beijing time.",
+     "segments": [
+      {"zh": "起飞", "py": "qǐfēi", "gl": "takeoff"},
+      {"zh": "时间", "py": "shíjiān", "gl": "time"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "北京时间", "py": "Běijīng shíjiān", "gl": "Beijing time"},
+      {"zh": "下午", "py": "xiàwǔ", "gl": "p.m."},
+      {"zh": "5"},
+      {"zh": "点", "py": "diǎn", "gl": "o'clock"},
+      {"zh": "。"}
+     ],
+     "start": 444.98,
+     "end": 448.89
+    },
+    {
+     "id": "s074",
+     "zh": "他倒数着，页面却半天打不开，最后只看到圣诞老人在工坊里的图片，写着“12月1日再来”。",
+     "en": "He counted down, but the page took forever to load, and in the end all he saw was a picture of Santa in his workshop saying \"Come back December 1.\"",
+     "segments": [
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "倒数", "py": "dàoshǔ", "gl": "count down"},
+      {"zh": "着", "py": "zhe", "gl": "(ongoing action)"},
+      {"zh": "，"},
+      {"zh": "页面", "py": "yèmiàn", "gl": "web page"},
+      {"zh": "却", "py": "què", "gl": "but"},
+      {"zh": "半天", "py": "bàntiān", "gl": "for ages"},
+      {"zh": "打不开", "py": "dǎbukāi", "gl": "won't open"},
+      {"zh": "，"},
+      {"zh": "最后", "py": "zuìhòu", "gl": "in the end"},
+      {"zh": "只", "py": "zhǐ", "gl": "only"},
+      {"zh": "看到", "py": "kàndào", "gl": "see"},
+      {"zh": "圣诞老人", "py": "Shèngdàn Lǎorén", "gl": "Santa Claus"},
+      {"zh": "在", "py": "zài", "gl": "in"},
+      {"zh": "工坊", "py": "gōngfāng", "gl": "workshop"},
+      {"zh": "里", "py": "li", "gl": "inside"},
+      {"zh": "的", "py": "de", "gl": "(attributive)"},
+      {"zh": "图片", "py": "túpiàn", "gl": "picture"},
+      {"zh": "，"},
+      {"zh": "写", "py": "xiě", "gl": "write"},
+      {"zh": "着", "py": "zhe", "gl": "(ongoing state)"},
+      {"zh": "“"},
+      {"zh": "12"},
+      {"zh": "月", "py": "yuè", "gl": "month"},
+      {"zh": "1"},
+      {"zh": "日", "py": "rì", "gl": "day"},
+      {"zh": "再", "py": "zài", "gl": "again"},
+      {"zh": "来", "py": "lái", "gl": "come"},
+      {"zh": "”"},
+      {"zh": "。"}
+     ],
+     "start": 449.2,
+     "end": 459.37
+    },
+    {
+     "id": "s075",
+     "zh": "“有点虎头蛇尾，是吧？”",
+     "en": "\"Kind of an anticlimax, huh?\"",
+     "segments": [
+      {"zh": "“"},
+      {"zh": "有点", "py": "yǒudiǎn", "gl": "a bit"},
+      {"zh": "虎头蛇尾", "py": "hǔtóu-shéwěi", "gl": "anticlimactic"},
+      {"zh": "，"},
+      {"zh": "是", "py": "shì", "gl": "is (it)"},
+      {"zh": "吧", "py": "ba", "gl": "(seeking agreement)"},
+      {"zh": "？"},
+      {"zh": "”"}
+     ],
+     "start": 459.76,
+     "end": 462.04
+    },
+    {
+     "id": "s076",
+     "zh": "TikTok还以“盗用内容”为由屏蔽了他的直播。",
+     "en": "TikTok also blocked his livestream, citing \"stolen content.\"",
+     "segments": [
+      {"zh": "TikTok"},
+      {"zh": "还", "py": "hái", "gl": "also"},
+      {"zh": "以", "py": "yǐ", "gl": "on (grounds of)"},
+      {"zh": "“"},
+      {"zh": "盗用", "py": "dàoyòng", "gl": "stolen"},
+      {"zh": "内容", "py": "nèiróng", "gl": "content"},
+      {"zh": "”"},
+      {"zh": "为", "py": "wéi", "gl": "as"},
+      {"zh": "由", "py": "yóu", "gl": "reason"},
+      {"zh": "屏蔽", "py": "píngbì", "gl": "block"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "他", "py": "tā", "gl": "his"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "直播", "py": "zhíbō", "gl": "livestream"},
+      {"zh": "。"}
+     ],
+     "start": 462.04,
+     "end": 467.13
+    }
+   ]
+  },
+  {
+   "id": "p36",
+   "type": "heading",
+   "sentences": [
+    {
+     "id": "s077",
+     "zh": "今日总结",
+     "en": "Today's summary",
+     "segments": [
+      {"zh": "今日", "py": "jīnrì", "gl": "today"},
+      {"zh": "总结", "py": "zǒngjié", "gl": "summary"}
+     ],
+     "start": 467.5,
+     "end": 468.99
+    }
+   ]
+  },
+  {
+   "id": "p37",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s078",
+     "zh": "今年北京的圣诞节，有悄悄的提醒，办公室里也没有圣诞树。",
+     "en": "This year's Christmas in Beijing came with quiet reminders, and there was no Christmas tree in the office either.",
+     "segments": [
+      {"zh": "今年", "py": "jīnnián", "gl": "this year"},
+      {"zh": "北京", "py": "Běijīng", "gl": "Beijing"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "圣诞节", "py": "Shèngdànjié", "gl": "Christmas"},
+      {"zh": "，"},
+      {"zh": "有", "py": "yǒu", "gl": "there were"},
+      {"zh": "悄悄", "py": "qiāoqiāo", "gl": "quiet"},
+      {"zh": "的", "py": "de", "gl": "(attributive)"},
+      {"zh": "提醒", "py": "tíxǐng", "gl": "reminders"},
+      {"zh": "，"},
+      {"zh": "办公室", "py": "bàngōngshì", "gl": "office"},
+      {"zh": "里", "py": "li", "gl": "in"},
+      {"zh": "也", "py": "yě", "gl": "also"},
+      {"zh": "没有", "py": "méiyǒu", "gl": "there was no"},
+      {"zh": "圣诞树", "py": "shèngdànshù", "gl": "Christmas tree"},
+      {"zh": "。"}
+     ],
+     "start": 469.76,
+     "end": 475.92
+    },
+    {
+     "id": "s079",
+     "zh": "但它也有塞满饺子的罗宋汤、一顶圣诞帽和两段好文字。",
+     "en": "But it also had borscht stuffed with dumplings, a Santa hat, and two good pieces of writing.",
+     "segments": [
+      {"zh": "但", "py": "dàn", "gl": "but"},
+      {"zh": "它", "py": "tā", "gl": "it"},
+      {"zh": "也", "py": "yě", "gl": "also"},
+      {"zh": "有", "py": "yǒu", "gl": "had"},
+      {"zh": "塞满", "py": "sāimǎn", "gl": "stuffed with"},
+      {"zh": "饺子", "py": "jiǎozi", "gl": "dumplings"},
+      {"zh": "的", "py": "de", "gl": "(attributive)"},
+      {"zh": "罗宋汤", "py": "luósòngtāng", "gl": "borscht"},
+      {"zh": "、"},
+      {"zh": "一", "py": "yì", "gl": "one"},
+      {"zh": "顶", "py": "dǐng", "gl": "(measure word: hats)"},
+      {"zh": "圣诞帽", "py": "shèngdànmào", "gl": "Santa hat"},
+      {"zh": "和", "py": "hé", "gl": "and"},
+      {"zh": "两", "py": "liǎng", "gl": "two"},
+      {"zh": "段", "py": "duàn", "gl": "(measure word: passages)"},
+      {"zh": "好", "py": "hǎo", "gl": "good"},
+      {"zh": "文字", "py": "wénzì", "gl": "writing"},
+      {"zh": "。"}
+     ],
+     "start": 475.92,
+     "end": 482.62
+    },
+    {
+     "id": "s080",
+     "zh": "圣诞快乐！",
+     "en": "Merry Christmas!",
+     "segments": [
+      {"zh": "圣诞", "py": "Shèngdàn", "gl": "Christmas"},
+      {"zh": "快乐", "py": "kuàilè", "gl": "merry"},
+      {"zh": "！"}
+     ],
+     "start": 482.62,
+     "end": 484.12
+    },
+    {
+     "id": "s081",
+     "zh": "也许少陪机器人一点，多陪身边的人一点。",
+     "en": "Maybe spend a little less time with robots and a little more with the people around you.",
+     "segments": [
+      {"zh": "也许", "py": "yěxǔ", "gl": "maybe"},
+      {"zh": "少", "py": "shǎo", "gl": "less"},
+      {"zh": "陪", "py": "péi", "gl": "keep company"},
+      {"zh": "机器人", "py": "jīqìrén", "gl": "robots"},
+      {"zh": "一点", "py": "yìdiǎn", "gl": "a little"},
+      {"zh": "，"},
+      {"zh": "多", "py": "duō", "gl": "more"},
+      {"zh": "陪", "py": "péi", "gl": "keep company"},
+      {"zh": "身边", "py": "shēnbiān", "gl": "around you"},
+      {"zh": "的", "py": "de", "gl": "(attributive)"},
+      {"zh": "人", "py": "rén", "gl": "people"},
+      {"zh": "一点", "py": "yìdiǎn", "gl": "a little"},
+      {"zh": "。"}
+     ],
+     "start": 484.12,
+     "end": 488.59
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {"zh": "平安夜", "py": "píng’ān yè", "en": "Christmas Eve"},
+  {"zh": "弥撒", "py": "mísa", "en": "Mass (Catholic church service)"},
+  {"zh": "虚惊一场", "py": "xū jīng yì chǎng", "en": "a false alarm; a needless scare"},
+  {"zh": "手下留情", "py": "shǒu xià liú qíng", "en": "to go easy on someone"},
+  {"zh": "冬至", "py": "dōngzhì", "en": "the winter solstice"},
+  {"zh": "虎头蛇尾", "py": "hǔ tóu shé wěi", "en": "a strong start but weak finish; anticlimactic"},
+  {"zh": "此消彼长", "py": "cǐ xiāo bǐ zhǎng", "en": "as one falls, the other rises"},
+  {"zh": "敷衍", "py": "fūyǎn", "en": "to go through the motions; to be perfunctory"},
+  {"zh": "耗尽", "py": "hàojìn", "en": "to drain; to use up"},
+  {"zh": "双倍额度", "py": "shuāngbèi édù", "en": "double credits/quota"}
+ ]
+}

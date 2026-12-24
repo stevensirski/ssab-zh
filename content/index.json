@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-23T19:54",
+ "updated": "2026-12-24T18:44",
  "episodes": [
+  {
+   "id": "ssab-2026-12-24",
+   "date": "2026-12-24",
+   "title": "A Christmas Eve of Borscht and Dumplings",
+   "titleZh": "罗宋汤煮饺子的平安夜",
+   "description": "Steven talks about a low-key Christmas Eve in Beijing with a Santa hat from his students, quiet curbs on Western holidays, and a new family tradition of dumplings cooked in Ukrainian borscht. He also covers a last video assignment for his students, whether Claude's double credits are taking time away from family, gold, the US dollar and the yuan, and NORAD's disappointing Santa tracker.",
+   "duration": 489,
+   "chars": 1451,
+   "hasAudio": true
+  },
   {
    "id": "ssab-2026-12-23",
    "date": "2026-12-23",
