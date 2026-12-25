@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-24T18:44",
+ "updated": "2026-12-25T21:12",
  "episodes": [
+  {
+   "id": "ssab-2026-12-25",
+   "date": "2026-12-25",
+   "title": "Christmas: Rediscovering Ukrainian Carols",
+   "titleZh": "圣诞节：重拾乌克兰颂歌",
+   "description": "In this relaxed, behind-the-scenes Christmas episode, Steven sets up his recording gear, jokes about looking like Santa Claus, and digs through a stack of Ukrainian carol books. He tries out melodies he hasn't sung in years and struggles to pick songs he can actually read and sing.",
+   "duration": 385,
+   "chars": 1205,
+   "hasAudio": true
+  },
   {
    "id": "ssab-2026-12-24",
    "date": "2026-12-24",

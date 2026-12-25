@@ -1,0 +1,1741 @@
+{
+ "id": "ssab-2026-12-25",
+ "date": "2026-12-25",
+ "title": "Christmas: Rediscovering Ukrainian Carols",
+ "titleZh": "圣诞节：重拾乌克兰颂歌",
+ "description": "In this relaxed, behind-the-scenes Christmas episode, Steven sets up his recording gear, jokes about looking like Santa Claus, and digs through a stack of Ukrainian carol books. He tries out melodies he hasn't sung in years and struggles to pick songs he can actually read and sing.",
+ "duration": 385,
+ "audio": {
+  "src": "audio/ssab-2026-12-25.m4a"
+ },
+ "paragraphs": [
+  {
+   "id": "p1",
+   "type": "heading",
+   "sentences": [
+    {
+     "id": "s001",
+     "zh": "内容速览",
+     "en": "Content overview",
+     "segments": [
+      {"zh": "内容", "py": "nèiróng", "gl": "content"},
+      {"zh": "速览", "py": "sùlǎn", "gl": "quick overview"}
+     ],
+     "start": 13.86,
+     "end": 15.31
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s002",
+     "zh": "今天的节目聊的是……嗯，其实主要是在唱，或者说，史蒂文在努力地唱。",
+     "en": "Today's episode is about... um, actually it's mostly singing, or rather, Steven trying hard to sing.",
+     "segments": [
+      {"zh": "今天", "py": "jīntiān", "gl": "today"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "节目", "py": "jiémù", "gl": "show; episode"},
+      {"zh": "聊", "py": "liáo", "gl": "talk about"},
+      {"zh": "的", "py": "de", "gl": "(nominalizer)"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "……"},
+      {"zh": "嗯", "py": "ńg", "gl": "um"},
+      {"zh": "，"},
+      {"zh": "其实", "py": "qíshí", "gl": "actually"},
+      {"zh": "主要", "py": "zhǔyào", "gl": "mainly"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "在", "py": "zài", "gl": "(ongoing action)"},
+      {"zh": "唱", "py": "chàng", "gl": "sing"},
+      {"zh": "，"},
+      {"zh": "或者说", "py": "huòzhěshuō", "gl": "or rather"},
+      {"zh": "，"},
+      {"zh": "史蒂文", "py": "Shǐdìwén", "gl": "Steven"},
+      {"zh": "在", "py": "zài", "gl": "(ongoing action)"},
+      {"zh": "努力", "py": "nǔlì", "gl": "hard; with effort"},
+      {"zh": "地", "py": "de", "gl": "(adverbial marker)"},
+      {"zh": "唱", "py": "chàng", "gl": "sing"},
+      {"zh": "。"}
+     ],
+     "start": 16.4,
+     "end": 23.39
+    },
+    {
+     "id": "s003",
+     "zh": "这天是圣诞节，节目轻松随意，像一场幕后花絮：他调试录音设备，试唱几段乌克兰圣诞颂歌，开玩笑说自己长得像圣诞老人，还翻出一堆颂歌集，想找到合适的曲子。",
+     "en": "It's Christmas Day, and the episode is relaxed and casual, like a behind-the-scenes clip: he tests his recording equipment, tries singing a few Ukrainian Christmas carols, jokes that he looks like Santa Claus, and digs out a pile of carol books looking for the right songs.",
+     "segments": [
+      {"zh": "这", "py": "zhè", "gl": "this"},
+      {"zh": "天", "py": "tiān", "gl": "day"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "圣诞节", "py": "Shèngdànjié", "gl": "Christmas"},
+      {"zh": "，"},
+      {"zh": "节目", "py": "jiémù", "gl": "show; episode"},
+      {"zh": "轻松", "py": "qīngsōng", "gl": "relaxed"},
+      {"zh": "随意", "py": "suíyì", "gl": "casual"},
+      {"zh": "，"},
+      {"zh": "像", "py": "xiàng", "gl": "like"},
+      {"zh": "一", "py": "yì", "gl": "one"},
+      {"zh": "场", "py": "chǎng", "gl": "(measure word)"},
+      {"zh": "幕后", "py": "mùhòu", "gl": "behind the scenes"},
+      {"zh": "花絮", "py": "huāxù", "gl": "footage; tidbits"},
+      {"zh": "："},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "调试", "py": "tiáoshì", "gl": "adjust; test"},
+      {"zh": "录音", "py": "lùyīn", "gl": "recording"},
+      {"zh": "设备", "py": "shèbèi", "gl": "equipment"},
+      {"zh": "，"},
+      {"zh": "试唱", "py": "shìchàng", "gl": "try singing"},
+      {"zh": "几", "py": "jǐ", "gl": "a few"},
+      {"zh": "段", "py": "duàn", "gl": "(measure word)"},
+      {"zh": "乌克兰", "py": "Wūkèlán", "gl": "Ukraine; Ukrainian"},
+      {"zh": "圣诞", "py": "Shèngdàn", "gl": "Christmas"},
+      {"zh": "颂歌", "py": "sònggē", "gl": "carol"},
+      {"zh": "，"},
+      {"zh": "开玩笑", "py": "kāi wánxiào", "gl": "joke"},
+      {"zh": "说", "py": "shuō", "gl": "say"},
+      {"zh": "自己", "py": "zìjǐ", "gl": "oneself"},
+      {"zh": "长", "py": "zhǎng", "gl": "look; grow"},
+      {"zh": "得", "py": "de", "gl": "(complement marker)"},
+      {"zh": "像", "py": "xiàng", "gl": "like"},
+      {"zh": "圣诞老人", "py": "Shèngdàn Lǎorén", "gl": "Santa Claus"},
+      {"zh": "，"},
+      {"zh": "还", "py": "hái", "gl": "also"},
+      {"zh": "翻出", "py": "fānchū", "gl": "dig out"},
+      {"zh": "一", "py": "yì", "gl": "one"},
+      {"zh": "堆", "py": "duī", "gl": "pile"},
+      {"zh": "颂歌集", "py": "sònggējí", "gl": "carol book"},
+      {"zh": "，"},
+      {"zh": "想", "py": "xiǎng", "gl": "want"},
+      {"zh": "找到", "py": "zhǎodào", "gl": "find"},
+      {"zh": "合适", "py": "héshì", "gl": "suitable"},
+      {"zh": "的", "py": "de", "gl": "(attributive)"},
+      {"zh": "曲子", "py": "qǔzi", "gl": "tune; song"},
+      {"zh": "。"}
+     ],
+     "start": 23.9,
+     "end": 40.58
+    },
+    {
+     "id": "s004",
+     "zh": "过程有点乱，也有点尴尬，却很真实。",
+     "en": "The process is a bit messy and a bit awkward, but very genuine.",
+     "segments": [
+      {"zh": "过程", "py": "guòchéng", "gl": "process"},
+      {"zh": "有点", "py": "yǒudiǎn", "gl": "a bit"},
+      {"zh": "乱", "py": "luàn", "gl": "messy"},
+      {"zh": "，"},
+      {"zh": "也", "py": "yě", "gl": "also"},
+      {"zh": "有点", "py": "yǒudiǎn", "gl": "a bit"},
+      {"zh": "尴尬", "py": "gāngà", "gl": "awkward"},
+      {"zh": "，"},
+      {"zh": "却", "py": "què", "gl": "but"},
+      {"zh": "很", "py": "hěn", "gl": "very"},
+      {"zh": "真实", "py": "zhēnshí", "gl": "genuine; real"},
+      {"zh": "。"}
+     ],
+     "start": 40.58,
+     "end": 45.01
+    },
+    {
+     "id": "s005",
+     "zh": "他正在重新找回那些许多年没唱过的颂歌。",
+     "en": "He is rediscovering carols he hasn't sung in many years.",
+     "segments": [
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "正在", "py": "zhèngzài", "gl": "(in progress)"},
+      {"zh": "重新", "py": "chóngxīn", "gl": "again; anew"},
+      {"zh": "找回", "py": "zhǎohuí", "gl": "regain; recover"},
+      {"zh": "那些", "py": "nàxiē", "gl": "those"},
+      {"zh": "许多", "py": "xǔduō", "gl": "many"},
+      {"zh": "年", "py": "nián", "gl": "year"},
+      {"zh": "没", "py": "méi", "gl": "not"},
+      {"zh": "唱", "py": "chàng", "gl": "sing"},
+      {"zh": "过", "py": "guo", "gl": "(past experience)"},
+      {"zh": "的", "py": "de", "gl": "(attributive)"},
+      {"zh": "颂歌", "py": "sònggē", "gl": "carol"},
+      {"zh": "。"}
+     ],
+     "start": 45.46,
+     "end": 49.97
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "type": "heading",
+   "sentences": [
+    {
+     "id": "s006",
+     "zh": "调试录音设备",
+     "en": "Testing the recording equipment",
+     "segments": [
+      {"zh": "调试", "py": "tiáoshì", "gl": "test and adjust"},
+      {"zh": "录音", "py": "lùyīn", "gl": "recording"},
+      {"zh": "设备", "py": "shèbèi", "gl": "equipment"}
+     ],
+     "start": 50.26,
+     "end": 51.95
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s007",
+     "zh": "节目一开头，史蒂文照例把清单念了一遍：“Blackmagic，Logic，我的笔记。”",
+     "en": "At the start of the episode, Steven goes through his checklist as usual: \"Blackmagic, Logic, my notes.\"",
+     "segments": [
+      {"zh": "节目", "py": "jiémù", "gl": "episode"},
+      {"zh": "一", "py": "yì", "gl": "as soon as"},
+      {"zh": "开头", "py": "kāitóu", "gl": "beginning"},
+      {"zh": "，"},
+      {"zh": "史蒂文", "py": "Shǐdìwén", "gl": "Steven"},
+      {"zh": "照例", "py": "zhàolì", "gl": "as usual"},
+      {"zh": "把", "py": "bǎ", "gl": "(object marker)"},
+      {"zh": "清单", "py": "qīngdān", "gl": "checklist"},
+      {"zh": "念", "py": "niàn", "gl": "read aloud"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "一遍", "py": "yí biàn", "gl": "once through"},
+      {"zh": "："},
+      {"zh": "“"},
+      {"zh": "Blackmagic"},
+      {"zh": "，"},
+      {"zh": "Logic"},
+      {"zh": "，"},
+      {"zh": "我", "py": "wǒ", "gl": "I"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "笔记", "py": "bǐjì", "gl": "notes"},
+      {"zh": "。"},
+      {"zh": "”"}
+     ],
+     "start": 52.6,
+     "end": 60.83
+    },
+    {
+     "id": "s008",
+     "zh": "Blackmagic 管视频，Logic 管音频，笔记则是为了不忘记自己要做什么。",
+     "en": "Blackmagic handles the video, Logic handles the audio, and the notes are there so he doesn't forget what he's supposed to do.",
+     "segments": [
+      {"zh": "Blackmagic"},
+      {"zh": " "},
+      {"zh": "管", "py": "guǎn", "gl": "handles"},
+      {"zh": "视频", "py": "shìpín", "gl": "video"},
+      {"zh": "，"},
+      {"zh": "Logic"},
+      {"zh": " "},
+      {"zh": "管", "py": "guǎn", "gl": "handles"},
+      {"zh": "音频", "py": "yīnpín", "gl": "audio"},
+      {"zh": "，"},
+      {"zh": "笔记", "py": "bǐjì", "gl": "notes"},
+      {"zh": "则", "py": "zé", "gl": "whereas"},
+      {"zh": "是", "py": "shì", "gl": "are"},
+      {"zh": "为了", "py": "wèile", "gl": "in order to"},
+      {"zh": "不", "py": "bú", "gl": "not"},
+      {"zh": "忘记", "py": "wàngjì", "gl": "forget"},
+      {"zh": "自己", "py": "zìjǐ", "gl": "oneself"},
+      {"zh": "要", "py": "yào", "gl": "need to"},
+      {"zh": "做", "py": "zuò", "gl": "do"},
+      {"zh": "什么", "py": "shénme", "gl": "what"},
+      {"zh": "。"}
+     ],
+     "start": 61.12,
+     "end": 68.49
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s009",
+     "zh": "过了一会儿，他在房间里搬来搬去，把录音机放到合适的位置：“把那个放到那边……这两个我拿到了。”",
+     "en": "A little later, he moves things around the room, putting the recorders in the right spots: \"Put that over there... I've got these two.\"",
+     "segments": [
+      {"zh": "过", "py": "guò", "gl": "pass"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "一会儿", "py": "yíhuìr", "gl": "a moment"},
+      {"zh": "，"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "在", "py": "zài", "gl": "in"},
+      {"zh": "房间", "py": "fángjiān", "gl": "room"},
+      {"zh": "里", "py": "lǐ", "gl": "inside"},
+      {"zh": "搬来搬去", "py": "bānláibānqù", "gl": "move things around"},
+      {"zh": "，"},
+      {"zh": "把", "py": "bǎ", "gl": "(object marker)"},
+      {"zh": "录音机", "py": "lùyīnjī", "gl": "recorder"},
+      {"zh": "放到", "py": "fàngdào", "gl": "put in"},
+      {"zh": "合适", "py": "héshì", "gl": "suitable"},
+      {"zh": "的", "py": "de", "gl": "(attributive)"},
+      {"zh": "位置", "py": "wèizhi", "gl": "position"},
+      {"zh": "："},
+      {"zh": "“"},
+      {"zh": "把", "py": "bǎ", "gl": "(object marker)"},
+      {"zh": "那个", "py": "nàge", "gl": "that"},
+      {"zh": "放到", "py": "fàngdào", "gl": "put at"},
+      {"zh": "那边", "py": "nàbiān", "gl": "over there"},
+      {"zh": "……"},
+      {"zh": "这", "py": "zhè", "gl": "these"},
+      {"zh": "两个", "py": "liǎng ge", "gl": "two"},
+      {"zh": "我", "py": "wǒ", "gl": "I"},
+      {"zh": "拿到", "py": "nádào", "gl": "got"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "。"},
+      {"zh": "”"}
+     ],
+     "start": 69.06,
+     "end": 79.99
+    },
+    {
+     "id": "s010",
+     "zh": "如果你曾好奇，一期节目听上去“像样”之前要折腾多久，这一段正好让你听个明白。",
+     "en": "If you've ever wondered how much fiddling it takes before an episode sounds \"decent,\" this segment will show you exactly.",
+     "segments": [
+      {"zh": "如果", "py": "rúguǒ", "gl": "if"},
+      {"zh": "你", "py": "nǐ", "gl": "you"},
+      {"zh": "曾", "py": "céng", "gl": "ever"},
+      {"zh": "好奇", "py": "hàoqí", "gl": "wondered"},
+      {"zh": "，"},
+      {"zh": "一期", "py": "yì qī", "gl": "one episode"},
+      {"zh": "节目", "py": "jiémù", "gl": "show"},
+      {"zh": "听上去", "py": "tīng shangqu", "gl": "sounds"},
+      {"zh": "“"},
+      {"zh": "像样", "py": "xiàngyàng", "gl": "decent"},
+      {"zh": "”"},
+      {"zh": "之前", "py": "zhīqián", "gl": "before"},
+      {"zh": "要", "py": "yào", "gl": "takes"},
+      {"zh": "折腾", "py": "zhēteng", "gl": "fiddling around"},
+      {"zh": "多久", "py": "duōjiǔ", "gl": "how long"},
+      {"zh": "，"},
+      {"zh": "这", "py": "zhè", "gl": "this"},
+      {"zh": "一段", "py": "yí duàn", "gl": "segment"},
+      {"zh": "正好", "py": "zhènghǎo", "gl": "just right"},
+      {"zh": "让", "py": "ràng", "gl": "let"},
+      {"zh": "你", "py": "nǐ", "gl": "you"},
+      {"zh": "听", "py": "tīng", "gl": "hear"},
+      {"zh": "个", "py": "ge", "gl": "(casual complement)"},
+      {"zh": "明白", "py": "míngbai", "gl": "clearly"},
+      {"zh": "。"}
+     ],
+     "start": 80.78,
+     "end": 89.57
+    }
+   ]
+  },
+  {
+   "id": "p6",
+   "type": "heading",
+   "sentences": [
+    {
+     "id": "s011",
+     "zh": "热身：试唱颂歌片段",
+     "en": "Warm-up: Trying out snippets of carols",
+     "segments": [
+      {"zh": "热身", "py": "rèshēn", "gl": "warm-up"},
+      {"zh": "："},
+      {"zh": "试唱", "py": "shìchàng", "gl": "try singing"},
+      {"zh": "颂歌", "py": "sònggē", "gl": "carols"},
+      {"zh": "片段", "py": "piànduàn", "gl": "snippets"}
+     ],
+     "start": 89.86,
+     "end": 93.09
+    }
+   ]
+  },
+  {
+   "id": "p7",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s012",
+     "zh": "接着他开始试唱，说实话，一开始并不顺利。",
+     "en": "Then he started trying to sing, and honestly, it didn't go smoothly at first.",
+     "segments": [
+      {"zh": "接着", "py": "jiēzhe", "gl": "then"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "开始", "py": "kāishǐ", "gl": "start"},
+      {"zh": "试唱", "py": "shìchàng", "gl": "try singing"},
+      {"zh": "，"},
+      {"zh": "说实话", "py": "shuōshíhuà", "gl": "to be honest"},
+      {"zh": "，"},
+      {"zh": "一开始", "py": "yìkāishǐ", "gl": "at first"},
+      {"zh": "并", "py": "bìng", "gl": "(emphatic) actually"},
+      {"zh": "不", "py": "bú", "gl": "not"},
+      {"zh": "顺利", "py": "shùnlì", "gl": "smooth"},
+      {"zh": "。"}
+     ],
+     "start": 93.88,
+     "end": 99.09
+    },
+    {
+     "id": "s013",
+     "zh": "他碰到几首歌，坦白说：“这首我不会。哇，这首我也不会。”",
+     "en": "He came across a few songs and admitted frankly: \"I don't know this one. Wow, I don't know this one either.\"",
+     "segments": [
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "碰到", "py": "pèngdào", "gl": "come across"},
+      {"zh": "几", "py": "jǐ", "gl": "a few"},
+      {"zh": "首", "py": "shǒu", "gl": "(measure word for songs)"},
+      {"zh": "歌", "py": "gē", "gl": "song"},
+      {"zh": "，"},
+      {"zh": "坦白说", "py": "tǎnbáishuō", "gl": "frankly speaking"},
+      {"zh": "："},
+      {"zh": "“"},
+      {"zh": "这", "py": "zhè", "gl": "this"},
+      {"zh": "首", "py": "shǒu", "gl": "(measure word for songs)"},
+      {"zh": "我", "py": "wǒ", "gl": "I"},
+      {"zh": "不", "py": "bú", "gl": "not"},
+      {"zh": "会", "py": "huì", "gl": "know how"},
+      {"zh": "。"},
+      {"zh": "哇", "py": "wa", "gl": "wow"},
+      {"zh": "，"},
+      {"zh": "这", "py": "zhè", "gl": "this"},
+      {"zh": "首", "py": "shǒu", "gl": "(measure word for songs)"},
+      {"zh": "我", "py": "wǒ", "gl": "I"},
+      {"zh": "也", "py": "yě", "gl": "also"},
+      {"zh": "不", "py": "bú", "gl": "not"},
+      {"zh": "会", "py": "huì", "gl": "know how"},
+      {"zh": "。"},
+      {"zh": "”"}
+     ],
+     "start": 99.34,
+     "end": 106.51
+    }
+   ]
+  },
+  {
+   "id": "p8",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s014",
+     "zh": "后来终于遇到一首熟悉的：讲基督降生、天使歌唱的颂歌。",
+     "en": "Finally he came to one he knew: a carol about the birth of Christ and angels singing.",
+     "segments": [
+      {"zh": "后来", "py": "hòulái", "gl": "later"},
+      {"zh": "终于", "py": "zhōngyú", "gl": "finally"},
+      {"zh": "遇到", "py": "yùdào", "gl": "come across"},
+      {"zh": "一", "py": "yì", "gl": "one"},
+      {"zh": "首", "py": "shǒu", "gl": "(measure word for songs)"},
+      {"zh": "熟悉", "py": "shúxī", "gl": "familiar"},
+      {"zh": "的", "py": "de", "gl": "(one that is)"},
+      {"zh": "："},
+      {"zh": "讲", "py": "jiǎng", "gl": "be about"},
+      {"zh": "基督", "py": "Jīdū", "gl": "Christ"},
+      {"zh": "降生", "py": "jiàngshēng", "gl": "birth"},
+      {"zh": "、"},
+      {"zh": "天使", "py": "tiānshǐ", "gl": "angels"},
+      {"zh": "歌唱", "py": "gēchàng", "gl": "sing"},
+      {"zh": "的", "py": "de", "gl": "(attributive particle)"},
+      {"zh": "颂歌", "py": "sònggē", "gl": "carol"},
+      {"zh": "。"}
+     ],
+     "start": 107.14,
+     "end": 113.33
+    },
+    {
+     "id": "s015",
+     "zh": "他一半用乌克兰语、一半用蹩脚的英语哼着：“基督，主上帝……天使歌唱，歌唱……”",
+     "en": "He hummed it half in Ukrainian and half in broken English: \"Christ, the Lord God... angels singing, singing...\"",
+     "segments": [
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "一半", "py": "yíbàn", "gl": "half"},
+      {"zh": "用", "py": "yòng", "gl": "using"},
+      {"zh": "乌克兰语", "py": "Wūkèlányǔ", "gl": "Ukrainian"},
+      {"zh": "、"},
+      {"zh": "一半", "py": "yíbàn", "gl": "half"},
+      {"zh": "用", "py": "yòng", "gl": "using"},
+      {"zh": "蹩脚", "py": "biéjiǎo", "gl": "broken, poor"},
+      {"zh": "的", "py": "de", "gl": "(attributive particle)"},
+      {"zh": "英语", "py": "Yīngyǔ", "gl": "English"},
+      {"zh": "哼", "py": "hēng", "gl": "hum"},
+      {"zh": "着", "py": "zhe", "gl": "(ongoing action)"},
+      {"zh": "："},
+      {"zh": "“"},
+      {"zh": "基督", "py": "Jīdū", "gl": "Christ"},
+      {"zh": "，"},
+      {"zh": "主", "py": "zhǔ", "gl": "Lord"},
+      {"zh": "上帝", "py": "Shàngdì", "gl": "God"},
+      {"zh": "……"},
+      {"zh": "天使", "py": "tiānshǐ", "gl": "angels"},
+      {"zh": "歌唱", "py": "gēchàng", "gl": "sing"},
+      {"zh": "，"},
+      {"zh": "歌唱", "py": "gēchàng", "gl": "sing"},
+      {"zh": "……"},
+      {"zh": "”"}
+     ],
+     "start": 113.82,
+     "end": 124.51
+    },
+    {
+     "id": "s016",
+     "zh": "不少地方反复出现，因为他是在摸索旋律，而不是认真演唱。",
+     "en": "Many parts came up again and again, because he was feeling his way through the melody rather than seriously performing it.",
+     "segments": [
+      {"zh": "不少", "py": "bùshǎo", "gl": "quite a few"},
+      {"zh": "地方", "py": "dìfang", "gl": "parts"},
+      {"zh": "反复", "py": "fǎnfù", "gl": "repeatedly"},
+      {"zh": "出现", "py": "chūxiàn", "gl": "appear"},
+      {"zh": "，"},
+      {"zh": "因为", "py": "yīnwèi", "gl": "because"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "是", "py": "shì", "gl": "(emphasis)"},
+      {"zh": "在", "py": "zài", "gl": "(ongoing action)"},
+      {"zh": "摸索", "py": "mōsuǒ", "gl": "grope for"},
+      {"zh": "旋律", "py": "xuánlǜ", "gl": "melody"},
+      {"zh": "，"},
+      {"zh": "而", "py": "ér", "gl": "and, but"},
+      {"zh": "不是", "py": "búshì", "gl": "not"},
+      {"zh": "认真", "py": "rènzhēn", "gl": "seriously"},
+      {"zh": "演唱", "py": "yǎnchàng", "gl": "perform"},
+      {"zh": "。"}
+     ],
+     "start": 125.28,
+     "end": 131.09
+    },
+    {
+     "id": "s017",
+     "zh": "随后他去找心里想的那个“正版”，最后只好放弃，来一句“等等，等等，等等”。",
+     "en": "Then he went looking for the \"official version\" he had in mind, but in the end had to give up, saying \"wait, wait, wait.\"",
+     "segments": [
+      {"zh": "随后", "py": "suíhòu", "gl": "afterwards"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "去", "py": "qù", "gl": "go"},
+      {"zh": "找", "py": "zhǎo", "gl": "look for"},
+      {"zh": "心里", "py": "xīnli", "gl": "in his mind"},
+      {"zh": "想", "py": "xiǎng", "gl": "think of"},
+      {"zh": "的", "py": "de", "gl": "(attributive particle)"},
+      {"zh": "那个", "py": "nàge", "gl": "that"},
+      {"zh": "“"},
+      {"zh": "正版", "py": "zhèngbǎn", "gl": "official version"},
+      {"zh": "”"},
+      {"zh": "，"},
+      {"zh": "最后", "py": "zuìhòu", "gl": "in the end"},
+      {"zh": "只好", "py": "zhǐhǎo", "gl": "had to"},
+      {"zh": "放弃", "py": "fàngqì", "gl": "give up"},
+      {"zh": "，"},
+      {"zh": "来", "py": "lái", "gl": "come out with"},
+      {"zh": "一", "py": "yí", "gl": "one"},
+      {"zh": "句", "py": "jù", "gl": "(measure word for sentences)"},
+      {"zh": "“"},
+      {"zh": "等等", "py": "děngdeng", "gl": "wait"},
+      {"zh": "，"},
+      {"zh": "等等", "py": "děngdeng", "gl": "wait"},
+      {"zh": "，"},
+      {"zh": "等等", "py": "děngdeng", "gl": "wait"},
+      {"zh": "”"},
+      {"zh": "。"}
+     ],
+     "start": 131.58,
+     "end": 139.93
+    }
+   ]
+  },
+  {
+   "id": "p9",
+   "type": "heading",
+   "sentences": [
+    {
+     "id": "s018",
+     "zh": "圣诞老人的玩笑",
+     "en": "The Santa Claus Joke",
+     "segments": [
+      {"zh": "圣诞老人", "py": "Shèngdàn Lǎorén", "gl": "Santa Claus"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "玩笑", "py": "wánxiào", "gl": "joke"}
+     ],
+     "start": 140.22,
+     "end": 142.29
+    }
+   ]
+  },
+  {
+   "id": "p10",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s019",
+     "zh": "接下来是圣诞节的小乐子。",
+     "en": "Next up is a little bit of Christmas fun.",
+     "segments": [
+      {"zh": "接下来", "py": "jiēxiàlái", "gl": "next"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "圣诞节", "py": "Shèngdànjié", "gl": "Christmas"},
+      {"zh": "的", "py": "de", "gl": "(modifier marker)"},
+      {"zh": "小", "py": "xiǎo", "gl": "little"},
+      {"zh": "乐子", "py": "lèzi", "gl": "fun, amusement"},
+      {"zh": "。"}
+     ],
+     "start": 143.24,
+     "end": 145.95
+    },
+    {
+     "id": "s020",
+     "zh": "他在镜头里看到自己，说：“哇，我看起来挺适合演圣诞老人。”",
+     "en": "He saw himself on camera and said, \"Wow, I look like I'd make a pretty good Santa Claus.\"",
+     "segments": [
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "在", "py": "zài", "gl": "in, on"},
+      {"zh": "镜头", "py": "jìngtóu", "gl": "camera"},
+      {"zh": "里", "py": "lǐ", "gl": "in"},
+      {"zh": "看到", "py": "kàndào", "gl": "saw"},
+      {"zh": "自己", "py": "zìjǐ", "gl": "himself"},
+      {"zh": "，"},
+      {"zh": "说", "py": "shuō", "gl": "said"},
+      {"zh": "："},
+      {"zh": "“"},
+      {"zh": "哇", "py": "wā", "gl": "wow"},
+      {"zh": "，"},
+      {"zh": "我", "py": "wǒ", "gl": "I"},
+      {"zh": "看起来", "py": "kànqǐlai", "gl": "look, seem"},
+      {"zh": "挺", "py": "tǐng", "gl": "pretty, quite"},
+      {"zh": "适合", "py": "shìhé", "gl": "suited to"},
+      {"zh": "演", "py": "yǎn", "gl": "play (a role)"},
+      {"zh": "圣诞老人", "py": "Shèngdàn Lǎorén", "gl": "Santa Claus"},
+      {"zh": "。"},
+      {"zh": "”"}
+     ],
+     "start": 146.16,
+     "end": 153.03
+    },
+    {
+     "id": "s021",
+     "zh": "而且不止他一个人这么想：“说真的，我今天一整天都在听别人这么说。”",
+     "en": "And he wasn't the only one who thought so: \"Honestly, I've been hearing people say that all day today.\"",
+     "segments": [
+      {"zh": "而且", "py": "érqiě", "gl": "and also"},
+      {"zh": "不止", "py": "bùzhǐ", "gl": "not only"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "一个", "py": "yíge", "gl": "one"},
+      {"zh": "人", "py": "rén", "gl": "person"},
+      {"zh": "这么", "py": "zhème", "gl": "this way, so"},
+      {"zh": "想", "py": "xiǎng", "gl": "think"},
+      {"zh": "："},
+      {"zh": "“"},
+      {"zh": "说真的", "py": "shuō zhēn de", "gl": "honestly"},
+      {"zh": "，"},
+      {"zh": "我", "py": "wǒ", "gl": "I"},
+      {"zh": "今天", "py": "jīntiān", "gl": "today"},
+      {"zh": "一整天", "py": "yìzhěngtiān", "gl": "the whole day"},
+      {"zh": "都", "py": "dōu", "gl": "all along"},
+      {"zh": "在", "py": "zài", "gl": "(ongoing action)"},
+      {"zh": "听", "py": "tīng", "gl": "hear"},
+      {"zh": "别人", "py": "biérén", "gl": "other people"},
+      {"zh": "这么", "py": "zhème", "gl": "like this"},
+      {"zh": "说", "py": "shuō", "gl": "say"},
+      {"zh": "。"},
+      {"zh": "”"}
+     ],
+     "start": 153.74,
+     "end": 160.49
+    }
+   ]
+  },
+  {
+   "id": "p11",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s022",
+     "zh": "为了把玩笑开下去，他还“查了查”那位大人物的行踪：“根据 NORAD 追踪器，他刚回到北极。”",
+     "en": "To keep the joke going, he even \"checked\" on the big man's whereabouts: \"According to the NORAD tracker, he just got back to the North Pole.\"",
+     "segments": [
+      {"zh": "为了", "py": "wèile", "gl": "in order to"},
+      {"zh": "把", "py": "bǎ", "gl": "(object marker)"},
+      {"zh": "玩笑", "py": "wánxiào", "gl": "joke"},
+      {"zh": "开", "py": "kāi", "gl": "make (a joke)"},
+      {"zh": "下去", "py": "xiàqu", "gl": "keep going"},
+      {"zh": "，"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "还", "py": "hái", "gl": "even"},
+      {"zh": "“"},
+      {"zh": "查了查", "py": "chálechá", "gl": "checked a bit"},
+      {"zh": "”"},
+      {"zh": "那", "py": "nà", "gl": "that"},
+      {"zh": "位", "py": "wèi", "gl": "(polite measure word)"},
+      {"zh": "大人物", "py": "dàrénwù", "gl": "big shot, VIP"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "行踪", "py": "xíngzōng", "gl": "whereabouts"},
+      {"zh": "："},
+      {"zh": "“"},
+      {"zh": "根据", "py": "gēnjù", "gl": "according to"},
+      {"zh": " "},
+      {"zh": "NORAD"},
+      {"zh": " "},
+      {"zh": "追踪器", "py": "zhuīzōngqì", "gl": "tracker"},
+      {"zh": "，"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "刚", "py": "gāng", "gl": "just"},
+      {"zh": "回到", "py": "huídào", "gl": "returned to"},
+      {"zh": "北极", "py": "Běijí", "gl": "North Pole"},
+      {"zh": "。"},
+      {"zh": "”"}
+     ],
+     "start": 161.36,
+     "end": 171.05
+    },
+    {
+     "id": "s023",
+     "zh": "所以要是有人怀疑史蒂文就是圣诞老人，官方数据证明：真正的圣诞老人已经到家了。",
+     "en": "So if anyone suspects that Steven is Santa Claus, the official data proves it: the real Santa is already home.",
+     "segments": [
+      {"zh": "所以", "py": "suǒyǐ", "gl": "so"},
+      {"zh": "要是", "py": "yàoshi", "gl": "if"},
+      {"zh": "有人", "py": "yǒurén", "gl": "someone"},
+      {"zh": "怀疑", "py": "huáiyí", "gl": "suspects"},
+      {"zh": "史蒂文", "py": "Shǐdìwén", "gl": "Steven"},
+      {"zh": "就是", "py": "jiùshì", "gl": "is exactly"},
+      {"zh": "圣诞老人", "py": "Shèngdàn Lǎorén", "gl": "Santa Claus"},
+      {"zh": "，"},
+      {"zh": "官方", "py": "guānfāng", "gl": "official"},
+      {"zh": "数据", "py": "shùjù", "gl": "data"},
+      {"zh": "证明", "py": "zhèngmíng", "gl": "proves"},
+      {"zh": "："},
+      {"zh": "真正", "py": "zhēnzhèng", "gl": "real"},
+      {"zh": "的", "py": "de", "gl": "(modifier marker)"},
+      {"zh": "圣诞老人", "py": "Shèngdàn Lǎorén", "gl": "Santa Claus"},
+      {"zh": "已经", "py": "yǐjīng", "gl": "already"},
+      {"zh": "到家", "py": "dàojiā", "gl": "arrived home"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "。"}
+     ],
+     "start": 172.0,
+     "end": 180.23
+    },
+    {
+     "id": "s024",
+     "zh": "这只是个小插曲，却一下子带出了节日气氛。",
+     "en": "It was just a small interlude, but it instantly brought out the holiday spirit.",
+     "segments": [
+      {"zh": "这", "py": "zhè", "gl": "this"},
+      {"zh": "只是", "py": "zhǐshì", "gl": "only, just"},
+      {"zh": "个", "py": "ge", "gl": "(measure word)"},
+      {"zh": "小", "py": "xiǎo", "gl": "small"},
+      {"zh": "插曲", "py": "chāqǔ", "gl": "interlude, episode"},
+      {"zh": "，"},
+      {"zh": "却", "py": "què", "gl": "but"},
+      {"zh": "一下子", "py": "yíxiàzi", "gl": "all at once"},
+      {"zh": "带出", "py": "dàichū", "gl": "bring out"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "节日", "py": "jiérì", "gl": "holiday"},
+      {"zh": "气氛", "py": "qìfēn", "gl": "atmosphere"},
+      {"zh": "。"}
+     ],
+     "start": 180.9,
+     "end": 184.66
+    }
+   ]
+  },
+  {
+   "id": "p12",
+   "type": "heading",
+   "sentences": [
+    {
+     "id": "s025",
+     "zh": "翻找颂歌集",
+     "en": "Digging through hymnals",
+     "segments": [
+      {"zh": "翻找", "py": "fānzhǎo", "gl": "rummage through"},
+      {"zh": "颂歌集", "py": "sònggējí", "gl": "hymnal; carol book"}
+     ],
+     "start": 184.66,
+     "end": 186.99
+    }
+   ]
+  },
+  {
+   "id": "p13",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s026",
+     "zh": "今天节目的一大块内容，是他翻一摞书。",
+     "en": "A big part of today's episode is him going through a stack of books.",
+     "segments": [
+      {"zh": "今天", "py": "jīntiān", "gl": "today"},
+      {"zh": "节目", "py": "jiémù", "gl": "episode; show"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "一", "py": "yí", "gl": "one"},
+      {"zh": "大块", "py": "dàkuài", "gl": "big chunk"},
+      {"zh": "内容", "py": "nèiróng", "gl": "content"},
+      {"zh": "，"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "翻", "py": "fān", "gl": "leaf through"},
+      {"zh": "一", "py": "yí", "gl": "one; a"},
+      {"zh": "摞", "py": "luò", "gl": "stack"},
+      {"zh": "书", "py": "shū", "gl": "books"},
+      {"zh": "。"}
+     ],
+     "start": 187.92,
+     "end": 191.85
+    },
+    {
+     "id": "s027",
+     "zh": "有基督教歌集，有 koliadky（乌克兰传统圣诞颂歌）合集，还有一本标着 Yaroslavna。",
+     "en": "There's a Christian songbook, a collection of koliadky (traditional Ukrainian Christmas carols), and one labeled Yaroslavna.",
+     "segments": [
+      {"zh": "有", "py": "yǒu", "gl": "there is"},
+      {"zh": "基督教", "py": "Jīdūjiào", "gl": "Christian"},
+      {"zh": "歌集", "py": "gējí", "gl": "songbook"},
+      {"zh": "，"},
+      {"zh": "有", "py": "yǒu", "gl": "there is"},
+      {"zh": " "},
+      {"zh": "koliadky"},
+      {"zh": "（"},
+      {"zh": "乌克兰", "py": "Wūkèlán", "gl": "Ukraine"},
+      {"zh": "传统", "py": "chuántǒng", "gl": "traditional"},
+      {"zh": "圣诞", "py": "Shèngdàn", "gl": "Christmas"},
+      {"zh": "颂歌", "py": "sònggē", "gl": "carols"},
+      {"zh": "）"},
+      {"zh": "合集", "py": "héjí", "gl": "collection"},
+      {"zh": "，"},
+      {"zh": "还有", "py": "háiyǒu", "gl": "and also"},
+      {"zh": "一", "py": "yì", "gl": "one"},
+      {"zh": "本", "py": "běn", "gl": "(measure word for books)"},
+      {"zh": "标", "py": "biāo", "gl": "labeled"},
+      {"zh": "着", "py": "zhe", "gl": "(continuous state)"},
+      {"zh": " "},
+      {"zh": "Yaroslavna"},
+      {"zh": "。"}
+     ],
+     "start": 192.32,
+     "end": 201.41
+    },
+    {
+     "id": "s028",
+     "zh": "有些书里藏着惊喜，他一度脱口而出：“哦，哇，好吧。”",
+     "en": "Some of the books hold surprises, and at one point he blurts out: \"Oh, wow, okay.\"",
+     "segments": [
+      {"zh": "有些", "py": "yǒuxiē", "gl": "some"},
+      {"zh": "书", "py": "shū", "gl": "books"},
+      {"zh": "里", "py": "lǐ", "gl": "inside"},
+      {"zh": "藏", "py": "cáng", "gl": "hide"},
+      {"zh": "着", "py": "zhe", "gl": "(continuous state)"},
+      {"zh": "惊喜", "py": "jīngxǐ", "gl": "surprises"},
+      {"zh": "，"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "一度", "py": "yídù", "gl": "at one point"},
+      {"zh": "脱口而出", "py": "tuōkǒu'érchū", "gl": "blurt out"},
+      {"zh": "："},
+      {"zh": "“"},
+      {"zh": "哦", "py": "ò", "gl": "oh"},
+      {"zh": "，"},
+      {"zh": "哇", "py": "wā", "gl": "wow"},
+      {"zh": "，"},
+      {"zh": "好吧", "py": "hǎoba", "gl": "okay"},
+      {"zh": "。"},
+      {"zh": "”"}
+     ],
+     "start": 201.88,
+     "end": 207.79
+    }
+   ]
+  },
+  {
+   "id": "p14",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s029",
+     "zh": "他还翻到一个民歌专区，随口译成“人民的歌”。",
+     "en": "He also comes across a folk song section, and offhandedly translates it as \"the people's songs.\"",
+     "segments": [
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "还", "py": "hái", "gl": "also"},
+      {"zh": "翻到", "py": "fāndào", "gl": "come across"},
+      {"zh": "一个", "py": "yí ge", "gl": "a"},
+      {"zh": "民歌", "py": "míngē", "gl": "folk song"},
+      {"zh": "专区", "py": "zhuānqū", "gl": "section"},
+      {"zh": "，"},
+      {"zh": "随口", "py": "suíkǒu", "gl": "offhandedly"},
+      {"zh": "译成", "py": "yìchéng", "gl": "translate as"},
+      {"zh": "“"},
+      {"zh": "人民", "py": "rénmín", "gl": "the people"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "歌", "py": "gē", "gl": "songs"},
+      {"zh": "”"},
+      {"zh": "。"}
+     ],
+     "start": 208.52,
+     "end": 213.17
+    },
+    {
+     "id": "s030",
+     "zh": "他在找某一本特定的合集，边找边念叨：",
+     "en": "He's looking for one particular collection, muttering as he searches:",
+     "segments": [
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "在", "py": "zài", "gl": "(in progress)"},
+      {"zh": "找", "py": "zhǎo", "gl": "look for"},
+      {"zh": "某", "py": "mǒu", "gl": "a certain"},
+      {"zh": "一", "py": "yì", "gl": "one"},
+      {"zh": "本", "py": "běn", "gl": "(measure word for books)"},
+      {"zh": "特定", "py": "tèdìng", "gl": "particular"},
+      {"zh": "的", "py": "de", "gl": "(attributive)"},
+      {"zh": "合集", "py": "héjí", "gl": "collection"},
+      {"zh": "，"},
+      {"zh": "边", "py": "biān", "gl": "while"},
+      {"zh": "找", "py": "zhǎo", "gl": "searching"},
+      {"zh": "边", "py": "biān", "gl": "while"},
+      {"zh": "念叨", "py": "niàndao", "gl": "mutter"},
+      {"zh": "："}
+     ],
+     "start": 213.72,
+     "end": 217.83
+    }
+   ]
+  },
+  {
+   "id": "p15",
+   "type": "item",
+   "sentences": [
+    {
+     "id": "s031",
+     "zh": "“不是。”",
+     "en": "\"No.\"",
+     "segments": [
+      {"zh": "“"},
+      {"zh": "不是", "py": "búshì", "gl": "no; not it"},
+      {"zh": "。"},
+      {"zh": "”"}
+     ],
+     "start": 218.76,
+     "end": 219.45
+    }
+   ]
+  },
+  {
+   "id": "p16",
+   "type": "item",
+   "sentences": [
+    {
+     "id": "s032",
+     "zh": "“哦对，不，不是这本。”",
+     "en": "\"Oh right, no, it's not this one.\"",
+     "segments": [
+      {"zh": "“"},
+      {"zh": "哦", "py": "ò", "gl": "oh"},
+      {"zh": "对", "py": "duì", "gl": "right"},
+      {"zh": "，"},
+      {"zh": "不", "py": "bù", "gl": "no"},
+      {"zh": "，"},
+      {"zh": "不是", "py": "búshì", "gl": "is not"},
+      {"zh": "这", "py": "zhè", "gl": "this"},
+      {"zh": "本", "py": "běn", "gl": "(measure word for books)"},
+      {"zh": "。"},
+      {"zh": "”"}
+     ],
+     "start": 219.9,
+     "end": 222.41
+    }
+   ]
+  },
+  {
+   "id": "p17",
+   "type": "item",
+   "sentences": [
+    {
+     "id": "s033",
+     "zh": "“这不是我要的那本。”",
+     "en": "\"This isn't the one I want.\"",
+     "segments": [
+      {"zh": "“"},
+      {"zh": "这", "py": "zhè", "gl": "this"},
+      {"zh": "不是", "py": "búshì", "gl": "is not"},
+      {"zh": "我", "py": "wǒ", "gl": "I"},
+      {"zh": "要", "py": "yào", "gl": "want"},
+      {"zh": "的", "py": "de", "gl": "(attributive)"},
+      {"zh": "那", "py": "nà", "gl": "that"},
+      {"zh": "本", "py": "běn", "gl": "(measure word for books)"},
+      {"zh": "。"},
+      {"zh": "”"}
+     ],
+     "start": 222.76,
+     "end": 224.47
+    }
+   ]
+  },
+  {
+   "id": "p18",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s034",
+     "zh": "这是一次真正的寻找，他一点也没有剪掉。",
+     "en": "This is a real search, and he didn't cut any of it out.",
+     "segments": [
+      {"zh": "这", "py": "zhè", "gl": "this"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "一次", "py": "yícì", "gl": "a; one time"},
+      {"zh": "真正", "py": "zhēnzhèng", "gl": "real"},
+      {"zh": "的", "py": "de", "gl": "(attributive)"},
+      {"zh": "寻找", "py": "xúnzhǎo", "gl": "search"},
+      {"zh": "，"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "一点", "py": "yìdiǎn", "gl": "a bit"},
+      {"zh": "也", "py": "yě", "gl": "(not) at all"},
+      {"zh": "没有", "py": "méiyǒu", "gl": "did not"},
+      {"zh": "剪掉", "py": "jiǎndiào", "gl": "cut out"},
+      {"zh": "。"}
+     ],
+     "start": 225.3,
+     "end": 229.03
+    },
+    {
+     "id": "s035",
+     "zh": "找着找着，他感慨：“天哪，我已经很久没唱过这些歌了。”",
+     "en": "As he keeps searching, he reflects: \"Oh my, I haven't sung these songs in a long time.\"",
+     "segments": [
+      {"zh": "找", "py": "zhǎo", "gl": "search"},
+      {"zh": "着", "py": "zhe", "gl": "(ongoing action)"},
+      {"zh": "找", "py": "zhǎo", "gl": "search"},
+      {"zh": "着", "py": "zhe", "gl": "(ongoing action)"},
+      {"zh": "，"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "感慨", "py": "gǎnkǎi", "gl": "sigh with emotion"},
+      {"zh": "："},
+      {"zh": "“"},
+      {"zh": "天哪", "py": "tiān na", "gl": "oh my god"},
+      {"zh": "，"},
+      {"zh": "我", "py": "wǒ", "gl": "I"},
+      {"zh": "已经", "py": "yǐjīng", "gl": "already"},
+      {"zh": "很久", "py": "hěnjiǔ", "gl": "a long time"},
+      {"zh": "没", "py": "méi", "gl": "have not"},
+      {"zh": "唱", "py": "chàng", "gl": "sing"},
+      {"zh": "过", "py": "guo", "gl": "(past experience)"},
+      {"zh": "这些", "py": "zhèxiē", "gl": "these"},
+      {"zh": "歌", "py": "gē", "gl": "songs"},
+      {"zh": "了", "py": "le", "gl": "(change of state)"},
+      {"zh": "。"},
+      {"zh": "”"}
+     ],
+     "start": 229.56,
+     "end": 235.69
+    },
+    {
+     "id": "s036",
+     "zh": "很多歌他会唱，也有不少是新的，正如他所说：“这里面东西真多。”",
+     "en": "He can sing many of the songs, but quite a few are new to him; as he puts it: \"There's so much stuff in here.\"",
+     "segments": [
+      {"zh": "很多", "py": "hěnduō", "gl": "many"},
+      {"zh": "歌", "py": "gē", "gl": "songs"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "会", "py": "huì", "gl": "can"},
+      {"zh": "唱", "py": "chàng", "gl": "sing"},
+      {"zh": "，"},
+      {"zh": "也", "py": "yě", "gl": "also"},
+      {"zh": "有", "py": "yǒu", "gl": "there are"},
+      {"zh": "不少", "py": "bùshǎo", "gl": "quite a few"},
+      {"zh": "是", "py": "shì", "gl": "are"},
+      {"zh": "新", "py": "xīn", "gl": "new"},
+      {"zh": "的", "py": "de", "gl": "(nominalizer)"},
+      {"zh": "，"},
+      {"zh": "正如", "py": "zhèngrú", "gl": "just as"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "所", "py": "suǒ", "gl": "(that which)"},
+      {"zh": "说", "py": "shuō", "gl": "says"},
+      {"zh": "："},
+      {"zh": "“"},
+      {"zh": "这", "py": "zhè", "gl": "this"},
+      {"zh": "里面", "py": "lǐmiàn", "gl": "inside"},
+      {"zh": "东西", "py": "dōngxi", "gl": "stuff"},
+      {"zh": "真", "py": "zhēn", "gl": "really"},
+      {"zh": "多", "py": "duō", "gl": "much"},
+      {"zh": "。"},
+      {"zh": "”"}
+     ],
+     "start": 236.76,
+     "end": 243.2
+    }
+   ]
+  },
+  {
+   "id": "p19",
+   "type": "heading",
+   "sentences": [
+    {
+     "id": "s037",
+     "zh": "史蒂夫的乌克兰语时间",
+     "en": "Steve's Ukrainian Time",
+     "segments": [
+      {"zh": "史蒂夫", "py": "Shǐdìfū", "gl": "Steve"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "乌克兰语", "py": "Wūkèlányǔ", "gl": "Ukrainian language"},
+      {"zh": "时间", "py": "shíjiān", "gl": "time"}
+     ],
+     "start": 243.2,
+     "end": 246.11
+    }
+   ]
+  },
+  {
+   "id": "p20",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s038",
+     "zh": "不知不觉，这段录音有了自己的名字：“史蒂夫的乌克兰语时间”。",
+     "en": "Without anyone quite noticing, the recording got a name of its own: \"Steve's Ukrainian Time.\"",
+     "segments": [
+      {"zh": "不知不觉", "py": "bùzhībùjué", "gl": "without realizing"},
+      {"zh": "，"},
+      {"zh": "这", "py": "zhè", "gl": "this"},
+      {"zh": "段", "py": "duàn", "gl": "(measure word: segment)"},
+      {"zh": "录音", "py": "lùyīn", "gl": "recording"},
+      {"zh": "有", "py": "yǒu", "gl": "have"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "自己", "py": "zìjǐ", "gl": "its own"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "名字", "py": "míngzi", "gl": "name"},
+      {"zh": "："},
+      {"zh": "“"},
+      {"zh": "史蒂夫", "py": "Shǐdìfū", "gl": "Steve"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "乌克兰语", "py": "Wūkèlányǔ", "gl": "Ukrainian language"},
+      {"zh": "时间", "py": "shíjiān", "gl": "time"},
+      {"zh": "”"},
+      {"zh": "。"}
+     ],
+     "start": 246.84,
+     "end": 253.49
+    },
+    {
+     "id": "s039",
+     "zh": "这名字很贴切，因为整期节目都围着这些乌克兰颂歌转。",
+     "en": "The name fits well, because the whole episode revolves around these Ukrainian carols.",
+     "segments": [
+      {"zh": "这", "py": "zhè", "gl": "this"},
+      {"zh": "名字", "py": "míngzi", "gl": "name"},
+      {"zh": "很", "py": "hěn", "gl": "very"},
+      {"zh": "贴切", "py": "tiēqiè", "gl": "fitting"},
+      {"zh": "，"},
+      {"zh": "因为", "py": "yīnwèi", "gl": "because"},
+      {"zh": "整", "py": "zhěng", "gl": "whole"},
+      {"zh": "期", "py": "qī", "gl": "(measure word: issue)"},
+      {"zh": "节目", "py": "jiémù", "gl": "program, episode"},
+      {"zh": "都", "py": "dōu", "gl": "all"},
+      {"zh": "围着", "py": "wéizhe", "gl": "around"},
+      {"zh": "这些", "py": "zhèxiē", "gl": "these"},
+      {"zh": "乌克兰", "py": "Wūkèlán", "gl": "Ukraine"},
+      {"zh": "颂歌", "py": "sònggē", "gl": "carols"},
+      {"zh": "转", "py": "zhuàn", "gl": "revolve"},
+      {"zh": "。"}
+     ],
+     "start": 253.86,
+     "end": 259.77
+    }
+   ]
+  },
+  {
+   "id": "p21",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s040",
+     "zh": "他一页页翻着，有认识的歌名，也有陌生的。",
+     "en": "He turns the pages one by one; some song titles he recognizes, others are unfamiliar.",
+     "segments": [
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "一页页", "py": "yíyèyè", "gl": "page by page"},
+      {"zh": "翻着", "py": "fānzhe", "gl": "flipping through"},
+      {"zh": "，"},
+      {"zh": "有", "py": "yǒu", "gl": "there are"},
+      {"zh": "认识", "py": "rènshi", "gl": "recognize"},
+      {"zh": "的", "py": "de", "gl": "(nominalizer)"},
+      {"zh": "歌名", "py": "gēmíng", "gl": "song titles"},
+      {"zh": "，"},
+      {"zh": "也", "py": "yě", "gl": "also"},
+      {"zh": "有", "py": "yǒu", "gl": "there are"},
+      {"zh": "陌生", "py": "mòshēng", "gl": "unfamiliar"},
+      {"zh": "的", "py": "de", "gl": "(nominalizer)"},
+      {"zh": "。"}
+     ],
+     "start": 260.12,
+     "end": 264.62
+    },
+    {
+     "id": "s041",
+     "zh": "他提到一首 Pane Hospodariu，随即发现：“哦，这是另一首。”",
+     "en": "He mentions a song called Pane Hospodariu, then immediately realizes: \"Oh, this is a different one.\"",
+     "segments": [
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "提到", "py": "tídào", "gl": "mention"},
+      {"zh": "一", "py": "yì", "gl": "one"},
+      {"zh": "首", "py": "shǒu", "gl": "(measure word: song)"},
+      {"zh": " "},
+      {"zh": "Pane Hospodariu"},
+      {"zh": "，"},
+      {"zh": "随即", "py": "suíjí", "gl": "immediately"},
+      {"zh": "发现", "py": "fāxiàn", "gl": "realize"},
+      {"zh": "："},
+      {"zh": "“"},
+      {"zh": "哦", "py": "ò", "gl": "oh"},
+      {"zh": "，"},
+      {"zh": "这", "py": "zhè", "gl": "this"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "另", "py": "lìng", "gl": "another"},
+      {"zh": "一", "py": "yì", "gl": "one"},
+      {"zh": "首", "py": "shǒu", "gl": "(measure word: song)"},
+      {"zh": "。"},
+      {"zh": "”"}
+     ],
+     "start": 264.62,
+     "end": 271.21
+    },
+    {
+     "id": "s042",
+     "zh": "有些歌他知道歌名，却不知道曲调，只好承认：“这首的调子我不会。”",
+     "en": "For some songs he knows the title but not the melody, so he has to admit: \"I don't know the tune to this one.\"",
+     "segments": [
+      {"zh": "有些", "py": "yǒuxiē", "gl": "some"},
+      {"zh": "歌", "py": "gē", "gl": "songs"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "知道", "py": "zhīdào", "gl": "know"},
+      {"zh": "歌名", "py": "gēmíng", "gl": "song title"},
+      {"zh": "，"},
+      {"zh": "却", "py": "què", "gl": "but"},
+      {"zh": "不", "py": "bù", "gl": "not"},
+      {"zh": "知道", "py": "zhīdào", "gl": "know"},
+      {"zh": "曲调", "py": "qǔdiào", "gl": "melody"},
+      {"zh": "，"},
+      {"zh": "只好", "py": "zhǐhǎo", "gl": "has no choice but"},
+      {"zh": "承认", "py": "chéngrèn", "gl": "admit"},
+      {"zh": "："},
+      {"zh": "“"},
+      {"zh": "这", "py": "zhè", "gl": "this"},
+      {"zh": "首", "py": "shǒu", "gl": "(measure word: song)"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "调子", "py": "diàozi", "gl": "tune"},
+      {"zh": "我", "py": "wǒ", "gl": "I"},
+      {"zh": "不会", "py": "búhuì", "gl": "don't know"},
+      {"zh": "。"},
+      {"zh": "”"}
+     ],
+     "start": 271.5,
+     "end": 278.45
+    },
+    {
+     "id": "s043",
+     "zh": "这正是颂歌集有趣的地方：歌词明明就在眼前，可要是没学过曲子，光看纸页也帮不上什么忙。",
+     "en": "That's exactly what's interesting about a carol book: the lyrics are right there in front of you, but if you've never learned the tune, just looking at the page doesn't help much.",
+     "segments": [
+      {"zh": "这", "py": "zhè", "gl": "this"},
+      {"zh": "正是", "py": "zhèngshì", "gl": "is exactly"},
+      {"zh": "颂歌集", "py": "sònggējí", "gl": "carol book"},
+      {"zh": "有趣", "py": "yǒuqù", "gl": "interesting"},
+      {"zh": "的", "py": "de", "gl": "(attributive)"},
+      {"zh": "地方", "py": "dìfang", "gl": "aspect, thing"},
+      {"zh": "："},
+      {"zh": "歌词", "py": "gēcí", "gl": "lyrics"},
+      {"zh": "明明", "py": "míngmíng", "gl": "clearly"},
+      {"zh": "就", "py": "jiù", "gl": "right"},
+      {"zh": "在", "py": "zài", "gl": "at"},
+      {"zh": "眼前", "py": "yǎnqián", "gl": "before one's eyes"},
+      {"zh": "，"},
+      {"zh": "可", "py": "kě", "gl": "but"},
+      {"zh": "要是", "py": "yàoshi", "gl": "if"},
+      {"zh": "没", "py": "méi", "gl": "haven't"},
+      {"zh": "学", "py": "xué", "gl": "learn"},
+      {"zh": "过", "py": "guo", "gl": "(past experience)"},
+      {"zh": "曲子", "py": "qǔzi", "gl": "tune"},
+      {"zh": "，"},
+      {"zh": "光", "py": "guāng", "gl": "merely"},
+      {"zh": "看", "py": "kàn", "gl": "look at"},
+      {"zh": "纸页", "py": "zhǐyè", "gl": "the page"},
+      {"zh": "也", "py": "yě", "gl": "still"},
+      {"zh": "帮不上", "py": "bāngbushàng", "gl": "can't help"},
+      {"zh": "什么", "py": "shénme", "gl": "much"},
+      {"zh": "忙", "py": "máng", "gl": "help"},
+      {"zh": "。"}
+     ],
+     "start": 278.76,
+     "end": 288.44
+    }
+   ]
+  },
+  {
+   "id": "p22",
+   "type": "heading",
+   "sentences": [
+    {
+     "id": "s044",
+     "zh": "挑选曲目",
+     "en": "Choosing the songs",
+     "segments": [
+      {"zh": "挑选", "py": "tiāoxuǎn", "gl": "choose"},
+      {"zh": "曲目", "py": "qǔmù", "gl": "songs; repertoire"}
+     ],
+     "start": 288.44,
+     "end": 289.96
+    }
+   ]
+  },
+  {
+   "id": "p23",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s045",
+     "zh": "最后，他手里有了“一大堆”选择，得拿主意了：“好，那我们到底唱哪几首？”",
+     "en": "In the end, he had \"a whole pile\" of options and had to make up his mind: \"OK, so which ones are we actually singing?\"",
+     "segments": [
+      {"zh": "最后", "py": "zuìhòu", "gl": "in the end"},
+      {"zh": "，"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "手里", "py": "shǒuli", "gl": "in his hands"},
+      {"zh": "有", "py": "yǒu", "gl": "have"},
+      {"zh": "了", "py": "le", "gl": "(change of state)"},
+      {"zh": "“"},
+      {"zh": "一大堆", "py": "yídàduī", "gl": "a big pile"},
+      {"zh": "”"},
+      {"zh": "选择", "py": "xuǎnzé", "gl": "options"},
+      {"zh": "，"},
+      {"zh": "得", "py": "děi", "gl": "must"},
+      {"zh": "拿主意", "py": "ná zhǔyi", "gl": "make a decision"},
+      {"zh": "了", "py": "le", "gl": "(change of state)"},
+      {"zh": "："},
+      {"zh": "“"},
+      {"zh": "好", "py": "hǎo", "gl": "OK"},
+      {"zh": "，"},
+      {"zh": "那", "py": "nà", "gl": "so; then"},
+      {"zh": "我们", "py": "wǒmen", "gl": "we"},
+      {"zh": "到底", "py": "dàodǐ", "gl": "actually; after all"},
+      {"zh": "唱", "py": "chàng", "gl": "sing"},
+      {"zh": "哪", "py": "nǎ", "gl": "which"},
+      {"zh": "几", "py": "jǐ", "gl": "several"},
+      {"zh": "首", "py": "shǒu", "gl": "(measure word for songs)"},
+      {"zh": "？"},
+      {"zh": "”"}
+     ],
+     "start": 289.96,
+     "end": 298.53
+    },
+    {
+     "id": "s046",
+     "zh": "他也很清楚这场面有多狼狈：“幸好现在没人在看，不然就太丢人了。”",
+     "en": "He was also well aware of how messy the situation was: \"Luckily no one's watching right now, or it would be really embarrassing.\"",
+     "segments": [
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "也", "py": "yě", "gl": "also"},
+      {"zh": "很", "py": "hěn", "gl": "very"},
+      {"zh": "清楚", "py": "qīngchu", "gl": "aware; clear"},
+      {"zh": "这", "py": "zhè", "gl": "this"},
+      {"zh": "场面", "py": "chǎngmiàn", "gl": "scene; situation"},
+      {"zh": "有", "py": "yǒu", "gl": "is (to a degree)"},
+      {"zh": "多", "py": "duō", "gl": "how (much)"},
+      {"zh": "狼狈", "py": "lángbèi", "gl": "awkward; in a mess"},
+      {"zh": "："},
+      {"zh": "“"},
+      {"zh": "幸好", "py": "xìnghǎo", "gl": "luckily"},
+      {"zh": "现在", "py": "xiànzài", "gl": "now"},
+      {"zh": "没", "py": "méi", "gl": "no; not"},
+      {"zh": "人", "py": "rén", "gl": "person"},
+      {"zh": "在", "py": "zài", "gl": "(ongoing action)"},
+      {"zh": "看", "py": "kàn", "gl": "watch"},
+      {"zh": "，"},
+      {"zh": "不然", "py": "bùrán", "gl": "otherwise"},
+      {"zh": "就", "py": "jiù", "gl": "then"},
+      {"zh": "太", "py": "tài", "gl": "too"},
+      {"zh": "丢人", "py": "diūrén", "gl": "embarrassing"},
+      {"zh": "了", "py": "le", "gl": "(emphasis)"},
+      {"zh": "。"},
+      {"zh": "”"}
+     ],
+     "start": 298.94,
+     "end": 305.16
+    },
+    {
+     "id": "s047",
+     "zh": "（对正在看的各位说声你好。）",
+     "en": "(Hello to everyone who is watching.)",
+     "segments": [
+      {"zh": "（"},
+      {"zh": "对", "py": "duì", "gl": "to"},
+      {"zh": "正在", "py": "zhèngzài", "gl": "(currently)"},
+      {"zh": "看", "py": "kàn", "gl": "watch"},
+      {"zh": "的", "py": "de", "gl": "(attributive)"},
+      {"zh": "各位", "py": "gèwèi", "gl": "everyone"},
+      {"zh": "说", "py": "shuō", "gl": "say"},
+      {"zh": "声", "py": "shēng", "gl": "(a word)"},
+      {"zh": "你好", "py": "nǐ hǎo", "gl": "hello"},
+      {"zh": "。"},
+      {"zh": "）"}
+     ],
+     "start": 305.16,
+     "end": 308.08
+    }
+   ]
+  },
+  {
+   "id": "p24",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s048",
+     "zh": "他开始分类。",
+     "en": "He started sorting them.",
+     "segments": [
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "开始", "py": "kāishǐ", "gl": "start"},
+      {"zh": "分类", "py": "fēnlèi", "gl": "sort; categorize"},
+      {"zh": "。"}
+     ],
+     "start": 308.08,
+     "end": 310.25
+    },
+    {
+     "id": "s049",
+     "zh": "Dobryi vechir tobi 是他点名的一首，其他的就被迅速扔到一边：“这个不要，这个也不要……用不着。”",
+     "en": "Dobryi vechir tobi was one he singled out, while the others were quickly tossed aside: \"Not this one, not this one either... don't need it.\"",
+     "segments": [
+      {"zh": "Dobryi vechir tobi"},
+      {"zh": " "},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "点名", "py": "diǎnmíng", "gl": "name; single out"},
+      {"zh": "的", "py": "de", "gl": "(attributive)"},
+      {"zh": "一", "py": "yì", "gl": "one"},
+      {"zh": "首", "py": "shǒu", "gl": "(measure word for songs)"},
+      {"zh": "，"},
+      {"zh": "其他", "py": "qítā", "gl": "other"},
+      {"zh": "的", "py": "de", "gl": "(ones)"},
+      {"zh": "就", "py": "jiù", "gl": "then"},
+      {"zh": "被", "py": "bèi", "gl": "(passive marker)"},
+      {"zh": "迅速", "py": "xùnsù", "gl": "quickly"},
+      {"zh": "扔", "py": "rēng", "gl": "throw"},
+      {"zh": "到", "py": "dào", "gl": "to"},
+      {"zh": "一边", "py": "yìbiān", "gl": "aside"},
+      {"zh": "："},
+      {"zh": "“"},
+      {"zh": "这个", "py": "zhège", "gl": "this one"},
+      {"zh": "不要", "py": "búyào", "gl": "don't want"},
+      {"zh": "，"},
+      {"zh": "这个", "py": "zhège", "gl": "this one"},
+      {"zh": "也", "py": "yě", "gl": "also"},
+      {"zh": "不要", "py": "búyào", "gl": "don't want"},
+      {"zh": "……"},
+      {"zh": "用不着", "py": "yòngbuzháo", "gl": "no need"},
+      {"zh": "。"},
+      {"zh": "”"}
+     ],
+     "start": 311.12,
+     "end": 318.66
+    }
+   ]
+  },
+  {
+   "id": "p25",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s050",
+     "zh": "接着他道出真正的难处：“问题是，我不会读乌克兰语，几乎不会。”",
+     "en": "Then he revealed the real difficulty: \"The problem is, I can't read Ukrainian, almost not at all.\"",
+     "segments": [
+      {"zh": "接着", "py": "jiēzhe", "gl": "then; next"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "道出", "py": "dàochū", "gl": "reveal; voice"},
+      {"zh": "真正", "py": "zhēnzhèng", "gl": "real"},
+      {"zh": "的", "py": "de", "gl": "(attributive)"},
+      {"zh": "难处", "py": "nánchu", "gl": "difficulty"},
+      {"zh": "："},
+      {"zh": "“"},
+      {"zh": "问题", "py": "wèntí", "gl": "problem"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "，"},
+      {"zh": "我", "py": "wǒ", "gl": "I"},
+      {"zh": "不会", "py": "búhuì", "gl": "can't"},
+      {"zh": "读", "py": "dú", "gl": "read"},
+      {"zh": "乌克兰语", "py": "Wūkèlányǔ", "gl": "Ukrainian (language)"},
+      {"zh": "，"},
+      {"zh": "几乎", "py": "jīhū", "gl": "almost"},
+      {"zh": "不会", "py": "búhuì", "gl": "can't"},
+      {"zh": "。"},
+      {"zh": "”"}
+     ],
+     "start": 318.66,
+     "end": 326.35
+    },
+    {
+     "id": "s051",
+     "zh": "这是他的血脉渊源，可要照着书一字一句读出来，却慢得很。",
+     "en": "It's his heritage, but reading it out word by word from a book is very slow going.",
+     "segments": [
+      {"zh": "这", "py": "zhè", "gl": "this"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "他", "py": "tā", "gl": "his"},
+      {"zh": "的", "py": "de", "gl": "(possessive)"},
+      {"zh": "血脉", "py": "xuèmài", "gl": "bloodline"},
+      {"zh": "渊源", "py": "yuānyuán", "gl": "origins; roots"},
+      {"zh": "，"},
+      {"zh": "可", "py": "kě", "gl": "but"},
+      {"zh": "要", "py": "yào", "gl": "if; to have to"},
+      {"zh": "照着", "py": "zhàozhe", "gl": "following"},
+      {"zh": "书", "py": "shū", "gl": "book"},
+      {"zh": "一字一句", "py": "yízìyíjù", "gl": "word by word"},
+      {"zh": "读出来", "py": "dúchūlai", "gl": "read out"},
+      {"zh": "，"},
+      {"zh": "却", "py": "què", "gl": "however"},
+      {"zh": "慢", "py": "màn", "gl": "slow"},
+      {"zh": "得很", "py": "dehěn", "gl": "very"},
+      {"zh": "。"}
+     ],
+     "start": 326.62,
+     "end": 332.9
+    },
+    {
+     "id": "s052",
+     "zh": "所以选曲才这么费劲：他不只是挑自己喜欢的，而是要弄清楚哪些真能唱下来。",
+     "en": "That's why choosing the songs is so hard: he isn't just picking ones he likes, but has to figure out which ones he can actually get through singing.",
+     "segments": [
+      {"zh": "所以", "py": "suǒyǐ", "gl": "so; therefore"},
+      {"zh": "选曲", "py": "xuǎnqǔ", "gl": "choosing songs"},
+      {"zh": "才", "py": "cái", "gl": "(emphasis)"},
+      {"zh": "这么", "py": "zhème", "gl": "so"},
+      {"zh": "费劲", "py": "fèijìn", "gl": "laborious"},
+      {"zh": "："},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "不只是", "py": "bùzhǐshì", "gl": "not just"},
+      {"zh": "挑", "py": "tiāo", "gl": "pick"},
+      {"zh": "自己", "py": "zìjǐ", "gl": "himself"},
+      {"zh": "喜欢", "py": "xǐhuan", "gl": "like"},
+      {"zh": "的", "py": "de", "gl": "(ones)"},
+      {"zh": "，"},
+      {"zh": "而是", "py": "érshì", "gl": "but rather"},
+      {"zh": "要", "py": "yào", "gl": "need to"},
+      {"zh": "弄清楚", "py": "nòngqīngchu", "gl": "figure out"},
+      {"zh": "哪些", "py": "nǎxiē", "gl": "which ones"},
+      {"zh": "真", "py": "zhēn", "gl": "really"},
+      {"zh": "能", "py": "néng", "gl": "can"},
+      {"zh": "唱下来", "py": "chàngxiàlai", "gl": "sing through"},
+      {"zh": "。"}
+     ],
+     "start": 332.9,
+     "end": 341.91
+    }
+   ]
+  },
+  {
+   "id": "p26",
+   "type": "heading",
+   "sentences": [
+    {
+     "id": "s053",
+     "zh": "⏱ 时间到了",
+     "en": "⏱ Time's Up",
+     "segments": [
+      {"zh": "⏱"},
+      {"zh": " "},
+      {"zh": "时间", "py": "shíjiān", "gl": "time"},
+      {"zh": "到", "py": "dào", "gl": "arrive; be up"},
+      {"zh": "了", "py": "le", "gl": "(change of state)"}
+     ],
+     "start": 342.56,
+     "end": 343.75
+    }
+   ]
+  },
+  {
+   "id": "p27",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s054",
+     "zh": "就在他快列出候选名单时，他看了看时间：“我还有时间吗？我录了多久了？”",
+     "en": "Just as he was about to list his shortlist, he glanced at the clock: \"Do I still have time? How long have I been recording?\"",
+     "segments": [
+      {"zh": "就", "py": "jiù", "gl": "just"},
+      {"zh": "在", "py": "zài", "gl": "at; during"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "快", "py": "kuài", "gl": "about to"},
+      {"zh": "列出", "py": "lièchū", "gl": "list out"},
+      {"zh": "候选", "py": "hòuxuǎn", "gl": "candidate"},
+      {"zh": "名单", "py": "míngdān", "gl": "list"},
+      {"zh": "时", "py": "shí", "gl": "when"},
+      {"zh": "，"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "看了看", "py": "kànlekàn", "gl": "took a look"},
+      {"zh": "时间", "py": "shíjiān", "gl": "time"},
+      {"zh": "："},
+      {"zh": "“"},
+      {"zh": "我", "py": "wǒ", "gl": "I"},
+      {"zh": "还", "py": "hái", "gl": "still"},
+      {"zh": "有", "py": "yǒu", "gl": "have"},
+      {"zh": "时间", "py": "shíjiān", "gl": "time"},
+      {"zh": "吗", "py": "ma", "gl": "(question particle)"},
+      {"zh": "？"},
+      {"zh": "我", "py": "wǒ", "gl": "I"},
+      {"zh": "录", "py": "lù", "gl": "record"},
+      {"zh": "了", "py": "le", "gl": "(completed action)"},
+      {"zh": "多久", "py": "duōjiǔ", "gl": "how long"},
+      {"zh": "了", "py": "le", "gl": "(change of state)"},
+      {"zh": "？"},
+      {"zh": "”"}
+     ],
+     "start": 344.2,
+     "end": 352.1
+    },
+    {
+     "id": "s055",
+     "zh": "答案是12分钟。",
+     "en": "The answer was 12 minutes.",
+     "segments": [
+      {"zh": "答案", "py": "dá'àn", "gl": "answer"},
+      {"zh": "是", "py": "shì", "gl": "is"},
+      {"zh": "12"},
+      {"zh": "分钟", "py": "fēnzhōng", "gl": "minutes"},
+      {"zh": "。"}
+     ],
+     "start": 352.1,
+     "end": 354.68
+    },
+    {
+     "id": "s056",
+     "zh": "他说：“哦，得停了。”",
+     "en": "He said, \"Oh, I have to stop.\"",
+     "segments": [
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "说", "py": "shuō", "gl": "said"},
+      {"zh": "："},
+      {"zh": "“"},
+      {"zh": "哦", "py": "ó", "gl": "oh"},
+      {"zh": "，"},
+      {"zh": "得", "py": "děi", "gl": "must"},
+      {"zh": "停", "py": "tíng", "gl": "stop"},
+      {"zh": "了", "py": "le", "gl": "(change of state)"},
+      {"zh": "。"},
+      {"zh": "”"}
+     ],
+     "start": 354.68,
+     "end": 357.74
+    },
+    {
+     "id": "s057",
+     "zh": "于是节目就这样戛然而止，对一期重在“过程”的圣诞节录音来说，倒也恰如其分。",
+     "en": "And so the episode came to an abrupt end, which was actually quite fitting for a Christmas recording that was all about the \"process.\"",
+     "segments": [
+      {"zh": "于是", "py": "yúshì", "gl": "so; thus"},
+      {"zh": "节目", "py": "jiémù", "gl": "show; episode"},
+      {"zh": "就", "py": "jiù", "gl": "then"},
+      {"zh": "这样", "py": "zhèyàng", "gl": "like this"},
+      {"zh": "戛然而止", "py": "jiárán'érzhǐ", "gl": "stop abruptly"},
+      {"zh": "，"},
+      {"zh": "对", "py": "duì", "gl": "for; to"},
+      {"zh": "一", "py": "yì", "gl": "one"},
+      {"zh": "期", "py": "qī", "gl": "(measure word: episode)"},
+      {"zh": "重", "py": "zhòng", "gl": "emphasize"},
+      {"zh": "在", "py": "zài", "gl": "on"},
+      {"zh": "“"},
+      {"zh": "过程", "py": "guòchéng", "gl": "process"},
+      {"zh": "”"},
+      {"zh": "的", "py": "de", "gl": "(attributive particle)"},
+      {"zh": "圣诞节", "py": "Shèngdànjié", "gl": "Christmas"},
+      {"zh": "录音", "py": "lùyīn", "gl": "recording"},
+      {"zh": "来说", "py": "láishuō", "gl": "speaking of"},
+      {"zh": "，"},
+      {"zh": "倒", "py": "dào", "gl": "actually"},
+      {"zh": "也", "py": "yě", "gl": "also; quite"},
+      {"zh": "恰如其分", "py": "qiàrúqífèn", "gl": "just right; fitting"},
+      {"zh": "。"}
+     ],
+     "start": 357.74,
+     "end": 367.2
+    }
+   ]
+  },
+  {
+   "id": "p28",
+   "type": "heading",
+   "sentences": [
+    {
+     "id": "s058",
+     "zh": "今日总结",
+     "en": "Today's Summary",
+     "segments": [
+      {"zh": "今日", "py": "jīnrì", "gl": "today"},
+      {"zh": "总结", "py": "zǒngjié", "gl": "summary"}
+     ],
+     "start": 367.2,
+     "end": 368.99
+    }
+   ]
+  },
+  {
+   "id": "p29",
+   "type": "para",
+   "sentences": [
+    {
+     "id": "s059",
+     "zh": "传统最美的部分，有时就是回头把它重新找回来：落满灰尘的歌本、记不全的旋律，还有他几乎读不懂的乌克兰语。",
+     "en": "Sometimes the most beautiful part of a tradition is going back and rediscovering it: dusty songbooks, half-remembered melodies, and a Ukrainian he can barely read.",
+     "segments": [
+      {"zh": "传统", "py": "chuántǒng", "gl": "tradition"},
+      {"zh": "最", "py": "zuì", "gl": "most"},
+      {"zh": "美", "py": "měi", "gl": "beautiful"},
+      {"zh": "的", "py": "de", "gl": "(possessive/modifier)"},
+      {"zh": "部分", "py": "bùfen", "gl": "part"},
+      {"zh": "，"},
+      {"zh": "有时", "py": "yǒushí", "gl": "sometimes"},
+      {"zh": "就是", "py": "jiùshì", "gl": "is precisely"},
+      {"zh": "回头", "py": "huítóu", "gl": "going back"},
+      {"zh": "把", "py": "bǎ", "gl": "(object marker)"},
+      {"zh": "它", "py": "tā", "gl": "it"},
+      {"zh": "重新", "py": "chóngxīn", "gl": "again, anew"},
+      {"zh": "找回来", "py": "zhǎohuílai", "gl": "find and bring back"},
+      {"zh": "："},
+      {"zh": "落满", "py": "luòmǎn", "gl": "covered with"},
+      {"zh": "灰尘", "py": "huīchén", "gl": "dust"},
+      {"zh": "的", "py": "de", "gl": "(modifier)"},
+      {"zh": "歌本", "py": "gēběn", "gl": "songbook"},
+      {"zh": "、"},
+      {"zh": "记不全", "py": "jìbuquán", "gl": "can't fully remember"},
+      {"zh": "的", "py": "de", "gl": "(modifier)"},
+      {"zh": "旋律", "py": "xuánlǜ", "gl": "melody"},
+      {"zh": "，"},
+      {"zh": "还有", "py": "háiyǒu", "gl": "and also"},
+      {"zh": "他", "py": "tā", "gl": "he"},
+      {"zh": "几乎", "py": "jīhū", "gl": "almost"},
+      {"zh": "读不懂", "py": "dúbudǒng", "gl": "can't read/understand"},
+      {"zh": "的", "py": "de", "gl": "(modifier)"},
+      {"zh": "乌克兰语", "py": "Wūkèlányǔ", "gl": "Ukrainian language"},
+      {"zh": "。"}
+     ],
+     "start": 369.46,
+     "end": 381.34
+    },
+    {
+     "id": "s060",
+     "zh": "来自北京的圣诞快乐！",
+     "en": "Merry Christmas from Beijing!",
+     "segments": [
+      {"zh": "来自", "py": "láizì", "gl": "from"},
+      {"zh": "北京", "py": "Běijīng", "gl": "Beijing"},
+      {"zh": "的", "py": "de", "gl": "(modifier)"},
+      {"zh": "圣诞快乐", "py": "Shèngdàn kuàilè", "gl": "Merry Christmas"},
+      {"zh": "！"}
+     ],
+     "start": 381.34,
+     "end": 384.17
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {"zh": "幕后花絮", "py": "mù hòu huā xù", "en": "behind-the-scenes footage or details"},
+  {"zh": "蹩脚", "py": "biéjiǎo", "en": "clumsy, poor in quality"},
+  {"zh": "摸索", "py": "mōsuǒ", "en": "to feel one's way, to grope"},
+  {"zh": "戛然而止", "py": "jiá rán ér zhǐ", "en": "to stop abruptly"},
+  {"zh": "恰如其分", "py": "qià rú qí fèn", "en": "just right, fitting"},
+  {"zh": "颂歌", "py": "sòng gē", "en": "carol, hymn of praise"},
+  {"zh": "狼狈", "py": "lángbèi", "en": "in an awkward or sorry state"},
+  {"zh": "血脉渊源", "py": "xuèmài yuānyuán", "en": "ancestral roots, heritage"},
+  {"zh": "脱口而出", "py": "tuō kǒu ér chū", "en": "to blurt out"},
+  {"zh": "念叨", "py": "niàn dao", "en": "to mutter, to keep saying"}
+ ]
+}
