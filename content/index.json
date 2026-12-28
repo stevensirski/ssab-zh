@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T13:50",
+ "updated": "2026-12-28T15:23",
  "episodes": [
   {
    "id": "ssab-2026-12-25",
@@ -44,12 +44,12 @@
   {
    "id": "ssab-2026-12-21",
    "date": "2026-12-21",
-   "title": "Solstice Borscht and the AI Rice Bowl",
-   "titleZh": "冬至罗宋汤与AI饭碗",
-   "description": "On the winter solstice in Beijing, Steven talks about Ukrainian Christmas dishes and a buy-one-get-one burger deal, a cringe-worthy Guangzhou coat-hanger story, and university-approved access to Google and other foreign sites in China. He also recaps a dinner with former colleagues who worry AI will replace English test-prep teachers, and argues that so far AI has given him more work, not more freedom.",
-   "duration": null,
+   "title": "Winter Solstice, Borscht and AI Jobs",
+   "titleZh": "冬至、罗宋汤和AI饭碗",
+   "description": "On the winter solstice in Beijing, Steven weighs making borscht and kutia against a buy-one-get-one burger deal, shares an embarrassing coat-hanger story from Guangzhou, and looks at Google, Gmail, Wikipedia and GitHub returning to China through approved university networks. He also recounts a dinner with former colleagues worried that AI will take English-teaching jobs, and explains why AI has given him more work rather than more freedom.",
+   "duration": 466,
    "chars": 1415,
-   "hasAudio": false
+   "hasAudio": true
   },
   {
    "id": "ssab-2026-12-18",
