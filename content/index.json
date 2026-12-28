@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-28T15:23",
+ "updated": "2026-12-28T17:14",
  "episodes": [
+  {
+   "id": "ssab-2026-12-28",
+   "date": "2026-12-28",
+   "title": "Drumming with AI: Is It Cheating?",
+   "titleZh": "AI打鼓，算作弊吗？",
+   "description": "Steven describes how AI changed his yearly creative challenges, from the Drumtober-style December drumming project to his music and animation plans, and why he doesn't think it counts as cheating. He also covers his wasted Claude credits, a proposal for a private AI for university departments, and whether real human language teachers are still needed.",
+   "duration": 513,
+   "chars": 1467,
+   "hasAudio": true
+  },
   {
    "id": "ssab-2026-12-25",
    "date": "2026-12-25",
