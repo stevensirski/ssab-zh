@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-28T17:14",
+ "updated": "2026-12-29T18:42",
  "episodes": [
+  {
+   "id": "ssab-2026-12-29",
+   "date": "2026-12-29",
+   "title": "Year's End: Visas, Essays, and a Slow Run",
+   "titleZh": "签证、作文与慢跑的年末",
+   "description": "In the last week of 2026, Steven talks about life as an expat on a visa, grading essays at the end of the semester, a student's breakthrough in critical thinking, and his old calculus failure, which leads into AI, coding security, and his language-learning website. He also covers the December drum challenge, a hunt for a SIM card for a new TikTok account, and a surprisingly slow run.",
+   "duration": 481,
+   "chars": 1444,
+   "hasAudio": true
+  },
   {
    "id": "ssab-2026-12-28",
    "date": "2026-12-28",
