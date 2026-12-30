@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-29T18:42",
+ "updated": "2026-12-30T18:03",
  "episodes": [
+  {
+   "id": "ssab-2026-12-30",
+   "date": "2026-12-30",
+   "title": "12 Years of Chinese, and They Suggest Children's Books?",
+   "titleZh": "学了12年，还让我读童书？",
+   "description": "Steven rants about a student telling him to read children's books after 12 years of studying Chinese in Beijing, and celebrates finally reading a Chinese book he couldn't read before. He also covers essay coaching before exams, the panic over Anthropic \"stealing data,\" his AI content hub, a back-straining gym session, and China's worsening VPN crackdown.",
+   "duration": 448,
+   "chars": 1403,
+   "hasAudio": true
+  },
   {
    "id": "ssab-2026-12-29",
    "date": "2026-12-29",
