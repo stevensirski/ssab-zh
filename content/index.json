@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-30T18:03",
+ "updated": "2026-12-31T19:05",
  "episodes": [
+  {
+   "id": "ssab-2026-12-31",
+   "date": "2026-12-31",
+   "title": "Farewell 2026: Visas, AI and New Year's Memories",
+   "titleZh": "2026告别：签证、AI与跨年回忆",
+   "description": "Steven looks back on 2026: the fallout from his visa trouble, his recording stats across seven countries, a countdown of the year's twelve standout episodes, and his verdict on a year spent working with AI agents. He also remembers childhood New Year's Eves in Winnipeg and shares his plans for 2027 from Beijing.",
+   "duration": null,
+   "chars": 1542,
+   "hasAudio": false
+  },
   {
    "id": "ssab-2026-12-30",
    "date": "2026-12-30",
