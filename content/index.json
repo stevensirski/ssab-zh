@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-31T19:05",
+ "updated": "2027-01-01T18:41",
  "episodes": [
+  {
+   "id": "ssab-2027-01-01",
+   "date": "2027-01-01",
+   "title": "New Year's Day 2027: Still No Flying Cars",
+   "titleZh": "2027元旦：飞行汽车还没影儿",
+   "description": "Steven welcomes 2027 with travel T-shirts, plans to post the podcast's video version on YouTube with AI help, and the wrap-up of Drumming December. He also covers food-delivery riders and hotel robots in China, his yearly Ukrainian New Year blessing, and what Trump's \"China (Taiwan)\" chip remark means to someone living in Beijing.",
+   "duration": 451,
+   "chars": 1414,
+   "hasAudio": true
+  },
   {
    "id": "ssab-2026-12-31",
    "date": "2026-12-31",
